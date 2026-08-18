@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_026",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\HAT_026.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:07:05",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdnef4ofkGcHxrWUoVnbp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"08\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia reads 'The Beauty Salon' with an OPEN sign in the window and service listings (extensions, manicures, tanning) indicating an independently branded, trading health & beauty business with no visible shopfront defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1784,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

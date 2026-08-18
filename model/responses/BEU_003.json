@@ -1,0 +1,47 @@
+{
+  "unit_id": "BEU_003",
+  "street": "08_beulah_road_thornton_heath",
+  "address_visible": "57 beulah Rd",
+  "crop_path": "crops\\BEU_003.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:22:53",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnfrJSskLDmjBurkMoab",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"2\", \"C2\": \"10\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The interior visible through the glazing appears completely empty and dark with no stock or fittings, while the fascia still reads 'QUALITY REFURBISHED PHOTOCOPIERS' (independent single-site branding) and the shopfront itself (fascia, glazing, stallriser) shows no peeling, cracking, or damage.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1945,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 899,
+      "output_tokens_details": {
+        "thinking_tokens": 744
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

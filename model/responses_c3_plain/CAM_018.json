@@ -1,0 +1,47 @@
+{
+  "unit_id": "CAM_018",
+  "street": "07_camberwell_road",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\CAM_018.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:04:41",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdokXfXSvnkrEqqjAvthe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EqECCokBCBAYAipAlDeJqax2w6iKucNUyV9DHT6+kjA0YsdBnqfLlsq95F0UtXpIlv6a/7FKh/PTpEQ1eQ6Hm0MhSuGvRSJd+omNyjIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDIBHje3uZT0YM+N/dhoMxxEZNSD3dVX3mma0IjC6i/3y2LRjE/yebnP5Ik/YYs061tWRlkX/F1BYS03dDEB+MGLn2yBezuCFxylTMCUqRYVK8Lp+xhfh0eDaG6htkupqO5GpIKFy4QY2DIWMoqhDeKhotXVHjHtDJa14jS3zLihD5s5J+4dr4Qg0z/MEQh++iUkyJBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C3\": \"3\", \"confidence\": \"high\", \"reasoning\": \"The SPAR fascia is a symbol-group convenience brand, which the codebook specifies as code 3.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1706,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 85,
+      "output_tokens_details": {
+        "thinking_tokens": 25
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

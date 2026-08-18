@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_003",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "31 bounces Rd",
+  "crop_path": "crops\\Bou_003.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:55:56",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdndoQG4TqGrGcGFWzhgy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EuQKCokBCBAYAipAtPfsEa3xLuLFKSGmpJD96RgZMsKG7Gfwd+o8Xe83F1YFNSb2eF+Y64bVpNuD2OKM024JFphQRV+y4TV7yzTcHzIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDE0044O07bKJuYcHRxoMvkMykZlssS7NVtWqIjB9gLoG5BT2y9f+hQIZU9Z7pEuN2QflrfARzeKCLhDYYt7R7eavE7gT2r4e+DcjNr0qhwlvegTLjT9QZmwUaoQ1nA8mU8ukD5YEIRbJTo3/2In2KnVEW9Qmyg2sYzWLnXdtHaaW2V0GuUlunZs0OqeR94yOx7ZKWdjLn3BpYDwqcW3woPqhefZUbWnu1RhgeCjmcR+pmcEo86KO6D3kN+EY25yxMH+tkQmCz28XikawBD92STdqwXKekj68z5HD3rS4CiF3iOzehxWNVOX7mqHgumT8FhYrGSrnQdl/Rm3iZfHbAz2PluTiFVKL03kOi/wvUXABnrKs6rX1zEsKlpwaNghEvpUQvbkM1XmloInsveHIFuOttiCoOozAdxCUjXaO8fswlIaq+69tGD3tmdwt4JLsbKjrRuotEiZkWJhsZGp3q2A4ZQvbIT8viHzJxx7zcqIF9dkdYrES6uIiNH6n9hmjrRCLVMFeTKLUKddfBNNRh6Ej376ToeynoCO8gnfmsHDQ329hHkZGJsEoG/keEfobPCvzmB4aMZgzCvDTMMnwvt3EUkZDTZZnItbwNObuIxGOfawY1WCrGU89s9R8Gxa1mhcHHGZEn66MLA4OjlX72YkMVp+hXOVRgyo/01f/XHOP+zevUcLyGQh7GLh2ioyKGXD0LgFBEbiB+cFtomip+oqLsjt9MP7USHQO9U3ISZjRC3KPq8BuPHmOuFACNkS28cVwZ/lQyo1zCyk7bFCClwWZWRTTRZu9oOmNFQXckGAw448wR6QkW96ar8eWnq67ZPqpcNuj47plT28RSuG96bcPQqZTLnVQqJOvKtdlQGKGcvFnzp2eAXiEK9xkV0TW1punYQrFUeyjKgFmzdbxvgNQFmXuQf91G2McAQSW0N1a7ie3o1xJiVXKUCXQl5KiNNRAbFSYDA+YkglJ1/ni7+mJfUT+XYQytpq7CF+pGoj9EuObt7vO3uuiHefsO8iEktEiKMseLfFG1dgAo2BZsCUvzQORo3Dh4byCz336Alyf1De8fKtktAoVxwU4SGCaSSIoNi26keiXhPxoLSkP6xiVqDr6TebTipsNIyXe4xxwndoVpYKlk12Y9r/2rifdvd1W9S2e/g+G+GqREKSmyBfbFj9UUO42BK4O1ztf5/hkl4Idvs5GgTJ2zs2Vt3wi662KhGFX6WKBcfzqi1C6BGYVWUVbqTGY2n6eh54xkHOdUp7YqPlqTrbYBWm9fAV5m8V4ulLlrEaSIcZPM9ApoFKQUwVZHd/rwkLJ51iLAvycJAPhSPy5erLvBlUUBv49cZlPbrnaguZyE92FsnUXcxW6xFRVVsiKjNjk4HCykPhkoCJwqIetX40cAcAerGGM2ZRo35i0sFFq24CuE90q02DyDF0prB/Led3jv3G8ZZbYMEqDy3dJqmMUcOX0il/+WM/Fv3muUuAqF2gtCLJaS2TsQ6G/5PqPi36DjNmwJdUdv/qt8YD8GzCpljon0foxXd/ASqw2plVtWRTTBPRtOCpWXKSt004zD+8fOtnIgSOTZl3tcHV8iuWDaTAjeBObeaOE8C4OjPXI8jHz+i+emRd7kfWZVdaQe4cTkCBS7x6kY+9nC+GAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"4\", \"C2\": \"09\", \"C3\": \"9\", \"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Shutter is down but the fascia still displays intact 'FoundFirst' branding and 'Sale – Lettings – Management' wording with no to-let board, indicating a closed but branded estate agency with a clean, defect-free shopfront zone.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2239,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 531,
+      "output_tokens_details": {
+        "thinking_tokens": 404
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

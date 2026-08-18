@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_011",
+  "street": "04_francis_road_leyton",
+  "address_visible": "210 francis Rd",
+  "crop_path": "crops\\FRA_011.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:03:42",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdneQ8itvSEenn3ypp66j",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"4\", \"C2\": \"99\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"Shutter is fully closed with no visible branding, only address numbers (210, 210 AB) present, and the brickwork above shows staining/damage while the fascia paint is worn, indicating multiple defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2498,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_022",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\HAT_022.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:12:43",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdom9EADYuuJ1eXdqE3mV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The fascia shows a unique, non-standardized design for 'Michelangelo Hairdressing' with no visible corporate branding, suggesting an independent salon.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 549,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

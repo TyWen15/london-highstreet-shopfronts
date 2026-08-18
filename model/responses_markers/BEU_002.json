@@ -1,0 +1,47 @@
+{
+  "unit_id": "BEU_002",
+  "street": "08_beulah_road_thornton_heath",
+  "address_visible": "55a beulah Rd",
+  "crop_path": "crops\\BEU_002.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:29:44",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdodHREmA9FUrVuQpxkww",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EtwHCokBCBAYAipAsu0qrAfw+L7zFDx7WPiSqGTecisc8r9Yy2suAc/pLsqunrEI5KCt9qD2+Gt7XxwgNbMNgKsPbUZfAfprddfmojIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDE50Xb+nK9IvfyqzpxoMxECKn/GdiGPaV8HuIjBP50G89NOXncwiJyLiCiwGALxpO8aGah6i2LjwPUDZhFCKBUG4nteK5hlAryx+mLwq/wVPKUahZ9GQ3j1JEKm459i8ipDKgmDKe8xL+Ei8w7g8CT61ue6WJ5Mj2LmqKn8ulJKhg+M89xWOOBuLpZU1ojcuzEFamH7bWHYSli2Sik9JIW0kHFeJPqbIqgLtGpaYwI79PMY3ZN5CCF9kPSj9a85v4jHjU5QE05n1OgseMCd4XHlM07Z6toO1gDET62gsH8oS2+/2u5B94TAAXhG3wX6TJgQxew+EBgporV8qibh68mW7TY6v7uFha1itohTtlgBUsa/zwOb4q+1cZ+SO6Fhg/V7CjHxfyt0ROlQDb3ZYpX/M3dfwy6T5pBHhgdZvZoQQxl17AajesplwYuFV4sXzh8ffwexj5pWsCTrTnxwJXbIdox9Az/Qf0ZwOcLrzUnexqTeI3ZsBqpb7vkdmsW0VbuA+z4HBLqfkDQMFJRLUc96gM2IcqiOpl2X5GhYG877/mLxA9HUHQDMA39Kn4IP04rJPXuCxzDw5iCef6r0uzYyL96fDHYQYowVD//F4Ln0rnvRjAmgUIK3NcyQCixHqI3aZ4qHmuodH7mU4Y06+n96Q+Ui9vbrGxq7cGCKYIeJqNQxPZ31BpkNNoG5ayrRd/5lASVYVF1MkaL9IDeOePqXwmIEZd3A1Gq95UgGL696RK4HKlg9bMLmAlsR7Jn+jRTTZXOPsE6uSBRibPwCCYWyiY5hqxibYDHie8dF2IuRSH07NwE95JI0BI1VR6S9In4UuaiU2YJHACKntQ9CMl/03oEp3qodCHvpn8sgxxCIHU0CIGo57iW1C3s0tDjY92EbNdO8Z9Psj5WnwkJCRqKUjenwer15cKwIr9OxJy7lYwkjdxR1wmMCIeB8qHU/095zcgQFMtIlk5k9GP5Ygxvo6AIoSw6MjVgJ1v/eURoJkUCmGcJbNXTVKuTXwLllaI7Hp4KkfbANnSdfmw5oNQ6OWvEoXnvYYNNyDmUr4QdEIJ3+UlSKWmh44EH91SbLW8HuTYPIBOz/dG7HsjhPojWouqE+M+uWFJ+LHgId9cRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"0\", \"C7\": \"0\", \"C8\": \"0\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"medium\", \"reasoning\": \"Traditional English-language barbershop fascia with gold serif lettering and no shutters, cultural markers, gentrification cues, or disinvestment signals clearly visible.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1781,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 413,
+      "output_tokens_details": {
+        "thinking_tokens": 251
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

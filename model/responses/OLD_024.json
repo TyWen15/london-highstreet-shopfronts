@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_024",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\OLD_024.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:11:41",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdnf15i3XjQmAKNesJfS6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "ErAJCokBCBAYAipAlrow1/yKmlGJLWo3en96pYcnyqK74mFGJ6KtwANo3+xUnSIiG6d1e2a2qeYK88A5/EcGGd4KKXy6fjjNPirotzIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDLDBVvvwsV4Z3vvPSBoM77bkRvOpap5cIbOMIjBjeJxEeRzMjc19kc+IFF8WZ6ZYOqhSVS8PdroxueCfTWfMd4sZwC8pe51zqqIF0yQq0wdHpMhZCMR9z4J8OhOkefbC9zVK8qamX2u2HKw88UKsWdfVZbH91bS82+yVVAJ/zWwLq5X2PK4OQ5auBLrNWcCfpo5UYacKIfIKj7c9wUHN7/0CGEdnETetOrHQO3znn5csWvS7eBsqlpsKkT8N182Chv8tLNGLmuTjek7loSV9BDdmj2Oe/LOenA9HWjFHStiL2oy95xXRt1M+0m4lOI36fdS0osCzdE1Vzm1QMMCWMF1jVjwUfXQaH1csO+ffD/OuQUM+5JWp8Hq9cEgN0UfQ97Jhc8vrTotocLpIbRBnIcxYN1xmoqG3r6Csfjmv9XgbNl1gLl1t/6jn+vc4FgniGMzVExLSzujy9i09xG0VIsnavI4VIGreNz7rp/nytZdn0xkU0oDfB6nuJ9QCBGX1o8VTDnfcNzpLd3CbxuOvjzMalcbRhZn6T9u6YvlxYzsny2uCf4weThITNe69igKFSok+sUqwA4M4yvTDFj5ZOor4xTVyiGnrpKZTQ+Ga0w8FyjFRCCXwtXIwHbhVQw3dTLY1RRV7o0mXHlsLgtjFzL0pZ9OKvU5AFTe6rpt0U5r9ZfztIbJ8lVhskH+WN7FuAHnSKvQaw7KohZuET6xc4f3NTeUxIJ7y+AojeqImDjKo8qHSp9SV7QUBGOMbWNK7fjJGyq+SN28jcJixZ6viaXwctK43P7JVUIYFCZiKb5nGlTW8CKhb67qApNwasR0afAKTBrusUYcm/6LqrFtmRbSg7HoQb0sqvjMCt60rmr04eoyRjM2bArpELySbYMtiZRtJ/R6PkSrVmMX14axGcREH18hNx56Y0J9R0Yp2r16P5Dwqcah2hMMn6XjVhHGWZjEkhnR156JsBkSNKOqX+yLnX6dN2F3aloAZ/S9CFL1P7HLFIiVsyU74FpO/e/fACE6tyu4byA8Qug+sVnCIts4FqcnedHkmYovediakf/Fm8JUCvMRe3LknvXxbLUcP9/rzVRS1AvEF/BkYDB0Iu7GpzuBQ0U3eVmdFaPmSv6LJV4Y0C9isOlFRf0ZXQCYrGh0JGiACgOOhvP8kt0LeMr7RARknMifjbMVEZi4Lao6b+kvN+ZEeeJbr5FJ9GB7dxtkgqLqDdXrapcbfeuWzkCM3ApOl34CQNVbfAPpuT554Tf7gmmDn9kCoJR6zf0K0fM52BBv+w0DziJmd9zEIHwRgtd0i5GGdUgiim0GI9W/PNSym+E9f50dfSe3dig2MwYWwQC+khdo1lfKEBpVInu0lViHMmMhwqSEAW+MsszikujrV7Kew2ulxhfeMRs1O5cWRGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"3\", \"C2\": \"99\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"The shopfront's lower windows are covered with translucent/whitewashed boarding and a printed notice is taped to the glass, consistent with fit-out works rather than active trading, making the prior use uncodable and giving multiple visible shopfront-zone defects (staining, boarding, taped paper) for a poor condition rating.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2834,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 499,
+      "output_tokens_details": {
+        "thinking_tokens": 346
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "unit_id": "CAM_023",
+  "street": "07_camberwell_road",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\CAM_023.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:29:33",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdonRcfsBEe7SyMy7YDya",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"MJ Beauty Lounge is a small independent barber/beauty salon with no recognisable national or regional chain branding.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 65,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

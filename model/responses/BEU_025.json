@@ -1,0 +1,47 @@
+{
+  "unit_id": "BEU_025",
+  "street": "08_beulah_road_thornton_heath",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\BEU_025.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:55:03",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdndjXNaaAbbf4xDr22bk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EuAJCokBCBAYAipAvGV/mPFrWyH6StfySFODKrO0x6kIKRIQbADPZv+MK4WkE5HQ25UtId/Fq+Gy7+syZ7HYKKfnoPsXcpY2ITPpqzIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDBJrRrmflfILSB4fVBoMQBYc/VVh5QEWN9kNIjDOY7QncSJC/N9AGs72Qklk2xIaq3+/FputnzUQAQa4IdCkay50r9DmuFn2sxThPJ8qgwilo3igqnWLlaEpQJCqnVDVpyU2266Nr6PPcH5t8KWIKGFjui/b/OPwapjIbFgytvYjcxG+GA2zUHrCXESdjbCgyeUhb1/366onnDjznePMnbNhlnR2pIudNSmqt8HA8mMQJStuwhVyr0ZUrPGq02dfV6A823wam657qo4605hVjqtIuUsY/McYx6jox0/FKw38juXpx5FaDb3muQGmKHS5xCUDV7V25QJSbnGek4AEzNLNn8zELgeYzQZ9XNxkOXBJ0XCcvGiRn1PIgAHghB31dJPWNs7KAfXP+NPRmRWq2Nc96HKlRrOmM0vs/RdErbuSdcr4vxUgdH/4jM+t4JQBHKRAbnTi7+0WTJW2MKQaAl5UXT3IfIz+vvgY/xcx9xqszX4MjdEpRaZ6+i2ZtqCzqe3i53f+l1Xj2r+OXjAFfYnVL2Fgop3WvtTOkFEJO2tnVpyewNFWUZFB1uyfDbd4G1xT8zB41NZh6XXochxU4RmxZAspJwTJzczmQ4n015yOSORohMNeMe9R/guCY1g6wgM5/STipQn676Vfqe8VPvGgUcF1PpjTku+NJOpE2bS5tg2UZQfDWoM9ETSZQQjwCRYyaopZ7KNVVW7ClqHDWWDXY9xAADVNIlAorr9is04KenyYLWSfMmlLNvk//LSA+ZB+nebT3VtnXvUrsMOdl2ZsiJDv+c3t+3+72PIuZGWfb9bV/WqGvmLgfkkFf0k+Q/ZBgzKTiL+H41E081frg8nVaQhseaH7BUY1Z0em3p7r+zPYtgEK4xi8q4Xljtd7eH+CgxmR1QJj+KcKS9h8mKdRkmHdTHxzR7hZEXMUBvIiQKO0N1HKjLJPjHNPHBT9/MzvxPhP8cx3HvGPHoqs1U4d62u7GiVrmLSDfETZjlq2/+KfoF8AFwAJWXMYKZBPdOj/u+PXSFeVFvB/wAmcxoOQexqemWWVv8pQCt8npBy+AWuIEZeW3xXrrnDxdkme45IRcBCq520yYB8E/W+tj06Gb9RhPZvB3MuDy3jxbtUrGpkhuzXt+Mtk230p9vHl2JzOburw4xzbXXXASpHX/qk2zzEPj1VVGGqWC3HUNbMimmp5cHabCZfYQh9Y42KnflM88XJqlRvBW8p5yze4ySJ2lpe2oTIuA/Aa4DXVV6BlamTFxmz8U/eXZBb0WWCxXpa6zG5RtpTkE2y/HHmtuKfUu27qMw35pIdzWdB+yuiFnsyZNxr4W5hzcW/2Y3xD1bAI6h0YAOYGmshQdMHKtMKmNZQVeKP3kPicIAbX315VNRVfNf/e1UAjAXcrYehQfslhrEhPzxqK6yLfiSroZeFx2olGTNP5wGCXg0pjN0aw6GIaTc8fxaP3E0ZK4OqprN+zGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"2\", \"C2\": \"01\", \"C3\": \"9\", \"C6\": \"2\", \"confidence\": \"medium\", \"reasoning\": \"A 'FREEHOLD FOR SALE' banner and an empty, stock-free interior indicate vacancy, while faint back-window text reading 'Retailers... Household & Newsagent Supplies' suggests a former convenience/newsagent use, and the fascia shows one visible paint-wear defect.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2150,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 526,
+      "output_tokens_details": {
+        "thinking_tokens": 378
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

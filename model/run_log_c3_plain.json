@@ -1,0 +1,11 @@
+{
+  "finished": "2026-08-07T18:16:58",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "temperature": null,
+  "temperature_sent": false,
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "max_image_px": 1400,
+  "units_attempted": 308,
+  "failures": 0
+}

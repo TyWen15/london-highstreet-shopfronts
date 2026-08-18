@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_041",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\Bou_041.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:58:09",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdndy9LQjq8PrdpSBik4j",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"15\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"low\", \"reasoning\": \"The 'DEV KARGO' fascia is lit and the glazed door is open with signage intact, but the business type (cargo/shipping related) does not clearly match a listed category, and no chain branding is visible, while the shopfront glazing and fascia show no visible defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2980,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 601,
+      "output_tokens_details": {
+        "thinking_tokens": 467
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

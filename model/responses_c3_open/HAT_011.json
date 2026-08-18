@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_011",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\HAT_011.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:36:39",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdony5dxb4VvKBdLW4HPf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"2\", \"confidence\": \"high\", \"reasoning\": \"Jennings Bet is a recognised UK betting shop chain with standardised corporate fascia and livery.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 805,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 60,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

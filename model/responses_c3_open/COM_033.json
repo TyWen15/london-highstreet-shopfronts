@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_033",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\COM_033.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:32:13",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdondRy2NFaGEyvJ6doX3",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Beauty Baza is a single-site independent unisex hairdressers, not a recognised national or regional chain.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 700,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 61,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

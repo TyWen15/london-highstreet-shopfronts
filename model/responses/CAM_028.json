@@ -1,0 +1,42 @@
+{
+  "unit_id": "CAM_028",
+  "street": "07_camberwell_road",
+  "address_visible": "144 camberwell Rd",
+  "crop_path": "crops\\CAM_028.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:59:36",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdne5zEfF7L735comY5iZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"07\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Fascia shows 'TINA NAILS & BEAUTY' with hair/nail salon iconography and phone number, lit interior with salon signage visible, single-site branding suggests independent business, and the shopfront zone shows no visible defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1954,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 126,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_011",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\Bou_011.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:56:33",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdndquARZe5nmCB66bPka",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"3\", \"C2\": \"99\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"The signage box above the shutter is stripped of cladding with exposed wiring and no branding, indicating fit-out/"
+      }
+    ],
+    "stop_reason": "max_tokens",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2030,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 700,
+      "output_tokens_details": {
+        "thinking_tokens": 618
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

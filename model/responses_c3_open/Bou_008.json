@@ -1,0 +1,42 @@
+{
+  "unit_id": "Bou_008",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\Bou_008.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:19:27",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdometmF8W1P4KpYpCYyi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Monali Off Licence - Newsagent is a single, independently branded shop name I don't recognise as part of any national or regional chain, indicating an independent business.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 825,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 76,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

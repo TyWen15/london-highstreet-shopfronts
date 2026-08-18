@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_024",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\OLD_024.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:48:59",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoekWwBR3UK8dVMzu7gL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EqAFCokBCBAYAipAKxSIC+7Dcm1lx5akNiLyH4c/PB6lHc4/ZkVfdv5BMpwfpkLD2+h1s9Dn1/+8ZVg7eElI5M8PuLgKoemn2gxHpjIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDCj4TGajF+VBM3XOGBoMdjSMa1b2WmdUgreUIjDfa4rWjzwLc3WJVwUUn1dN65+SeH/eny5FHH0LG1sui6wJ857zW0opQS98DQGswZUqwwPf9PvZlV13CiWT7vsvahKNM8Bt4yjW0KB97EpjpOJvLJg48HRotwbc4GzqTKk3Ll6pjazc48XeIv2iUn/yeKM9QEuDy3P9w8ZAJgTF5ErPGmXaIwZKHoUQmvMTf7/6DBsrWnDVA2vOHo/CvPCOaKZu0Xt4KGq1CvchdqksXWNWVMI+/6Yq8e2gbPCGEdmCjgoHnETtwfoeSaEisNP1Fx9XXK6g3L8aM3KCmA77RNIsqollauPP/ReelMdD/TqPEd6Cs/cs6gF1s6k8VovxmZoGRcqOoor+SCBCX8YglRBDZz8HD8jQD3gJ5GelWIIqQR2ZdUi2mDaSCPRikogqrLCmbXcE6X0rnwrbEIsiOppBmEYXI2EXqSp4ZRubeszCitKy8JyDGsZ5zP6xkw6fav2UMLUgDSxFTCBT4suhnFb+Q5BeMMQXynlRu5iHEXhdas4QlTwYwolee80izx3vNcdRzLFRbV4eRfs+0Vdwrn06ntBpMsftTqFtNbMNDpngNmpGrgoqG1Lsp8F3j7QNPTwcrEMfReqaLIQ7XXW8toC5X98NoUlPw2+4MISvkemas067kJ69DqlBsSXLk3PxMu9DR8VVGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"2\", \"C5\": \"1\", \"C7\": \"0\", \"C8\": \"0\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Hebrew/English Chabad signage marks this as a community/religious unit (C5=1, all G=0), while covered windows, taped notices, and trash bags outside indicate sustained dereliction (D3=1) with no evident recent investment.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2761,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 372,
+      "output_tokens_details": {
+        "thinking_tokens": 190
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

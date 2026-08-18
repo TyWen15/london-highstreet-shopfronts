@@ -1,0 +1,47 @@
+{
+  "unit_id": "FRA_007",
+  "street": "04_francis_road_leyton",
+  "address_visible": "224A francis Rd",
+  "crop_path": "crops\\FRA_007.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:03:28",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdneNYS78KMySdJWhDfuL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"07\", \"C3\": \"1\", \"C6\": \"2\", \"confidence\": \"medium\", \"reasoning\": \"The fascia clearly reads 'FRANCIS LAUNDERETTE' with 'AUTOMATIC 1/2-HOUR SUPER LA"
+      }
+    ],
+    "stop_reason": "max_tokens",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2467,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 700,
+      "output_tokens_details": {
+        "thinking_tokens": 603
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

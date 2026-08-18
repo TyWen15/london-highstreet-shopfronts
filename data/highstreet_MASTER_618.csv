@@ -1,0 +1,619 @@
+hid,name,boroughs,imd_decile,t0,t2,hp_pct,hp_relB,hp_relL,n_priced,hp_reliable,rv_2017,rv_2026,rv_pct,rv_relLondon,n_retail_units,rv_reliable,rent_band,price_band,quadrant,biz_tot,biz_retailG,biz_foodI,clm_pp,clm_cov,data_note
+1,"Pimlico Road, Belgravia",KENSINGTON AND CHELSEA;WESTMINSTER,4.69,1374118.0,2149097.0,56.4,60.4,40.9,4,1,42750,60000,40.4,11.8,81,1,High,High,Q1_both_up,19.7,-5.5,0.0,0.64,0.335,full
+2,"Queensway, Westbourne Grove, Bayswater",KENSINGTON AND CHELSEA;WESTMINSTER,5.8,1116480.0,1364441.0,22.2,26.2,6.7,14,1,53500,48000,-10.3,-38.9,326,1,High,High,Q2_residential_only,-10.6,-15.8,9.0,1.94,0.982,full
+3,"Carshalton Road, Carshalton.",SUTTON,8.39,474970.0,588918.0,24.0,-3.8,8.5,4,1,5250,13000,147.6,119.0,9,0,,Mid,,-7.1,-2.8,-4.7,1.11,1.0,few retail units (<10)
+4,"Mitcham Road, Croydon.",CROYDON,2.51,290927.0,335414.0,15.3,-5.4,-0.2,5,1,10250,11375,11.0,-17.6,20,1,Mid,Low,Q4_both_flat,12.7,39.5,-13.0,5.12,1.0,full
+5,"Bridge Road, Chessington.",KINGSTON UPON THAMES,6.64,376573.0,460713.0,22.3,4.1,6.9,5,1,14500,19625,35.3,6.7,24,1,High,Low,Q1_both_up,10.2,12.5,9.2,2.03,1.0,full
+6,"Brighton Road, Purley Oaks.",CROYDON,4.11,326554.0,350786.0,7.4,-13.3,-8.1,3,1,10250,13750,34.1,5.5,69,1,Mid,Low,Q3_retail_only,-15.6,-8.2,-15.8,4.28,1.0,full
+7,"Brighton Road, South Croydon.",CROYDON,3.89,310450.0,367946.0,18.5,-2.2,3.0,4,1,13000,17375,33.7,5.1,18,1,Mid,Low,Q3_retail_only,-7.9,-8.0,-15.0,4.73,1.0,full
+8,"Hook Road, Surbiton",KINGSTON UPON THAMES,5.9,388950.0,516754.0,32.9,14.6,17.4,2,0,6700,13000,94.0,65.4,31,1,Low,,,-8.7,-4.6,2.1,2.96,1.0,house price sparse (<3 priced LSOAs)
+9,"Central Road, Worcester Park.",EPSOM AND EWELL;KINGSTON UPON THAMES;SUTTON,8.14,458513.0,604071.0,31.7,5.5,16.3,6,1,9800,14750,50.5,21.9,159,1,Low,Mid,Q1_both_up,0.8,6.9,19.7,1.89,0.984,full
+10,"West Wickham, West Wickham.",CROYDON,8.28,484650.0,549707.0,13.4,-7.3,-2.1,3,1,11000,15250,38.6,10.0,23,1,Mid,Mid,Q3_retail_only,-16.9,-15.1,-7.9,1.64,1.0,full
+11,"Brigstock Road, Thornton Heath",CROYDON,3.72,333245.0,415629.0,24.7,4.0,9.2,5,1,8000,9700,21.2,-7.4,15,1,Low,Low,Q2_residential_only,7.3,1.6,45.4,4.87,1.0,full
+12,"Manor Road, Wallington.",SUTTON,5.3,312113.0,364580.0,16.8,-11.0,1.3,5,1,10000,12000,20.0,-8.6,33,1,Low,Low,Q4_both_flat,-8.8,14.1,4.2,1.86,1.0,full
+13,"High Street, Carshalton.",SUTTON,5.04,326833.0,416198.0,27.3,-0.4,11.8,3,1,10250,15625,52.4,23.8,60,1,Mid,Low,Q3_retail_only,-7.2,-2.4,-4.7,1.34,1.0,full
+14,"High Street, Farnborough.",BROMLEY,8.49,417641.0,521700.0,24.9,2.3,9.4,2,0,6900,13500,95.7,67.1,21,1,Low,,,7.8,27.3,-33.3,1.8,1.0,house price sparse (<3 priced LSOAs)
+15,"Hook Road, Chessington.",KINGSTON UPON THAMES,6.8,394087.0,492372.0,24.9,6.7,9.4,3,1,14750,19750,33.9,5.3,29,1,High,Mid,Q1_both_up,1.6,14.2,-2.0,2.06,1.0,full
+16,"Canterbury Road, Thornton Heath",CROYDON,3.06,312403.0,369606.0,18.3,-2.4,2.8,5,1,10500,12250,16.7,-11.9,12,1,Mid,Low,Q4_both_flat,-7.9,4.9,14.3,3.87,1.0,full
+17,"Priory Grove & Landsdowne Way, Stockwell.",LAMBETH,4.68,559341.0,576789.0,3.1,-5.4,-12.4,3,1,,,,,0,0,,High,,-10.4,-5.9,-7.7,2.78,1.0,few retail units (<10)
+18,"Hornsey Road, Upper Holloway",ISLINGTON,2.53,462034.0,469526.0,1.6,-9.2,-13.9,10,1,12500,12875,3.0,-25.6,80,1,Mid,Mid,Q4_both_flat,-6.1,-14.4,25.8,3.73,1.0,full
+19,Crouch End Hill & Tottenham Lane.,HARINGEY,5.9,591793.0,615184.0,4.0,-12.1,-11.5,7,1,28250,37625,33.2,4.6,246,1,High,High,Q3_retail_only,-5.6,-7.6,2.6,3.18,1.0,full
+20,"London Road, North Cheam.",SUTTON,8.07,426912.0,475307.0,11.3,-16.4,-4.2,4,1,9400,13125,39.6,11.0,96,1,Low,Mid,Q3_retail_only,11.5,22.7,8.3,1.26,1.0,full
+21,"Wimbledon Park Road, Southfields.",WANDSWORTH,9.43,891426.0,1016391.0,14.0,9.2,-1.5,4,1,19750,21875,10.8,-17.8,62,1,High,High,Q2_residential_only,-11.7,-8.6,44.1,1.53,1.0,full
+22,"Upper Mulgrave Road, Cheam.",SUTTON,7.58,462820.0,509639.0,10.1,-17.7,-5.4,4,1,8500,12500,47.1,18.5,24,1,Low,Mid,Q3_retail_only,-12.3,-19.9,7.5,1.55,1.0,full
+23,"Oldfields Road, Sutton.",SUTTON,8.39,392994.0,533373.0,35.7,7.9,20.2,4,1,6100,8000,31.1,2.5,13,1,Low,Mid,Q1_both_up,11.1,10.2,11.1,1.54,1.0,full
+24,"Epsom Road + Stonecroft Hill, Morden South.",MERTON;SUTTON,7.56,417887.0,521724.0,24.8,-0.1,9.4,3,1,8000,13250,65.6,37.0,67,1,Low,Mid,Q3_retail_only,15.1,3.5,20.4,1.2,1.0,full
+25,"Staines Road, Hounslow West.",HOUNSLOW,2.59,308577.0,404004.0,30.9,6.6,15.4,5,1,11750,15000,27.7,-0.9,13,1,Mid,Low,Q2_residential_only,7.4,19.3,49.0,2.81,0.893,full
+26,"London Road + Thornton Road, Thornton Heath.",CROYDON,3.08,265041.0,445572.0,68.1,47.4,52.6,7,1,9200,12250,33.2,4.6,96,1,Low,Low,Q1_both_up,8.1,5.2,52.0,6.71,1.0,full
+27,"Red Lion Road, Tolworth.",KINGSTON UPON THAMES,5.77,462301.0,595582.0,28.8,10.6,13.3,3,1,6300,9400,49.2,20.6,7,0,,Mid,,-1.3,3.7,23.9,2.6,1.0,few retail units (<10)
+28,"Brixton Hill (Lambert Road/Jebb Avenue), Brixton",LAMBETH,4.43,493441.0,507662.0,2.9,-5.6,-12.6,6,1,8800,13375,52.0,23.4,38,1,Low,Mid,Q3_retail_only,-9.6,11.8,12.4,2.12,1.0,full
+29,"London Road, Thornton Heath.",CROYDON,5.02,417667.0,530554.0,27.0,6.3,11.5,5,1,11500,13750,19.6,-9.0,63,1,Mid,Mid,Q2_residential_only,6.0,-0.2,22.6,3.57,1.0,full
+30,"London Road (Cricket Green), Mitcham",MERTON,3.03,258397.0,266384.0,3.1,-17.8,-12.4,2,0,7400,9350,26.4,-2.2,22,1,Low,,,4.0,8.3,50.0,7.8,1.0,house price sparse (<3 priced LSOAs)
+31,"High Street, Hampton Wick.",RICHMOND UPON THAMES,8.01,488805.0,473446.0,-3.1,-19.3,-18.6,3,1,10875,12750,17.2,-11.4,38,1,Mid,Mid,Q4_both_flat,-1.0,-4.2,-30.2,2.14,1.0,full
+32,"Lytham Road, Brixton (Around the Windmill).",LAMBETH,4.23,492328.0,548043.0,11.3,2.8,-4.2,2,0,,,,,0,0,,,,-6.9,-15.2,-7.7,2.1,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+33,"Ewell Road (Ellerton Road), Tolworth",KINGSTON UPON THAMES,8.99,538762.0,719678.0,33.6,15.3,18.1,3,1,10000,14750,47.5,18.9,41,1,Low,High,Q1_both_up,-15.2,-14.4,8.9,0.81,1.0,full
+34,"Elmers End Road, Birkbeck.",BROMLEY,7.32,399072.0,509259.0,27.6,5.0,12.1,4,1,8150,13250,62.6,34.0,23,1,Low,Mid,Q1_both_up,-1.5,-20.0,60.0,2.66,1.0,full
+35,"Brixton Water Lane & Tulse Hill, Brixton",LAMBETH,4.36,535603.0,582046.0,8.7,0.2,-6.8,4,1,6000,11875,97.9,69.3,36,1,Low,High,Q1_both_up,-11.9,13.1,9.0,2.62,1.0,full
+36,"Half Moon Lane & Dulwich Road, Herne Hill.",LAMBETH;SOUTHWARK,6.15,754595.0,898377.0,19.1,12.1,3.6,5,1,13125,17250,31.4,2.8,110,1,Mid,High,Q1_both_up,-9.9,-3.9,20.8,1.77,1.0,full
+37,"Limpsfield Road, Riddlesdown.",CROYDON,10.0,528762.0,588998.0,11.4,-9.3,-4.1,2,0,14250,16500,15.8,-12.8,25,1,Mid,,,-6.6,-3.5,25.2,0.92,1.0,house price sparse (<3 priced LSOAs)
+38,"Yeading Lane, Hillingdon.",HILLINGDON,2.98,290270.0,314943.0,8.5,-16.5,-7.0,3,1,15375,19500,26.8,-1.8,24,1,High,Low,Q4_both_flat,11.0,39.3,-5.4,4.43,1.0,full
+39,"Lower Addiscombe Road, Blackhorse Lane.",CROYDON,5.82,373360.0,477269.0,27.8,7.1,12.3,5,1,12250,13375,9.2,-19.4,100,1,Mid,Low,Q2_residential_only,-4.1,-0.7,14.0,2.54,1.0,full
+40,"Stanstead Road, Forest Hill.",LEWISHAM,2.73,409612.0,477389.0,16.5,-1.0,1.1,4,1,7150,9700,35.7,7.1,41,1,Low,Mid,Q3_retail_only,-13.0,-13.8,27.8,3.91,1.0,full
+41,"Beulah Road, Thornton Heath.",CROYDON,2.69,286560.0,338502.0,18.1,-2.6,2.6,6,1,6300,8100,28.6,0.0,48,1,Low,Low,Q4_both_flat,17.0,26.8,2.7,3.97,1.0,full
+42,"Plumstead High Street (Rippolson Road), Plumstead.",GREENWICH,2.84,314015.0,383228.0,22.0,9.8,6.5,3,1,8450,10125,19.8,-8.8,16,1,Low,Low,Q2_residential_only,8.9,19.5,33.5,5.02,1.0,full
+43,"Staines Road, Feltham.",HOUNSLOW,2.22,294537.0,432597.0,46.9,22.5,31.4,4,1,10250,14125,37.8,9.2,52,1,Mid,Low,Q1_both_up,3.1,23.7,6.6,3.84,1.0,full
+44,"Richmond Road, Richmond.",RICHMOND UPON THAMES,9.21,609017.0,654018.0,7.4,-8.8,-8.1,3,1,21250,22250,4.7,-23.9,61,1,High,High,Q4_both_flat,-12.1,2.6,6.7,1.1,1.0,full
+45,"High Street, Hampton Hill.",RICHMOND UPON THAMES,8.31,514101.0,659913.0,28.4,12.2,12.9,4,1,13125,16000,21.9,-6.7,93,1,Mid,Mid,Q2_residential_only,-10.6,2.0,11.1,1.3,1.0,full
+46,"Durnsford Road, Wimbledon Park.",MERTON;WANDSWORTH,9.51,855815.0,931440.0,8.8,-5.1,-6.7,4,1,7350,10750,46.3,17.7,29,1,Low,High,Q3_retail_only,-8.2,-8.6,6.6,1.17,1.0,full
+47,"Greyhound Lane, Streatham Common.",LAMBETH,3.87,442505.0,503355.0,13.8,5.3,-1.7,5,1,8600,12250,42.4,13.8,31,1,Low,Mid,Q1_both_up,-0.5,6.5,6.7,5.29,1.0,full
+48,"Merton Road, Southfields.",WANDSWORTH,7.45,480222.0,540222.0,12.5,7.7,-3.0,3,1,9900,10750,8.6,-20.0,35,1,Low,Mid,Q2_residential_only,-9.4,-4.4,-5.0,2.01,1.0,full
+49,"Haydon’s Road, Haydons Road.",MERTON,6.46,513481.0,577064.0,12.4,-8.5,-3.1,4,1,5600,9000,60.7,32.1,14,1,Low,Mid,Q3_retail_only,-18.2,-14.9,39.1,1.85,1.0,full
+50,"Brixton Road (Loughborough Road), Brixton",LAMBETH,4.04,421444.0,482891.0,14.6,6.1,-0.9,4,1,10750,14375,33.7,5.1,36,1,Mid,Mid,Q1_both_up,2.8,16.8,26.0,3.94,1.0,full
+51,"Brixton Road, Kennington",LAMBETH,3.97,513138.0,538861.0,5.0,-3.5,-10.5,4,1,13250,19000,43.4,14.8,50,1,Mid,Mid,Q3_retail_only,-9.4,21.0,23.0,2.44,1.0,full
+52,"Ewell Road, Oak Hill",KINGSTON UPON THAMES,6.22,382610.0,461710.0,20.7,2.4,5.2,3,1,11625,17250,48.4,19.8,38,1,Mid,Low,Q1_both_up,-14.6,-15.2,42.9,2.28,1.0,full
+53,"Stockwell Road, Stockwell.",LAMBETH,4.36,514466.0,521575.0,1.4,-7.1,-14.1,5,1,12250,13750,12.2,-16.4,41,1,Mid,Mid,Q4_both_flat,11.6,30.0,16.0,3.05,1.0,full
+54,"Stanley Road, Fulwell.",RICHMOND UPON THAMES,8.1,553668.0,754927.0,36.4,20.2,20.9,4,1,10625,12750,20.0,-8.6,38,1,Mid,High,Q2_residential_only,-13.4,-4.1,-7.8,1.39,1.0,full
+55,"Brixton Hill & New Park Road, Streatham Hill.",LAMBETH,4.45,418541.0,454538.0,8.6,0.1,-6.9,6,1,9700,12250,26.3,-2.3,67,1,Low,Mid,Q2_residential_only,-8.0,-19.1,0.3,3.56,1.0,full
+56,"Wandsworth Road, South Lambeth",LAMBETH,4.47,480148.0,498655.0,3.9,-4.6,-11.6,5,1,9200,14750,60.3,31.7,68,1,Low,Mid,Q3_retail_only,0.8,30.2,3.4,3.67,1.0,full
+57,"Bounds Green Road, Bounds Green",HARINGEY,3.0,481576.0,515106.0,7.0,-9.1,-8.5,3,1,8100,9950,22.8,-5.8,64,1,Low,Mid,Q4_both_flat,-5.2,12.5,33.3,5.15,1.0,full
+58,"Kingston Road, Wimbledon Chase.",MERTON,8.63,516567.0,610442.0,18.2,-2.7,2.7,3,1,8000,14500,81.2,52.6,31,1,Low,High,Q3_retail_only,-9.3,8.8,28.1,1.5,1.0,full
+59,"Kingston Road (Westbury Road, Sandal Road), New Malden.",KINGSTON UPON THAMES,6.08,374864.0,560545.0,49.5,31.3,34.0,3,1,9500,14000,47.4,18.8,23,1,Low,Low,Q1_both_up,2.7,7.9,66.1,3.74,1.0,full
+60,"High Road, Bruce Grove, White Hart Lane, Tottenham",HARINGEY,1.26,307955.0,382432.0,24.2,8.1,8.7,11,1,12500,18500,48.0,19.4,342,1,Mid,Low,Q1_both_up,23.1,19.8,35.5,6.6,1.0,full
+61,"High Street, Wimbledon.",MERTON,9.52,1388992.0,1094160.0,-21.2,-42.1,-36.7,2,0,49250,58000,17.8,-10.8,113,1,High,,,-6.3,-8.3,8.9,0.46,1.0,house price sparse (<3 priced LSOAs)
+62,"Copenhagen Street, Islington",ISLINGTON,3.71,860347.0,879247.0,2.2,-8.6,-13.3,4,1,,,,,0,0,,High,,-8.7,1.3,25.7,2.31,1.0,few retail units (<10)
+63,"Green Lanes, Palmers Green.",ENFIELD,4.25,435912.0,508174.0,16.6,-6.8,1.1,6,1,20750,23500,13.3,-15.3,173,1,High,Mid,Q4_both_flat,20.1,19.4,31.9,4.62,1.0,full
+64,"Streatham Road, Mitcham Lane (Southcroft Road), Furzedown",MERTON;WANDSWORTH,5.0,462869.0,558023.0,20.6,6.0,5.1,2,0,8350,9850,18.0,-10.6,24,1,Low,,,-4.2,9.1,37.8,4.25,1.0,house price sparse (<3 priced LSOAs)
+65,"Mitcham Lane (Thrale Road), Furzedown",WANDSWORTH,5.0,426574.0,474292.0,11.2,6.3,-4.3,2,0,7200,8950,24.3,-4.3,52,1,Low,,,-13.2,-8.6,45.5,4.5,1.0,house price sparse (<3 priced LSOAs)
+66,"Lordship Lane, Dulwich.",SOUTHWARK,5.67,688787.0,865021.0,25.6,20.8,10.1,11,1,24750,35000,41.4,12.8,155,1,High,High,Q1_both_up,-10.5,-8.1,-22.7,1.58,1.0,full
+67,"London Road, Romford.",HAVERING,3.89,279536.0,343492.0,22.9,-8.0,7.4,15,1,25000,21500,-14.0,-42.6,500,1,High,Low,Q4_both_flat,5.6,-5.7,11.2,4.57,1.0,full
+68,"Kingston Road (California Road, Dunbar Road), New Malden.",KINGSTON UPON THAMES,4.03,395543.0,456127.0,15.3,-3.0,-0.2,3,1,10375,15125,45.8,17.2,24,1,Mid,Mid,Q3_retail_only,7.1,-1.9,33.3,3.65,1.0,full
+69,"Sheen Road, Richmond.",RICHMOND UPON THAMES,8.48,735874.0,808402.0,9.9,-6.3,-5.6,4,1,13750,17000,23.6,-5.0,31,1,Mid,High,Q4_both_flat,-16.1,-11.3,30.6,0.74,1.0,full
+70,"Kennington Road, Kennington.",LAMBETH,4.07,548099.0,688776.0,25.7,17.2,10.2,4,1,13000,17000,30.8,2.2,51,1,Mid,High,Q1_both_up,13.4,39.1,6.7,3.64,1.0,full
+71,"Eastern Avenue, Newbury Park.",REDBRIDGE,5.33,338132.0,400674.0,18.5,-6.5,3.0,7,1,11250,13625,21.1,-7.5,48,1,Mid,Low,Q4_both_flat,-2.9,18.9,73.1,4.38,1.0,full
+72,"Liverpool Road, Islington.",ISLINGTON,5.05,1019957.0,991813.0,-2.8,-13.6,-18.3,5,1,9350,11750,25.7,-2.9,17,1,Low,High,Q4_both_flat,-16.8,0.7,14.8,2.12,1.0,full
+73,"Camberwell New Road, Camberwell",LAMBETH;SOUTHWARK,3.5,477058.0,473682.0,-0.7,-6.4,-16.2,4,1,9500,10150,6.8,-21.8,24,1,Low,Mid,Q4_both_flat,6.8,22.7,-7.2,3.55,1.0,full
+74,"Station Road, Winchmore Hill.",ENFIELD,5.74,537338.0,702053.0,30.7,7.3,15.2,4,1,10875,16750,54.0,25.4,37,1,Mid,High,Q1_both_up,10.8,13.2,53.8,2.88,1.0,full
+75,"South Lambeth Road, Stockwell.",LAMBETH,4.44,490730.0,581148.0,18.4,9.9,2.9,5,1,11750,15750,34.0,5.4,34,1,Mid,Mid,Q1_both_up,5.1,44.2,5.3,2.73,0.999,full
+76,"Grove Vale, East Dulwich.",SOUTHWARK,5.5,552453.0,612239.0,10.8,6.1,-4.7,3,1,11625,17250,48.4,19.8,42,1,Mid,High,Q1_both_up,-8.9,16.1,0.7,1.85,1.0,full
+77,"Old Kent Road, Elephant and Castle HS",SOUTHWARK,2.56,342959.0,403616.0,17.7,12.9,2.2,9,1,12500,15750,26.0,-2.6,127,1,Mid,Low,Q2_residential_only,-2.1,6.6,41.9,3.23,0.844,full
+78,"Coldharbour Lane, Loughborough Junction.",LAMBETH,3.4,486330.0,509217.0,4.7,-3.8,-10.8,4,1,13125,14500,10.5,-18.1,33,1,Mid,Mid,Q4_both_flat,-6.7,6.3,23.0,3.2,1.0,full
+79,"Camberwell Road & Camberwell Church Street, Camberwell",LAMBETH;SOUTHWARK,3.6,475714.0,469023.0,-1.4,-7.0,-16.9,10,1,16750,23250,38.8,10.2,215,1,High,Mid,Q3_retail_only,5.8,18.7,-3.2,3.06,1.0,full
+80,"Camberwell Road, Camberwell.",SOUTHWARK,3.52,407100.0,415433.0,2.0,-2.7,-13.4,5,1,8850,11250,27.1,-1.5,39,1,Low,Mid,Q4_both_flat,5.3,16.2,13.8,3.89,1.0,full
+81,"Southampton Way, Camberwell.",SOUTHWARK,5.0,378000.0,395000.0,4.5,-0.3,-11.0,1,0,7600,10625,39.8,11.2,24,1,Low,,,16.9,33.3,14.3,2.85,1.0,house price sparse (<3 priced LSOAs)
+82,"Murray Grove, Hoxton",HACKNEY,3.29,480776.0,505504.0,5.1,-4.5,-10.3,5,1,7400,8500,14.9,-13.7,25,1,Low,Mid,Q4_both_flat,103.2,106.6,172.7,4.98,0.369,full
+83,Packington Street.,HACKNEY;ISLINGTON,5.12,800380.0,703102.0,-12.2,-22.9,-27.6,5,1,7950,11375,43.1,14.5,14,1,Low,High,Q3_retail_only,6.2,10.3,28.2,2.63,0.924,full
+84,"Pied Heath Road, Hillingdon.",HILLINGDON,6.0,415000.0,537500.0,29.5,4.5,14.0,1,0,,,,,0,0,,,,-2.6,4.0,33.3,3.92,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+85,"Caledonian Road, Islington.",ISLINGTON,3.67,539737.0,703264.0,30.3,19.5,14.8,6,1,16000,19250,20.3,-8.3,104,1,High,High,Q2_residential_only,-12.6,5.0,23.4,2.59,1.0,full
+86,"New North Road, Shepperton Road, Islington",ISLINGTON,4.13,810823.0,985312.0,21.5,10.7,6.0,4,1,10750,15750,46.5,17.9,14,1,Mid,High,Q1_both_up,-5.6,40.5,-3.1,2.08,1.0,full
+87,Highbury Park.,HACKNEY;ISLINGTON,6.1,691882.0,784521.0,13.4,2.9,-2.1,9,1,11750,14750,25.5,-3.1,105,1,Mid,High,Q2_residential_only,-14.7,0.1,8.6,2.58,1.0,full
+88,"Roehampton High Street, Roehampton.",WANDSWORTH,2.5,428798.0,532409.0,24.2,19.3,8.7,5,1,10125,12750,25.9,-2.7,40,1,Low,Mid,Q2_residential_only,18.7,29.0,14.2,5.86,1.0,full
+89,"Green Lanes (Compton Road), Winchmore Hill",ENFIELD,6.36,519159.0,657696.0,26.7,3.3,11.2,4,1,20250,22125,9.3,-19.3,54,1,High,High,Q2_residential_only,11.0,9.2,44.0,2.52,1.0,full
+90,"Fulwell, Hampton",RICHMOND UPON THAMES,7.59,517638.0,633640.0,22.4,6.2,6.9,3,1,,,,,0,0,,High,,-12.1,-1.0,7.2,1.43,1.0,few retail units (<10)
+91,"Wandsworth Road (Wandsworth Road station), Wandsworth.",LAMBETH,3.95,522346.0,529741.0,1.4,-7.1,-14.1,5,1,12000,14750,22.9,-5.7,31,1,Mid,High,Q4_both_flat,-16.5,-3.4,5.5,3.06,1.0,full
+92,"Strawberry Hill, Twickenham",RICHMOND UPON THAMES,9.0,513864.0,934081.0,81.8,65.6,66.3,2,0,9600,10125,5.5,-23.1,8,0,,,,-10.3,20.0,25.0,1.38,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+93,Topsfield Parade.,HARINGEY,4.21,516179.0,581018.0,12.6,-3.5,-2.9,3,1,9450,13750,45.5,16.9,38,1,Low,High,Q3_retail_only,-5.9,10.1,6.7,2.98,1.0,full
+94,"St Margaret’s Road, St Margarets.",RICHMOND UPON THAMES,9.17,620506.0,736221.0,18.6,2.5,3.2,4,1,14250,19750,38.6,10.0,55,1,Mid,High,Q1_both_up,-13.2,16.5,0.3,1.23,1.0,full
+95,"Coombe Lane + Kingston Road, Raynes Park.",MERTON,7.12,511351.0,566530.0,10.8,-10.1,-4.7,5,1,13000,18000,38.5,9.9,99,1,Mid,Mid,Q3_retail_only,-0.7,24.5,34.5,2.24,1.0,full
+96,"High Street, Hornsey.",HARINGEY,4.32,489515.0,494053.0,0.9,-15.2,-14.6,6,1,12625,17750,40.6,12.0,76,1,Mid,Mid,Q3_retail_only,-3.8,42.1,-12.9,2.89,0.8,full
+97,Brecknock Road & York Way.,CAMDEN;ISLINGTON,4.02,508682.0,594744.0,16.9,9.9,1.4,8,1,14000,15000,7.1,-21.5,63,1,Mid,Mid,Q2_residential_only,-8.5,-1.1,28.8,3.29,0.928,full
+98,Kentish Town Road.,CAMDEN,3.05,629113.0,582543.0,-7.4,-12.7,-22.9,6,1,17375,19500,12.2,-16.4,50,1,High,High,Q4_both_flat,-8.9,-1.8,24.2,3.52,1.0,full
+99,"Bridge Road, Wembley Park.",BRENT,3.38,351816.0,401738.0,14.2,-6.2,-1.3,6,1,19500,26750,37.2,8.6,33,1,High,Low,Q3_retail_only,-7.1,17.2,27.7,5.56,0.283,full
+100,"Nightingale Lane, Wandsworth Common.",WANDSWORTH,8.81,868196.0,1101775.0,26.9,22.1,11.4,6,1,26000,33250,27.9,-0.7,41,1,High,High,Q2_residential_only,-14.2,-21.2,3.1,1.2,1.0,full
+101,"Snakes Lane, Woodford.",REDBRIDGE,6.1,487375.0,566321.0,16.2,-8.8,0.7,7,1,15250,22125,45.1,16.5,78,1,High,Mid,Q3_retail_only,-0.5,-16.8,41.4,3.29,1.0,full
+102,"Bath Road, Hounslow West.",HOUNSLOW,3.66,406697.0,486522.0,19.6,-4.7,4.1,4,1,13500,24750,83.3,54.7,67,1,Mid,Mid,Q3_retail_only,9.0,26.6,54.8,3.09,1.0,full
+103,"High Road, Seven Kings.",BARKING AND DAGENHAM;HAVERING;REDBRIDGE,3.36,314352.0,414727.0,31.9,6.1,16.4,25,1,10000,15000,50.0,21.4,556,1,Low,Low,Q1_both_up,15.9,52.0,33.4,5.18,1.0,full
+104,"St John’s Road, Uxbridge.",BUCKINGHAMSHIRE;HILLINGDON,3.09,339959.0,363841.0,7.0,-17.4,-8.5,3,1,,,,,0,0,,Low,,-5.4,1.8,11.6,4.84,0.937,few retail units (<10)
+105,"Vicarage Farn Road, Heston.",HOUNSLOW,3.39,356222.0,392664.0,10.2,-14.1,-5.3,3,1,7400,11500,55.4,26.8,27,1,Low,Low,Q3_retail_only,12.0,57.1,14.1,5.26,1.0,full
+106,"South Road, Isleworth.",HOUNSLOW,5.0,541315.0,521911.0,-3.6,-27.9,-19.1,2,0,8900,10750,20.8,-7.8,31,1,Low,,,9.3,31.0,-2.4,2.17,1.0,house price sparse (<3 priced LSOAs)
+107,"High Street, Whitton.",RICHMOND UPON THAMES,7.58,568155.0,709378.0,24.9,8.7,9.4,5,1,16500,19250,16.7,-11.9,110,1,High,High,Q2_residential_only,-1.4,9.6,14.6,1.78,1.0,full
+108,"Chase Cross Road, Collier Road.",HAVERING,6.03,344957.0,449518.0,30.3,-0.6,14.8,5,1,14500,19625,35.3,6.7,78,1,High,Low,Q3_retail_only,8.8,-9.7,38.8,3.05,1.0,full
+109,"Kingsley Road + Spring Grove Road, Hounslow.",HOUNSLOW,4.02,363251.0,447236.0,23.1,-1.2,7.6,5,1,9300,13250,42.5,13.9,43,1,Low,Low,Q3_retail_only,-6.6,41.4,17.5,3.12,1.0,full
+110,"Cartlton Drive, Barkingside",REDBRIDGE,5.14,369551.0,456022.0,23.4,-1.6,7.9,3,1,,,,,0,0,,Low,,-1.9,15.0,72.3,3.77,1.0,few retail units (<10)
+111,"Forest Road, Fairlop",REDBRIDGE,5.17,384461.0,484526.0,26.0,1.0,10.5,3,1,,,,,0,0,,Low,,12.2,19.9,19.4,3.26,1.0,few retail units (<10)
+112,"New North Road, Hainault",REDBRIDGE,5.61,356143.0,423276.0,18.8,-6.2,3.4,3,1,15125,16250,7.4,-21.2,15,1,High,Low,Q4_both_flat,14.3,19.0,12.6,3.77,1.0,full
+113,"Manor Road, Grange Hill",EPPING FOREST;REDBRIDGE,6.89,490909.0,723718.0,47.4,26.3,31.9,3,1,9000,14000,55.6,27.0,21,1,Low,Mid,Q1_both_up,3.4,-25.0,33.3,2.24,0.09,full
+114,"Lancaster Road & Baker Street & Chase Side, Enfield.",ENFIELD,5.64,414344.0,492498.0,18.9,-4.5,3.4,11,1,10000,13000,30.0,1.4,152,1,Low,Mid,Q3_retail_only,1.7,4.8,24.2,2.72,1.0,full
+115,"London Road + St John’s Road, Isleworth.",HOUNSLOW,5.84,441733.0,471104.0,6.6,-17.7,-8.8,7,1,12750,18000,41.2,12.6,45,1,Mid,Mid,Q3_retail_only,-4.6,16.7,18.8,2.61,0.69,full
+116,"Windmill Hill, Enfield.",ENFIELD,5.79,415433.0,456994.0,10.0,-13.4,-5.5,3,1,19750,23500,19.0,-9.6,22,1,High,Mid,Q4_both_flat,-0.7,13.8,32.1,3.55,1.0,full
+117,"Ordnance Road, Enfield Lock",ENFIELD,1.61,315532.0,405955.0,28.7,5.3,13.2,6,1,10000,10500,5.0,-23.6,27,1,Low,Low,Q2_residential_only,19.0,70.7,23.6,5.06,1.0,full
+118,"Heston Road, Heston.",HOUNSLOW,3.78,374081.0,533811.0,42.7,18.3,27.2,3,1,9050,13000,43.6,15.0,33,1,Low,Low,Q1_both_up,7.9,45.3,17.1,3.24,1.0,full
+119,"Thurston Road, Southall.",EALING,3.63,397875.0,563563.0,41.6,26.6,26.2,2,0,12500,14250,14.0,-14.6,17,1,Mid,,,12.7,19.9,18.0,3.79,1.0,house price sparse (<3 priced LSOAs)
+120,"South Street, Ponders End",ENFIELD,2.0,306293.0,346562.0,13.1,-10.2,-2.3,4,1,,,,,0,0,,Low,,11.6,15.5,7.3,5.46,0.467,few retail units (<10)
+121,"Vera Avenue, The Grangeway, Grange Park",ENFIELD,9.0,745000.0,786500.0,5.6,-17.8,-9.9,1,0,9100,13500,48.4,19.8,17,1,Low,,,-8.4,0.0,14.3,3.03,1.0,house price sparse (<3 priced LSOAs)
+122,"Lady Margaret Road, Greenford.",EALING,2.37,329416.0,434310.0,31.8,16.8,16.3,3,1,15500,22000,41.9,13.3,37,1,High,Low,Q1_both_up,13.0,18.2,8.9,4.65,1.0,full
+123,"Cannon Hill, Southgate",ENFIELD,8.61,727636.0,798374.0,9.7,-13.7,-5.8,2,0,14500,16500,13.8,-14.8,30,1,High,,,-1.1,33.3,20.0,1.62,1.0,house price sparse (<3 priced LSOAs)
+124,"Bittacy Hill, Dollis Road, Mill Hill East",BARNET,4.55,516149.0,566096.0,9.7,-7.5,-5.8,3,1,12500,15875,27.0,-1.6,26,1,Mid,High,Q4_both_flat,29.7,50.2,22.8,2.77,1.0,full
+125,"Yeading Lane & Church Road, Yeading.",EALING,2.38,379455.0,470145.0,23.9,8.8,8.4,3,1,12750,17500,37.3,8.7,27,1,Mid,Low,Q1_both_up,1.1,11.1,0.0,5.79,1.0,full
+126,"Masons Hills, Bromley.",BROMLEY,7.83,400188.0,547411.0,36.8,14.2,21.3,3,1,9700,14875,53.4,24.8,16,1,Low,Mid,Q1_both_up,-3.8,-5.9,18.3,1.87,1.0,full
+127,"Kingshill Avenue, Hillingdon.",HILLINGDON,4.2,399906.0,517915.0,29.5,4.5,14.0,2,0,10500,15750,50.0,21.4,35,1,Mid,,,20.8,60.0,45.5,4.21,1.0,house price sparse (<3 priced LSOAs)
+128,"Inverton Road, Camberwell.",SOUTHWARK,5.47,459744.0,535677.0,16.5,11.8,1.0,2,0,8000,10250,28.1,-0.5,5,0,,,,2.0,60.0,50.0,2.66,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+129,"Underhill Road, Dulwich.",SOUTHWARK,6.41,664377.0,850452.0,28.0,23.2,12.5,3,1,7500,9500,26.7,-1.9,5,0,,High,,-11.4,0.6,-16.1,1.48,1.0,few retail units (<10)
+130,"Anerley Road, Anerley.",BROMLEY,2.94,308094.0,350993.0,13.9,-8.7,-1.6,4,1,6650,10250,54.1,25.5,15,1,Low,Low,Q3_retail_only,-3.3,16.1,29.4,5.31,0.895,full
+131,"Sydenham Road, Bell Green",LEWISHAM,3.21,368597.0,452378.0,22.7,5.2,7.2,6,1,7450,9200,23.5,-5.1,33,1,Low,Low,Q2_residential_only,1.7,-4.2,5.3,4.53,1.0,full
+132,"Brockley Road (Crofton Park Station), Crofton Park",LEWISHAM,5.72,509278.0,621738.0,22.1,4.6,6.6,3,1,9300,12250,31.7,3.1,54,1,Low,Mid,Q1_both_up,-5.6,21.7,6.7,3.2,1.0,full
+133,"Wapping High Street, Wapping.",TOWER HAMLETS,6.91,606627.0,565121.0,-6.8,-14.0,-22.3,3,1,15000,18000,20.0,-8.6,11,1,High,High,Q4_both_flat,-2.4,28.9,-11.1,1.32,1.0,full
+134,"Penge Road, Norwood.",BROMLEY;CROYDON,2.99,336879.0,420349.0,24.8,3.7,9.3,3,1,5150,9600,86.4,57.8,10,1,Low,Low,Q1_both_up,-7.1,-4.2,16.1,4.17,1.0,full
+135,"Muirkirk Road, Catford.",LEWISHAM,5.03,418993.0,536210.0,28.0,10.5,12.5,3,1,8100,8800,8.6,-20.0,32,1,Low,Mid,Q2_residential_only,1.3,1.9,65.7,3.87,1.0,full
+136,"Limpsfield Road, Warlingham",CROYDON;TANDRIDGE,7.63,432224.0,516959.0,19.6,-1.4,4.1,3,1,12000,15250,27.1,-1.5,37,1,Mid,Mid,Q4_both_flat,4.7,-5.9,0.0,2.87,0.638,full
+137,"Selsdon Park Road, Addington.",CROYDON,6.51,326638.0,374551.0,14.7,-6.1,-0.8,3,1,14500,17500,20.7,-7.9,21,1,High,Low,Q4_both_flat,-14.2,-0.0,-14.7,1.54,1.0,full
+138,"Chatterton Road, Bromley.",BROMLEY,7.23,346033.0,454040.0,31.2,8.6,15.7,2,0,7850,14000,78.3,49.7,53,1,Low,,,0.0,-9.7,21.7,1.28,1.0,house price sparse (<3 priced LSOAs)
+139,"Kirkdale, Sydenham.",LEWISHAM,4.25,392652.0,546594.0,39.2,21.7,23.7,5,1,6350,9300,46.5,17.9,46,1,Low,Mid,Q1_both_up,0.7,9.4,7.6,3.62,1.0,full
+140,"Bromley Road (Whitefoot Lane), Beckenham",LEWISHAM,3.24,397469.0,503788.0,26.7,9.2,11.3,4,1,,,,,0,0,,Mid,,4.5,27.4,7.5,3.39,1.0,few retail units (<10)
+141,"Bromley Road (Downham Way), Beckenham",LEWISHAM,2.67,314645.0,412014.0,30.9,13.4,15.5,4,1,11000,11750,6.8,-21.8,64,1,Mid,Low,Q2_residential_only,5.8,25.4,10.4,4.66,1.0,full
+142,"Western Avenue (Park Royal), Ealing",EALING,3.2,511125.0,578919.0,13.3,-1.8,-2.2,3,1,18000,21625,20.1,-8.5,12,1,High,Mid,Q4_both_flat,-3.1,-15.7,33.3,5.14,1.0,full
+143,"Plaistow Lane, Sundridge Park.",BROMLEY,5.64,412920.0,471427.0,14.2,-8.5,-1.3,5,1,10500,13000,23.8,-4.8,27,1,Mid,Mid,Q4_both_flat,-3.3,-7.6,7.7,2.72,1.0,full
+144,"Dudden Hill Lane, Dollis Hill",BRENT,2.68,480539.0,529684.0,10.2,-10.2,-5.3,3,1,,,,,0,0,,Mid,,0.1,-12.8,39.4,7.13,1.0,few retail units (<10)
+145,"Bromley Road + Randlesdown Road, Beckenham.",LEWISHAM,3.16,453207.0,527283.0,16.3,-1.2,0.9,3,1,10500,11000,4.8,-23.8,45,1,Mid,Mid,Q4_both_flat,-3.6,-3.8,9.7,5.51,1.0,full
+146,"Perry Hill, Catford.",LEWISHAM,2.97,381351.0,467373.0,22.6,5.1,7.1,6,1,7300,8400,15.1,-13.5,21,1,Low,Low,Q2_residential_only,-6.2,-16.2,-3.4,4.48,1.0,full
+147,"Bromley Road, Shortlands.",BROMLEY,7.49,442298.0,530694.0,20.0,-2.6,4.5,4,1,8500,13750,61.8,33.2,31,1,Low,Mid,Q3_retail_only,4.1,7.6,-11.3,1.56,1.0,full
+148,"Nunhead Lane, Nunhead.",SOUTHWARK,3.24,478671.0,546267.0,14.1,9.4,-1.4,4,1,7400,13500,82.4,53.8,44,1,Low,Mid,Q1_both_up,0.0,18.5,-15.8,3.41,1.0,full
+149,"Brockley Road (Adelaide Avenue), Crofton Park",LEWISHAM,5.0,488155.0,561681.0,15.1,-2.4,-0.4,4,1,11500,15500,34.8,6.2,31,1,Mid,Mid,Q3_retail_only,2.4,-12.9,38.5,2.92,1.0,full
+150,"Old Kent Road, New Cross HS",SOUTHWARK,3.1,388295.0,498551.0,28.4,23.6,12.9,3,1,6600,9150,38.6,10.0,10,1,Low,Low,Q1_both_up,8.8,2.5,69.7,3.55,1.0,full
+151,"Station Approach, Hayes.",BROMLEY,9.49,561521.0,667449.0,18.9,-3.8,3.4,3,1,18750,16750,-10.7,-39.3,64,1,High,High,Q4_both_flat,-5.0,6.4,19.6,1.16,1.0,full
+152,"Evelina Road, Nunhead.",LEWISHAM;SOUTHWARK,3.34,516183.0,501549.0,-2.8,-8.9,-18.3,4,1,5700,10500,84.2,55.6,17,1,Low,High,Q3_retail_only,0.6,16.4,-11.2,3.31,1.0,full
+153,"Brockley Road, Brockley.",LEWISHAM,4.6,456714.0,563872.0,23.5,6.0,8.0,5,1,11500,12750,10.9,-17.7,55,1,Mid,Mid,Q2_residential_only,-7.8,4.7,4.5,3.83,1.0,full
+154,"Freemasons Road, Custom House.",NEWHAM,2.48,325258.0,310606.0,-4.5,-25.0,-20.0,3,1,10625,15500,45.9,17.3,20,1,Mid,Low,Q3_retail_only,-4.8,-2.4,38.2,9.17,0.92,full
+155,"Southwark Park road, Southwark.",SOUTHWARK,2.39,383453.0,523794.0,36.6,31.8,21.1,6,1,10750,12500,16.3,-12.3,77,1,Mid,Low,Q2_residential_only,-14.2,-23.4,15.4,2.85,1.0,full
+156,"Jamaica Road, Bermondsey.",SOUTHWARK,3.0,434048.0,560495.0,29.1,24.4,13.6,4,1,10000,14500,45.0,16.4,33,1,Low,Mid,Q1_both_up,3.8,81.1,45.1,2.11,0.989,full
+157,"Links Way, Eden Park.",BROMLEY,8.99,618258.0,709915.0,14.8,-7.8,-0.7,3,1,6450,14750,128.7,100.1,24,1,Low,High,Q3_retail_only,4.7,10.3,-5.9,2.16,1.0,full
+158,"Greenwich High Road & Royal Hill, Greenwich.",GREENWICH,5.76,641789.0,669834.0,4.4,-7.8,-11.1,5,1,21500,22500,4.7,-23.9,166,1,High,High,Q4_both_flat,-16.7,20.8,3.6,2.18,0.865,full
+159,"Greenwich South Street, Blackheath.",GREENWICH,6.0,503047.0,654060.0,30.0,17.8,14.5,2,0,7600,8600,13.2,-15.4,37,1,Low,,,-19.5,12.5,0.0,3.01,1.0,house price sparse (<3 priced LSOAs)
+160,"High Street, Green Street.",BROMLEY,8.5,482921.0,598536.0,23.9,1.3,8.4,3,1,8800,11500,30.7,2.1,35,1,Low,Mid,Q1_both_up,-18.6,-65.5,-17.2,0.95,1.0,full
+161,"Queensway & Station Square, Petts Wood.",BROMLEY,8.36,643229.0,747520.0,16.2,-6.4,0.7,5,1,15250,18750,23.0,-5.6,141,1,High,High,Q4_both_flat,-6.3,-5.8,17.5,2.05,1.0,full
+162,"Hertford Road (Sutherland Road), Edmonton",ENFIELD,1.39,317563.0,398073.0,25.4,2.0,9.9,4,1,11875,15125,27.4,-1.2,24,1,Mid,Low,Q2_residential_only,44.0,11.6,49.9,8.35,1.0,full
+163,"New Cross Road (Avonley Road, Queen's Road), New Cross Gate.",LEWISHAM,2.75,413595.0,493251.0,19.3,1.8,3.8,6,1,11000,11250,2.3,-26.3,69,1,Mid,Mid,Q2_residential_only,-8.4,-4.0,25.1,4.91,1.0,full
+164,"Uxbridge Road, Harrow.",HARROW,7.43,401076.0,513662.0,28.1,6.4,12.6,4,1,25000,33750,35.0,6.4,69,1,High,Mid,Q1_both_up,-12.3,-18.4,-3.5,2.34,1.0,full
+165,"Burnt Ash Hill, Lee.",LEWISHAM,5.97,407663.0,489014.0,20.0,2.5,4.5,3,1,10075,13000,29.0,0.4,31,1,Low,Mid,Q1_both_up,-11.3,-13.5,-25.0,3.18,1.0,full
+166,"Whitchurch Lane, Stanmore Marsh, Canons Park",HARROW,6.71,620628.0,646053.0,4.1,-17.6,-11.4,6,1,12250,14750,20.4,-8.2,35,1,Mid,High,Q4_both_flat,10.4,28.6,0.7,2.45,0.448,full
+167,"Blackfen Road, Bexley.",BEXLEY,7.81,349071.0,437084.0,25.2,-3.6,9.7,5,1,10000,11250,12.5,-16.1,92,1,Low,Low,Q4_both_flat,-4.2,-12.1,33.8,1.34,1.0,full
+168,"Headstone Lane, Harrow",HARROW,4.4,410127.0,502918.0,22.6,0.9,7.1,2,0,6550,8600,31.3,2.7,9,0,,,,-7.7,-9.4,-1.6,4.61,0.65,house price sparse (<3 priced LSOAs); few retail units (<10)
+169,"Windermere Avenue, South Kenton",BRENT,5.88,547470.0,594821.0,8.6,-11.8,-6.8,3,1,12000,16250,35.4,6.8,13,1,Mid,High,Q3_retail_only,2.6,-1.9,89.0,2.65,1.0,full
+170,"East Lane, North Wembley",BRENT,2.91,313427.0,376051.0,20.0,-0.5,4.5,4,1,15625,21250,36.0,7.4,16,1,High,Low,Q3_retail_only,4.8,4.9,39.4,5.66,1.0,full
+171,"The Broadway, Hendon.",BARNET,3.35,406594.0,426886.0,5.0,-12.2,-10.5,5,1,12500,15750,26.0,-2.6,82,1,Mid,Mid,Q4_both_flat,20.2,27.5,77.8,5.38,1.0,full
+172,"Gunnersbury, Hounslow",HOUNSLOW,6.02,597570.0,550305.0,-7.9,-32.3,-23.4,2,0,,,,,0,0,,,,-6.7,0.0,-5.3,1.98,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+173,"Uxbridge Road, Ealing Common",EALING,5.55,589918.0,681531.0,15.5,0.4,0.0,2,0,14250,19750,38.6,10.0,42,1,Mid,,,-12.7,6.7,-11.1,2.39,1.0,house price sparse (<3 priced LSOAs)
+174,"North Acton, Ealing",EALING,3.41,312907.0,332696.0,6.3,-8.8,-9.2,3,1,20750,29250,41.0,12.4,17,1,High,Low,Q3_retail_only,7.7,10.9,38.7,5.18,0.001,full
+175,"North Ealing, Ealing",EALING,6.97,726581.0,1057289.0,45.5,30.4,30.0,5,1,16500,16000,-3.0,-31.6,15,1,High,High,Q2_residential_only,-12.7,6.7,-11.1,2.97,1.0,full
+176,"Burnt Ash Lane, Sundridge Park.",BROMLEY,4.21,353685.0,443045.0,25.3,2.6,9.8,2,0,13250,18250,37.7,9.1,25,1,Mid,,,-9.9,14.3,14.3,4.29,1.0,house price sparse (<3 priced LSOAs)
+177,"Hillreach, Woolwich.",GREENWICH,2.33,237784.0,330179.0,38.9,26.7,23.4,3,1,7800,9400,20.5,-8.1,13,1,Low,Low,Q2_residential_only,-11.1,16.7,65.4,5.31,1.0,full
+178,"Crofton Road, Locksbottom.",BROMLEY,10.0,780300.0,776824.0,-0.4,-23.1,-15.9,3,1,17750,21500,21.1,-7.5,44,1,High,High,Q4_both_flat,6.4,-11.1,21.7,1.05,1.0,full
+179,"Lee High Road, Lee.",LEWISHAM,4.21,445827.0,512280.0,14.9,-2.6,-0.6,5,1,8350,12750,52.7,24.1,37,1,Low,Mid,Q3_retail_only,-15.1,1.6,-2.1,3.75,1.0,full
+180,"Chislehurst High Street, Chislehurst.",BROMLEY,9.05,581106.0,724516.0,24.7,2.1,9.2,3,1,18125,23750,31.0,2.4,61,1,High,High,Q1_both_up,-7.8,-14.6,33.3,1.62,1.0,full
+181,"Nightingale Place, Woolwich.",GREENWICH,2.74,270045.0,321035.0,18.9,6.7,3.4,10,1,7400,9300,25.7,-2.9,70,1,Low,Low,Q2_residential_only,8.7,8.8,13.5,4.9,1.0,full
+182,"Sidcup Road, New Eltham.",GREENWICH,5.42,403743.0,496100.0,22.9,10.7,7.4,2,0,9400,12500,33.0,4.4,13,1,Low,,,-5.1,0.0,33.3,2.9,1.0,house price sparse (<3 priced LSOAs)
+183,"Nuxley Road, Belvedere.",BEXLEY,3.0,250045.0,300111.0,20.0,-8.8,4.5,2,0,8000,10250,28.1,-0.5,63,1,Low,,,1.3,28.0,-13.0,2.92,1.0,house price sparse (<3 priced LSOAs)
+184,"Charlton Church Lane, Charlton.",GREENWICH,4.63,433980.0,486893.0,12.2,-0.0,-3.3,5,1,6500,11250,73.1,44.5,25,1,Low,Mid,Q3_retail_only,-0.2,88.7,-6.2,2.97,0.965,full
+185,"Hoxton Street, Hoxton.",HACKNEY,3.46,533038.0,522678.0,-1.9,-11.6,-17.4,8,1,13500,19250,42.6,14.0,122,1,Mid,High,Q3_retail_only,-14.0,4.6,11.6,3.65,0.888,full
+186,"Elgin Avenue, Randolph Avenue, Maida Vale",WESTMINSTER,3.46,727932.0,619592.0,-14.9,,-30.4,2,0,25125,31000,23.4,-5.2,16,1,High,,,-2.2,22.3,-3.5,2.85,1.0,house price sparse (<3 priced LSOAs)
+187,"Clifton Road, Maida Vale",WESTMINSTER,7.87,1088558.0,1093577.0,0.5,,-15.0,4,0,42750,70250,64.3,35.7,30,1,High,,,-9.0,15.2,-2.3,1.09,1.0,no house-price
+188,"Porchester Road, Royal Oak",WESTMINSTER,4.0,620000.0,540900.0,-12.8,,-28.3,1,0,,,,,0,0,,,,-2.6,-3.2,26.8,2.02,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+189,"Chamberlayne Road, Kensal Rise",BRENT,4.09,1197159.0,1396407.0,16.6,-3.8,1.2,4,1,15500,20250,30.6,2.0,65,1,High,High,Q3_retail_only,0.5,10.4,19.9,3.84,1.0,full
+190,"Kennington Lane & Harleyford Road, Kennington",LAMBETH,3.58,542098.0,641287.0,18.3,9.8,2.8,4,1,,,,,0,0,,High,,8.2,45.1,6.3,4.1,0.911,few retail units (<10)
+191,"Commercial Road, Limehouse.",TOWER HAMLETS,2.62,422615.0,588804.0,39.3,32.2,23.8,7,1,14125,14500,2.7,-25.9,39,1,Mid,Mid,Q2_residential_only,-4.4,10.4,52.0,3.83,1.0,full
+192,"Clapham Road, Kennington",LAMBETH,4.49,519247.0,516789.0,-0.5,-9.0,-16.0,4,1,14500,16750,15.5,-13.1,26,1,High,High,Q4_both_flat,-6.8,13.1,22.0,2.1,1.0,full
+193,"Kennington Park Road, Newington",LAMBETH;SOUTHWARK,3.85,522652.0,580615.0,11.1,3.8,-4.4,5,1,9950,13375,34.4,5.8,6,0,,High,,6.3,35.2,19.4,3.03,1.0,few retail units (<10)
+194,"Old Dover Road, Blackheath",GREENWICH,5.33,462228.0,582630.0,26.0,13.9,10.6,3,1,8600,9000,4.7,-23.9,9,0,,Mid,,-5.8,8.7,46.2,3.23,1.0,few retail units (<10)
+195,"Wilton Road & Harrow Manorway, Abbey Wood",BEXLEY;GREENWICH,3.91,337043.0,421319.0,25.0,6.4,9.5,6,1,7600,9850,29.6,1.0,28,1,Low,Low,Q1_both_up,-1.2,19.9,20.0,2.9,1.0,full
+196,"Barnehurst Road, Bexleyheath",BEXLEY,8.68,388042.0,503925.0,29.9,1.1,14.4,3,1,7600,9800,28.9,0.3,19,1,Low,Low,Q1_both_up,3.7,7.8,27.4,0.73,1.0,full
+197,"Midfield Parade, Bexleyheath",BEXLEY,9.0,402069.0,491308.0,22.2,-6.6,6.7,4,1,9800,12125,23.7,-4.9,12,1,Low,Mid,Q4_both_flat,5.7,17.8,15.4,1.06,1.0,full
+198,"Long Lane & Heversham Road, Bexleyheath",BEXLEY,9.39,406998.0,474641.0,16.6,-12.2,1.1,3,1,8200,11500,40.2,11.6,21,1,Low,Mid,Q3_retail_only,-4.3,16.7,0.0,1.16,1.0,full
+199,"East India Dock Road & Chrisp Street, Poplar.",TOWER HAMLETS,2.37,382775.0,383189.0,0.1,-7.0,-15.4,5,1,13500,15250,13.0,-15.6,111,1,Mid,Low,Q4_both_flat,4.6,32.2,30.1,4.62,0.868,full
+200,"Burdett Road, Mile End.",TOWER HAMLETS,4.0,525000.0,575000.0,9.5,2.4,-6.0,1,0,10750,14250,32.6,4.0,49,1,Mid,,,-18.9,14.3,21.7,3.24,1.0,house price sparse (<3 priced LSOAs)
+201,"Westmount Road, Eltham.",GREENWICH,7.53,559578.0,721346.0,28.9,16.7,13.4,4,1,9100,11750,29.1,0.5,27,1,Low,High,Q1_both_up,-11.0,3.7,-12.3,1.47,1.0,full
+202,"High Street, Powis Street, Woolwich New Road + Thomas Street, Woolwich",GREENWICH,3.07,365743.0,333864.0,-8.7,-20.9,-24.2,8,1,13375,17375,29.9,1.3,286,1,Mid,Low,Q3_retail_only,8.7,8.4,12.7,6.17,0.783,full
+203,"Barking Road (Balaam Street), Plaistow",NEWHAM,1.87,327284.0,397664.0,21.5,1.0,6.0,7,1,9500,13000,36.8,8.2,130,1,Low,Low,Q1_both_up,15.2,1.9,24.6,6.6,1.0,full
+204,"Roman Road & Globe Road, Bethnal Green",TOWER HAMLETS,2.59,436570.0,479463.0,9.8,2.7,-5.7,9,1,12250,17625,43.9,15.3,106,1,Mid,Mid,Q1_both_up,-1.7,4.3,32.9,4.44,1.0,full
+205,"Hackney Road, Hackney.",HACKNEY;TOWER HAMLETS,3.7,587455.0,661232.0,12.6,4.4,-2.9,8,1,11500,15000,30.4,1.8,136,1,Mid,High,Q1_both_up,-5.7,-1.2,37.2,3.96,0.744,full
+206,"Goldsmiths Row & Broadway Market, Hackney.",HACKNEY;TOWER HAMLETS,2.94,574394.0,637426.0,11.0,1.8,-4.5,4,1,13500,22250,64.8,36.2,68,1,Mid,High,Q1_both_up,-0.6,8.2,25.3,4.68,1.0,full
+207,"Kingsland Road/Kingsland High Street/Balls Pond Road/Dalston Lane, Dalston",HACKNEY;ISLINGTON,3.55,539066.0,599012.0,11.1,1.3,-4.4,19,1,14750,21250,44.1,15.5,479,1,High,High,Q1_both_up,-2.7,22.6,32.8,3.4,0.75,full
+208,"Kingsland Road, Haggerston",HACKNEY,2.89,426877.0,471647.0,10.5,0.8,-5.0,6,1,7600,11000,44.7,16.1,29,1,Low,Mid,Q1_both_up,-14.0,4.6,11.6,3.57,0.748,full
+209,"New North Road, East Road, Hoxton",HACKNEY,2.68,495344.0,392844.0,-20.7,-30.4,-36.2,4,1,,,,,0,0,,Mid,,103.2,106.6,172.7,4.64,0.991,few retail units (<10)
+210,"Southgate Road, De Beauvoir Town",HACKNEY;ISLINGTON,4.79,667152.0,848633.0,27.2,17.1,11.7,8,1,11750,16000,36.2,7.6,18,1,Mid,High,Q1_both_up,-13.2,4.9,15.7,2.41,0.583,full
+211,"Essex Road, Islington",ISLINGTON,1.75,495037.0,585577.0,18.3,7.5,2.8,4,1,15625,18000,15.2,-13.4,33,1,High,Mid,Q2_residential_only,-16.1,1.5,21.0,4.69,1.0,full
+212,"Green Lanes (Vicars Moor Lane), Winchmore Hill",ENFIELD,7.06,575864.0,734952.0,27.6,4.2,12.1,3,1,15125,19250,27.3,-1.3,49,1,High,High,Q2_residential_only,7.1,-3.8,22.9,2.71,1.0,full
+213,"Shacklewell Lane, Dalston.",HACKNEY,2.1,449405.0,454785.0,1.2,-8.5,-14.3,3,1,7800,13250,69.9,41.3,21,1,Low,Mid,Q3_retail_only,3.4,38.6,12.4,4.79,1.0,full
+214,"High Road, Stamford Hill / South Tottenham",HACKNEY;HARINGEY,1.05,454729.0,627935.0,38.1,25.5,22.6,6,1,15250,20750,36.1,7.5,115,1,High,Mid,Q1_both_up,32.0,9.5,28.8,5.23,1.0,full
+215,"High Road, West Green Road, Seven Sisters",HARINGEY,1.63,396118.0,525437.0,32.6,16.6,17.2,7,1,13250,19500,47.2,18.6,215,1,Mid,Mid,Q1_both_up,31.8,16.5,48.6,5.59,1.0,full
+216,"First Avenue, Bush Hill.",ENFIELD,3.02,403061.0,380712.0,-5.5,-28.9,-21.0,2,0,6700,9500,41.8,13.2,33,1,Low,,,0.8,-1.6,9.4,3.79,1.0,house price sparse (<3 priced LSOAs)
+217,"Silver Street, Silver Street.",ENFIELD,1.28,277049.0,333896.0,20.5,-2.9,5.0,3,1,9000,11750,30.6,2.0,27,1,Low,Low,Q3_retail_only,20.2,36.7,86.2,6.31,1.0,full
+218,"Allen Road, Stoke Newington",HACKNEY,4.93,585484.0,626101.0,6.9,-2.7,-8.6,5,1,7800,10250,31.4,2.8,5,0,,High,,1.4,30.0,6.2,3.18,1.0,few retail units (<10)
+219,"Broxley Rise, Honor Oak.",LEWISHAM;SOUTHWARK,6.65,505158.0,633379.0,25.4,14.3,9.9,5,1,8800,14250,61.9,33.3,58,1,Low,Mid,Q1_both_up,-8.0,-1.6,30.4,2.03,1.0,full
+220,"Seven Sisters Road, Seven Sisters.",HARINGEY,1.56,373954.0,398967.0,6.7,-9.4,-8.8,4,1,10750,15500,44.2,15.6,34,1,Mid,Low,Q3_retail_only,14.1,27.8,76.0,5.78,1.0,full
+221,"West Green Road, West Green.",HARINGEY,2.42,460017.0,538166.0,17.0,0.9,1.5,5,1,11750,15750,34.0,5.4,39,1,Mid,Mid,Q1_both_up,18.6,39.5,31.1,6.04,1.0,full
+222,"Lordship Lane, White Hart Lane.",HARINGEY,1.21,365547.0,462324.0,26.5,10.4,11.0,4,1,8950,13375,49.4,20.8,20,1,Low,Low,Q1_both_up,11.5,18.6,43.1,6.14,1.0,full
+223,"Lordship Lane, Wood Green.",HARINGEY,2.25,414448.0,549490.0,32.6,16.5,17.1,9,1,11750,14500,23.4,-5.2,97,1,Mid,Mid,Q2_residential_only,16.2,-3.5,53.8,5.99,1.0,full
+224,"Grove Park Road, Mottingham.",BROMLEY;GREENWICH,6.45,386483.0,467961.0,21.1,2.5,5.6,3,1,9000,13250,47.2,18.6,38,1,Low,Low,Q1_both_up,5.4,-4.4,48.4,2.43,1.0,full
+225,"Southborough Lane, Petts Wood.",BROMLEY,9.07,528134.0,621985.0,17.8,-4.8,2.3,2,0,10500,15500,47.6,19.0,23,1,Mid,,,-4.9,-7.0,19.5,1.97,1.0,house price sparse (<3 priced LSOAs)
+226,"Pickford Lane + Avenue Lane, Bexleyheath.",BEXLEY,8.81,401343.0,506924.0,26.3,-2.5,10.8,3,1,10500,12000,14.3,-14.3,54,1,Mid,Mid,Q4_both_flat,-2.5,-0.5,14.7,1.01,1.0,full
+227,"Wickham Lane, Plumstead.",GREENWICH,3.4,329986.0,422480.0,28.0,15.8,12.5,2,0,5200,8500,63.5,34.9,8,0,,,,6.8,11.1,-27.3,4.36,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+228,"Roman Road, Bow",TOWER HAMLETS,3.58,480721.0,622625.0,29.5,22.4,14.0,7,1,13625,15750,15.6,-13.0,196,1,Mid,Mid,Q2_residential_only,2.8,13.7,24.2,3.07,0.908,full
+229,"Springbank Road, Hither Green.",LEWISHAM,3.88,437205.0,497002.0,13.7,-3.8,-1.8,4,1,7200,7050,-2.1,-30.7,14,1,Low,Mid,Q4_both_flat,-10.9,-20.6,35.5,3.57,1.0,full
+230,"Main Road, Sidcup.",BEXLEY,8.53,378579.0,468573.0,23.8,-5.0,8.3,3,1,8600,9100,5.8,-22.8,22,1,Low,Low,Q4_both_flat,-11.0,-1.9,12.9,1.64,1.0,full
+231,"Stratheden Road, Old Dover Road + Westcombe Hill, Blackheath.",GREENWICH,5.95,499371.0,547183.0,9.6,-2.6,-5.9,3,1,10750,14000,30.2,1.6,45,1,Mid,Mid,Q3_retail_only,-18.7,-13.4,-0.6,2.27,1.0,full
+232,"Upton Lane, West Ham.",NEWHAM,2.78,407521.0,466012.0,14.4,-6.1,-1.1,4,1,7650,11000,43.8,15.2,12,1,Low,Mid,Q3_retail_only,21.6,22.8,59.8,5.62,1.0,full
+233,"Woodgrange Road & Romford Road, Forest Gate.",NEWHAM,2.35,387764.0,476689.0,22.9,2.4,7.4,13,1,12500,17375,39.0,10.4,246,1,Mid,Low,Q1_both_up,22.3,7.3,48.0,6.58,1.0,full
+234,"Bexley Road, Erith.",BEXLEY,3.12,309940.0,381197.0,23.0,-5.8,7.5,5,1,5900,7800,32.2,3.6,71,1,Low,Low,Q3_retail_only,1.6,10.6,-7.8,3.18,1.0,full
+235,"Bexley High Street, Bexley.",BEXLEY,7.33,364646.0,431446.0,18.3,-10.5,2.8,4,1,8600,11750,36.6,8.0,71,1,Low,Low,Q3_retail_only,-2.3,-11.1,18.5,2.25,1.0,full
+236,"Well Hall Road, Eltham.",GREENWICH,5.28,474037.0,620849.0,31.0,18.8,15.5,4,1,9700,12250,26.3,-2.3,49,1,Low,Mid,Q2_residential_only,-10.2,3.6,-16.9,2.26,1.0,full
+237,"Billet Road, Walthamstow.",WALTHAM FOREST,3.33,411479.0,484395.0,17.7,-7.0,2.2,3,1,9200,12000,30.4,1.8,11,1,Low,Mid,Q3_retail_only,19.2,24.4,0.0,4.54,1.0,full
+238,"Cotmandene Crescent, St Pauls Cray.",BROMLEY,2.04,323920.0,395538.0,22.1,-0.5,6.6,3,1,8100,9700,19.8,-8.8,43,1,Low,Low,Q4_both_flat,10.6,13.9,0.8,3.32,1.0,full
+239,"Romford Road, Stratford.",NEWHAM,2.79,377614.0,439519.0,16.4,-4.1,0.9,3,1,,,,,0,0,,Low,,12.6,5.3,14.3,5.57,1.0,few retail units (<10)
+240,"High Street, Plaistow.",NEWHAM,2.47,345259.0,400202.0,15.9,-4.6,0.4,7,1,6000,8700,45.0,16.4,29,1,Low,Low,Q3_retail_only,19.1,24.6,43.3,5.24,0.848,full
+241,"High Street South, East Ham.",NEWHAM,2.16,320232.0,432126.0,34.9,14.4,19.4,6,1,9600,14000,45.8,17.2,33,1,Low,Low,Q1_both_up,7.9,23.8,13.3,7.0,1.0,full
+242,"Church Road, Woodgrange Park.",NEWHAM,2.0,310960.0,443551.0,42.6,22.1,27.1,3,1,9800,10300,5.1,-23.5,12,1,Low,Low,Q2_residential_only,15.1,25.5,193.7,7.44,1.0,full
+243,"Romford Road, Little Ilford",NEWHAM,1.19,260225.0,421387.0,61.9,41.4,46.4,3,1,12250,13750,12.2,-16.4,47,1,Mid,Low,Q2_residential_only,28.4,29.0,86.7,8.56,1.0,full
+244,"Forest Road (Pembar Avenue), Blackhorse Road",WALTHAM FOREST,4.22,481519.0,667872.0,38.7,14.0,23.2,4,1,6900,12000,73.9,45.3,29,1,Low,Mid,Q1_both_up,40.8,60.8,72.9,4.0,0.585,full
+245,"High Street, St Mary Cray",BROMLEY,2.92,262614.0,349159.0,33.0,10.3,17.5,3,1,6700,15000,123.9,95.3,19,1,Low,Low,Q1_both_up,0.9,-0.6,33.3,3.35,1.0,full
+246,"Sidcup Hill, Sidcup.",BEXLEY,2.09,248499.0,329462.0,32.6,3.8,17.1,2,0,6600,9950,50.8,22.2,20,1,Low,,,7.0,0.0,-20.0,3.6,1.0,house price sparse (<3 priced LSOAs)
+247,"Blendon Road, Bexley.",BEXLEY,6.15,302600.0,434871.0,43.7,14.9,28.2,3,1,8100,11250,38.9,10.3,30,1,Low,Low,Q1_both_up,-4.5,-17.5,26.9,2.13,1.0,full
+248,"High Street North, East Ham & Barking Road (Greengate Street), Plaistow",NEWHAM,2.38,336798.0,439335.0,30.4,9.9,15.0,32,1,16500,26000,57.6,29.0,621,1,High,Low,Q1_both_up,48.1,81.9,70.7,6.21,0.869,full
+249,"Burnside Avenue, Walthamstow.",WALTHAM FOREST,3.0,369000.0,465000.0,26.0,1.3,10.5,1,0,,,,,0,0,,,,21.1,5.3,71.4,4.01,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+250,"Chingford Mount Road, Walthamstow.",WALTHAM FOREST,4.54,379783.0,508874.0,34.0,9.3,18.5,5,1,9000,14250,58.3,29.7,47,1,Low,Low,Q1_both_up,14.6,4.3,30.0,3.51,1.0,full
+251,"Brewery Road, Plumstead.",GREENWICH,2.76,287794.0,395493.0,37.4,25.2,21.9,3,1,7550,10000,32.5,3.9,16,1,Low,Low,Q1_both_up,28.0,118.8,40.2,4.79,1.0,full
+252,"Old Church Road, Chingford.",WALTHAM FOREST,4.65,393096.0,490783.0,24.9,0.1,9.4,4,1,16000,18000,12.5,-16.1,143,1,High,Mid,Q2_residential_only,5.5,-1.4,3.2,4.19,1.0,full
+253,"Forest Road & Palmerston Road, Walthamstow",WALTHAM FOREST,4.1,486168.0,667956.0,37.4,12.7,21.9,6,1,6700,11250,67.9,39.3,62,1,Low,Mid,Q1_both_up,33.1,93.1,-2.9,5.59,1.0,full
+254,"Station Road, Belvedere.",BEXLEY,4.1,204640.0,284816.0,39.2,10.4,23.7,3,1,6300,7600,20.6,-8.0,23,1,Low,Low,Q2_residential_only,1.3,28.0,-13.0,3.38,1.0,full
+255,"Kings Head Hill, Chingford.",ENFIELD;WALTHAM FOREST,3.98,291374.0,332593.0,14.1,-10.5,-1.3,4,1,11000,13750,25.0,-3.6,7,0,,Low,,-2.4,12.2,2.8,4.31,0.999,few retail units (<10)
+256,"Plumstead Common Road, Plumstead.",GREENWICH,3.36,364542.0,457814.0,25.6,13.4,10.1,5,1,5150,8500,65.0,36.4,27,1,Low,Low,Q1_both_up,10.7,38.7,19.2,3.9,1.0,full
+257,"Grove Green Road, Leytonstone.",WALTHAM FOREST,5.39,503470.0,654236.0,29.9,5.2,14.5,3,1,8350,11250,34.7,6.1,18,1,Low,Mid,Q1_both_up,8.6,14.9,30.4,3.18,1.0,full
+258,"Greenford Road, Greenford.",EALING,4.19,391405.0,443589.0,13.3,-1.8,-2.2,4,1,7850,13500,72.0,43.4,15,1,Low,Low,Q3_retail_only,10.4,12.7,15.5,3.74,1.0,full
+259,"Northolt Road, Northolt Park.",EALING;HARROW,4.25,376575.0,481884.0,28.0,8.7,12.5,5,1,9900,13750,38.9,10.3,37,1,Low,Low,Q1_both_up,-1.5,20.1,-6.2,3.69,1.0,full
+260,"Western Avenue/Greenford Road, Greenford",EALING,3.68,378119.0,425120.0,12.4,-2.7,-3.1,4,1,,,,,0,0,,Low,,-2.8,0.0,-11.1,5.2,1.0,few retail units (<10)
+261,"Oldfield Lane North, Greenford.",EALING,4.0,423000.0,490000.0,15.8,0.7,0.3,1,0,9400,11000,17.0,-11.6,19,1,Low,,,-2.8,0.0,-11.1,7.17,1.0,house price sparse (<3 priced LSOAs)
+262,"Oldfields Circus, Southall",EALING,3.44,410186.0,493383.0,20.3,5.2,4.8,3,1,13625,15750,15.6,-13.0,35,1,Mid,Mid,Q2_residential_only,5.0,37.0,-23.7,8.46,1.0,full
+263,"Pittshanger Lane, Ealing.",EALING,8.0,787500.0,827500.0,5.1,-10.0,-10.4,1,0,12000,16500,37.5,8.9,62,1,Mid,,,-18.6,6.7,0.0,1.93,1.0,house price sparse (<3 priced LSOAs)
+264,"Pinner Green, Pinner.",HARROW;HILLINGDON,5.45,421463.0,437851.0,3.9,-17.9,-11.6,3,1,9500,14625,53.9,25.3,22,1,Low,Mid,Q3_retail_only,-15.1,-0.7,-18.9,2.85,1.0,full
+265,"Boilton Road, Alperton.",EALING,4.0,403991.0,482390.0,19.4,4.3,3.9,3,1,11875,16000,34.7,6.1,39,1,Mid,Mid,Q1_both_up,-4.9,0.0,20.0,4.62,1.0,full
+266,"Watford Road, North Wembley.",BRENT,4.0,565000.0,674000.0,19.3,-1.1,3.8,1,0,14000,19875,42.0,13.4,16,1,Mid,,,4.5,28.6,4.3,2.75,1.0,house price sparse (<3 priced LSOAs)
+267,"Pinner Road, West Harrow.",HARROW,5.5,381299.0,491302.0,28.8,7.2,13.4,4,1,10750,15875,47.7,19.1,48,1,Mid,Low,Q1_both_up,2.0,13.0,170.6,4.15,1.0,full
+268,"High Street, Harrow on the Hill.",HARROW,7.6,465768.0,491015.0,5.4,-16.3,-10.1,3,1,18875,22750,20.5,-8.1,15,1,High,Mid,Q4_both_flat,-13.6,-2.0,41.2,1.34,1.0,full
+269,"Greenford Avenue, Drayton Green.",EALING,4.65,515981.0,458597.0,-11.1,-26.2,-26.6,3,1,11750,13500,14.9,-13.7,46,1,Mid,Mid,Q4_both_flat,-4.5,17.6,-66.7,4.05,1.0,full
+270,"Greenford Road, Sudbury Hill.",BRENT;EALING;HARROW,4.69,403788.0,427870.0,6.0,-12.6,-9.5,4,1,13125,16000,21.9,-6.7,48,1,Mid,Mid,Q4_both_flat,-5.5,13.3,23.9,3.92,1.0,full
+271,Horsenden Lane North,EALING,5.0,438500.0,513099.0,17.0,1.9,1.5,2,0,7000,10000,42.9,14.3,5,0,,,,-0.6,23.8,0.0,5.02,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+272,"Harrow Road, Sudbury and Harrow.",BRENT,3.2,283634.0,429032.0,51.3,30.8,35.8,5,1,12250,15750,28.6,0.0,59,1,Mid,Low,Q2_residential_only,6.1,30.1,6.3,4.52,1.0,full
+273,"Anerley Road, Crystal Palace.",BROMLEY,4.18,308561.0,354794.0,15.0,-7.6,-0.5,4,1,6200,8700,40.3,11.7,51,1,Low,Low,Q3_retail_only,-4.0,28.0,53.8,2.5,0.486,full
+274,"Kenton Road (Nash Way), Kenton.",BRENT;HARROW,6.72,601624.0,723404.0,20.2,-0.6,4.7,5,1,18000,24250,34.7,6.1,73,1,High,High,Q3_retail_only,10.5,21.4,31.1,2.44,1.0,full
+275,"Croydon Road, Beckenham",BROMLEY,9.75,577237.0,660720.0,14.5,-8.2,-1.0,3,1,9250,15250,64.9,36.3,28,1,Low,High,Q3_retail_only,-2.1,-5.1,-13.0,1.37,1.0,full
+276,"Beckenham Road, High Street, Beckenham",BROMLEY,7.5,416685.0,509129.0,22.2,-0.4,6.7,13,1,14500,18750,29.3,0.7,262,1,High,Mid,Q3_retail_only,-6.2,6.7,3.9,2.03,1.0,full
+277,"Old Hill & Station Approach, Chislehurst",BROMLEY,9.04,580103.0,646850.0,11.5,-11.1,-4.0,3,1,12750,18000,41.2,12.6,9,0,,High,,-11.8,-26.3,33.3,1.05,1.0,few retail units (<10)
+278,"Southborough Road, Bickley",BROMLEY,8.64,468366.0,563593.0,20.3,-2.3,4.8,3,1,,,,,0,0,,Mid,,-12.6,-8.2,28.3,1.18,1.0,few retail units (<10)
+279,"High Road, Harrow Weald.",HARROW,5.39,468323.0,562414.0,20.1,-1.6,4.6,4,1,11625,16125,38.7,10.1,58,1,Mid,Mid,Q3_retail_only,9.5,31.9,43.2,3.91,1.0,full
+280,"Battersea High Street, Battersea.",WANDSWORTH,6.8,497037.0,497277.0,0.0,-4.8,-15.4,3,1,13500,16500,22.2,-6.4,10,1,Mid,Mid,Q4_both_flat,-6.8,-11.1,20.9,2.46,1.0,full
+281,"Green Lanes, Haringey",HARINGEY,3.24,524591.0,577279.0,10.0,-6.0,-5.4,14,1,16750,24000,43.3,14.7,275,1,High,High,Q3_retail_only,8.9,15.6,12.8,4.99,1.0,full
+282,"Streatham Road, Mitcham.",MERTON,5.33,474665.0,571732.0,20.4,-0.4,5.0,4,1,8000,11250,40.6,12.0,35,1,Low,Mid,Q3_retail_only,1.7,21.2,33.3,4.67,1.0,full
+283,"Battersea Park Road (Battersea Bridge Road), Battersea.",WANDSWORTH,6.16,637579.0,717442.0,12.5,7.7,-3.0,5,1,13750,17250,25.5,-3.1,61,1,Mid,High,Q2_residential_only,-14.2,-4.0,4.7,1.81,1.0,full
+284,"Holloway Road & Seven Sisters Road, Holloway/Archway",ISLINGTON,3.16,507689.0,571399.0,12.5,1.7,-2.9,22,1,19750,22500,13.9,-14.7,450,1,High,Mid,Q2_residential_only,-5.3,-10.4,10.0,2.9,0.814,full
+285,"Fortress Road, Tufnell Park.",CAMDEN;ISLINGTON,4.27,704740.0,654452.0,-7.1,-12.8,-22.6,11,1,21250,24500,15.3,-13.3,235,1,High,High,Q4_both_flat,-8.5,-3.7,26.4,2.68,1.0,full
+286,"York Road, Wansdworth",WANDSWORTH,6.2,545788.0,491159.0,-10.0,-14.8,-25.5,6,1,12125,16250,34.0,5.4,14,1,Mid,High,Q3_retail_only,-9.6,-11.9,19.0,3.7,0.557,full
+287,Camden Town HS,CAMDEN,2.98,705939.0,776600.0,10.0,4.7,-5.5,14,1,35750,39625,10.8,-17.8,474,1,High,High,Q2_residential_only,-3.7,10.6,21.3,3.4,1.0,full
+288,"Gunnersbury Lane, High Street, The Vale, Acton.",EALING;HOUNSLOW,3.53,483007.0,516782.0,7.0,-8.3,-8.5,17,1,11750,16500,40.4,11.8,333,1,Mid,Mid,Q3_retail_only,-2.5,5.5,1.6,4.56,1.0,full
+289,"King Street / Glenthorne Road / Fulham Palace Road, Hammersmith",HAMMERSMITH AND FULHAM;HOUNSLOW,5.25,836357.0,806199.0,-3.6,-6.4,-19.1,20,1,26375,30500,15.6,-13.0,386,1,High,High,Q4_both_flat,-4.8,4.5,3.5,2.22,1.0,full
+290,"Shepherd’s Bush Road, Uxbridge Road, Shepherd’s Bush.",HAMMERSMITH AND FULHAM,4.1,798376.0,897736.0,12.4,10.4,-3.0,22,1,30000,38125,27.1,-1.5,746,1,High,High,Q2_residential_only,1.1,2.9,-1.2,2.7,1.0,full
+291,"High Street & The Broadway, The Avenue, Ealing.",EALING,3.98,534575.0,563920.0,5.5,-9.6,-10.0,16,1,27000,29250,8.3,-20.3,572,1,High,High,Q4_both_flat,-8.5,-8.7,22.9,4.2,0.664,full
+292,"Uxbridge Road, The Broadway, South Road, High Street, Western Road, King Street, Southall",EALING;HILLINGDON,2.08,283919.0,398744.0,40.4,24.0,24.9,24,1,16375,18875,15.3,-13.3,688,1,High,Low,Q2_residential_only,13.3,17.4,16.4,4.64,1.0,full
+293,"Fulham Palace Road, Fulham.",HAMMERSMITH AND FULHAM,7.29,865855.0,1281269.0,48.0,46.0,32.5,5,1,12000,16500,37.5,8.9,25,1,Mid,High,Q1_both_up,-11.5,-3.8,11.5,0.77,1.0,full
+294,"Fulham Road, Fulham.",HAMMERSMITH AND FULHAM,6.72,845009.0,1029967.0,21.9,19.9,6.4,11,1,24500,30750,25.5,-3.1,210,1,High,High,Q2_residential_only,-8.2,2.9,-3.5,1.11,1.0,full
+295,"Fulham Road, South Kensington.",KENSINGTON AND CHELSEA,6.87,1551006.0,1809352.0,16.7,20.7,1.2,4,1,58500,59000,0.9,-27.7,31,1,High,High,Q2_residential_only,-7.7,-8.1,-11.5,1.13,0.637,full
+296,"Queenstown Road, Queenstown Road.",WANDSWORTH,4.96,597107.0,584683.0,-2.1,-6.9,-17.6,4,1,17250,18875,9.4,-19.2,18,1,High,High,Q4_both_flat,-18.7,15.4,0.0,2.24,1.0,full
+297,"Battersea Park Road (Albert Bridge Road), Battersea.",WANDSWORTH,5.38,615430.0,648757.0,5.4,0.6,-10.1,4,1,11750,14125,20.2,-8.4,32,1,Mid,High,Q2_residential_only,-19.1,19.6,-14.7,2.32,1.0,full
+298,Chiswick High Road,HOUNSLOW,5.02,602837.0,579544.0,-3.9,-28.2,-19.4,5,1,,,,,0,0,,High,,-6.8,0.0,-5.3,2.07,0.793,few retail units (<10)
+299,"Fulham Palace Road & Greyhound Road, Fulham.",HAMMERSMITH AND FULHAM,6.37,833939.0,748660.0,-10.2,-12.2,-25.7,7,1,15375,21500,39.8,11.2,61,1,High,High,Q3_retail_only,-8.5,4.9,24.9,1.53,1.0,full
+300,"Wandsworth Bridge Road, Parsons Green.",HAMMERSMITH AND FULHAM,6.58,922045.0,1202033.0,30.4,28.4,14.9,6,1,23750,28250,18.9,-9.7,67,1,High,High,Q2_residential_only,-3.2,-4.8,8.8,1.12,0.86,full
+301,"New King’s Road, Fulham.",HAMMERSMITH AND FULHAM;KENSINGTON AND CHELSEA,3.87,783954.0,846931.0,8.0,6.9,-7.5,6,1,46500,51000,9.7,-18.9,89,1,High,High,Q2_residential_only,-4.4,-15.3,-10.6,3.04,0.98,full
+302,"Empire Way, Wembley Park.",BRENT,5.36,395125.0,482702.0,22.2,1.7,6.7,4,1,13375,19000,42.1,13.5,45,1,Mid,Mid,Q1_both_up,7.0,33.3,100.0,4.66,0.595,full
+303,"Belsize Lane, Belsize Park.",CAMDEN,9.09,1326860.0,1011695.0,-23.8,-29.1,-39.2,3,1,25500,27750,8.8,-19.8,25,1,High,High,Q4_both_flat,1.6,0.4,6.8,1.4,1.0,full
+304,"Loudoun Road, South Hampstead.",CAMDEN;WESTMINSTER,4.34,631931.0,661316.0,4.7,-0.7,-10.8,5,1,26125,29250,12.0,-16.6,34,1,High,High,Q4_both_flat,-1.3,-9.7,-1.5,3.02,1.0,full
+305,"Acton Lane, South Acton.",EALING,6.53,659031.0,696974.0,5.8,-9.3,-9.7,4,1,9900,15125,52.8,24.2,18,1,Low,High,Q3_retail_only,-3.0,8.2,27.4,1.9,1.0,full
+306,"Haverstock Hill, Belsize Park.",CAMDEN,6.58,989147.0,886952.0,-10.3,-15.7,-25.8,4,1,46750,56000,19.8,-8.8,40,1,High,High,Q4_both_flat,0.7,10.1,10.0,1.67,1.0,full
+307,"South End Road, Hampstead.",CAMDEN,8.18,960599.0,1143842.0,19.1,13.7,3.6,6,1,32000,35500,10.9,-17.7,44,1,High,High,Q2_residential_only,-5.9,3.9,9.0,1.06,1.0,full
+308,"New Kings Road, Fulham.",HAMMERSMITH AND FULHAM,7.16,1198973.0,1534823.0,28.0,26.0,12.5,5,1,28625,36500,27.5,-1.1,83,1,High,High,Q2_residential_only,-4.5,-5.3,-4.5,1.12,1.0,full
+309,"Earl’s Court Road, Earl’s Court.",KENSINGTON AND CHELSEA,3.79,800228.0,800099.0,-0.0,4.0,-15.5,4,1,42000,39750,-5.4,-34.0,107,1,High,High,Q2_residential_only,4.4,23.7,-2.6,2.11,1.0,full
+310,"Old Brompton Road, West Brompton.",KENSINGTON AND CHELSEA,5.28,989776.0,873105.0,-11.8,-7.7,-27.3,4,1,38750,41000,5.8,-22.8,55,1,High,High,Q4_both_flat,-6.3,0.0,0.0,0.48,1.0,full
+311,"High Road, East Finchley.",BARNET,7.31,751631.0,963626.0,28.2,11.0,12.7,7,1,18250,21500,17.8,-10.8,130,1,High,High,Q2_residential_only,-0.3,2.4,17.4,2.32,1.0,full
+312,"Preston Road, Preston Road.",BRENT,4.1,377617.0,462280.0,22.4,2.0,6.9,4,1,13250,18125,36.8,8.2,84,1,Mid,Low,Q1_both_up,-0.0,-0.4,50.8,4.51,1.0,full
+313,"Green Lane, Northwood.",HILLINGDON,8.0,485888.0,513189.0,5.6,-19.4,-9.9,3,1,18750,24500,30.7,2.1,66,1,High,Mid,Q3_retail_only,2.3,16.2,15.8,1.83,1.0,full
+314,"Hanger Lane, Ealing.",EALING,3.02,444757.0,504564.0,13.4,-1.6,-2.0,3,1,18125,20750,14.5,-14.1,24,1,High,Mid,Q4_both_flat,-14.9,-44.5,21.7,5.96,1.0,full
+315,"Falloden Way, East Finchley.",BARNET,7.03,1130583.0,1324601.0,17.2,-0.0,1.7,3,1,18250,20000,9.6,-19.0,61,1,High,High,Q4_both_flat,6.8,-10.3,41.8,2.01,1.0,full
+316,"London Road, Norbury.",CROYDON;LAMBETH,4.0,389309.0,451353.0,15.9,-3.1,0.4,7,1,13875,17500,26.1,-2.5,178,1,Mid,Low,Q4_both_flat,5.1,-0.9,13.4,5.36,1.0,full
+317,"Queensbury Station Parade, Queensbury.",BRENT;HARROW,4.23,432234.0,546492.0,26.4,5.8,10.9,6,1,10750,14500,34.9,6.3,24,1,Mid,Mid,Q1_both_up,5.1,17.9,31.4,3.96,1.0,full
+318,"Streatham Hill & Streatham High Road, Streatham.",LAMBETH,4.61,435287.0,468417.0,7.6,-0.9,-7.9,15,1,13500,18500,37.0,8.4,440,1,Mid,Mid,Q3_retail_only,1.4,7.5,26.2,3.34,1.0,full
+319,"Highgate High Street, Highgate.",CAMDEN;HARINGEY,7.8,1326153.0,1104320.0,-16.7,-28.9,-32.2,3,1,29125,31375,7.7,-20.9,54,1,High,High,Q4_both_flat,-7.7,-6.8,12.8,1.48,1.0,full
+320,"Muswell Hill Road , Muswell Hill & Fortis Green Road, Muswell Hill",HARINGEY,7.48,676099.0,587883.0,-13.0,-29.1,-28.5,5,1,34750,40750,17.3,-11.3,190,1,High,High,Q4_both_flat,-5.5,-0.8,27.1,1.94,1.0,full
+321,"North Pole Road, East Acton.",HAMMERSMITH AND FULHAM;KENSINGTON AND CHELSEA,5.09,1009192.0,909248.0,-9.9,-9.2,-25.4,3,1,9300,10000,7.5,-21.1,13,1,Low,High,Q4_both_flat,22.5,1.2,29.6,2.02,0.448,full
+322,"Cricklewood Broadway, Cricklewood.",BARNET;BRENT;CAMDEN,2.23,462159.0,544965.0,17.9,0.6,2.4,8,1,16500,18000,9.1,-19.5,188,1,High,Mid,Q2_residential_only,-3.4,-3.0,23.7,5.52,1.0,full
+323,"Brent Street, Hendon.",BARNET,3.58,439238.0,504650.0,14.9,-2.3,-0.6,6,1,13250,16750,26.4,-2.2,185,1,Mid,Mid,Q4_both_flat,10.3,5.4,36.2,5.47,1.0,full
+324,Regent’s Park Road.,CAMDEN,6.42,1131242.0,1147048.0,1.4,-3.9,-14.1,5,1,46125,49500,7.3,-21.3,54,1,High,High,Q4_both_flat,-12.7,0.7,-3.8,1.81,1.0,full
+325,"Rylston Road, Fulham",HAMMERSMITH AND FULHAM,3.46,683012.0,755203.0,10.6,8.6,-4.9,4,1,,,,,0,0,,High,,-17.8,-9.7,-16.9,2.21,1.0,few retail units (<10)
+326,"Golders Green Road, Golders Green.",BARNET,4.43,739496.0,1036724.0,40.2,23.0,24.7,6,1,28250,32500,15.0,-13.6,164,1,High,High,Q2_residential_only,10.0,3.2,52.3,3.04,1.0,full
+327,"Finchley Road, Golders Green",BARNET,4.43,656328.0,702320.0,7.0,-10.2,-8.5,5,1,21750,24875,14.4,-14.2,138,1,High,High,Q4_both_flat,4.8,-8.8,14.6,3.64,1.0,full
+328,"Queen’s Crescent, Gospel Oak.",CAMDEN,2.49,550909.0,584432.0,6.1,0.8,-9.4,7,1,12250,12500,2.0,-26.6,56,1,Mid,High,Q2_residential_only,-8.2,-2.0,36.2,3.54,1.0,full
+329,"Cat Hill & East Barnet Road, East Barnet.",BARNET,5.22,436085.0,564212.0,29.4,12.2,13.9,4,1,11750,15250,29.8,1.2,80,1,Mid,Mid,Q1_both_up,8.8,23.9,21.7,3.12,1.0,full
+330,"Watford Way, Hendon.",BARNET,4.36,549514.0,635003.0,15.6,-1.6,0.1,5,1,12500,14750,18.0,-10.6,129,1,Mid,High,Q4_both_flat,9.3,2.3,36.4,4.54,1.0,full
+331,"Kingsbury Road (Kingsbury Station), Kinsbury.",BRENT;HARROW,4.62,495997.0,545801.0,10.0,-10.5,-5.5,5,1,19250,21750,13.0,-15.6,115,1,High,Mid,Q4_both_flat,-1.3,-2.0,12.8,2.95,1.0,full
+332,"Neasden Lane, Neasden.",BRENT,1.01,377729.0,535852.0,41.9,21.4,26.4,5,1,16000,20000,25.0,-3.6,102,1,High,Low,Q2_residential_only,-2.6,-22.9,47.4,10.92,1.0,full
+333,"High Street, Eltham.",GREENWICH,4.84,358504.0,476435.0,32.9,20.7,17.4,7,1,16375,16875,3.1,-25.5,188,1,High,Low,Q2_residential_only,3.4,-0.3,5.3,2.09,1.0,full
+334,"Edgware Road, Colindale.",BARNET;BRENT,4.26,443677.0,468395.0,5.6,-13.2,-9.9,6,1,12750,16375,28.4,-0.2,86,1,Mid,Mid,Q4_both_flat,22.8,27.5,89.9,4.2,0.697,full
+335,"Kilburn High Road, Kilburn.",BRENT;CAMDEN;WESTMINSTER,2.47,517713.0,616316.0,19.0,5.0,3.6,15,1,21875,25500,16.6,-12.0,345,1,High,High,Q2_residential_only,-7.1,2.2,17.0,4.8,1.0,full
+336,"Deptford High Street, New Cross Road + Blackheath Road, Deptford",GREENWICH;LEWISHAM,3.17,377963.0,404784.0,7.1,-9.7,-8.4,10,1,13250,14500,9.4,-19.2,287,1,Mid,Low,Q4_both_flat,4.8,10.0,24.5,4.09,0.999,full
+337,"Askew Road, Shepherd’s Bush.",HAMMERSMITH AND FULHAM,4.75,700481.0,683215.0,-2.5,-4.5,-18.0,9,1,12750,19750,54.9,26.3,87,1,Mid,High,Q3_retail_only,-3.3,2.3,20.3,2.27,1.0,full
+338,"High Street + Station Road, Edgware.",BARNET;HARROW,3.0,450585.0,550752.0,22.2,3.8,6.7,6,1,19750,21250,7.6,-21.0,289,1,High,Mid,Q2_residential_only,7.2,4.8,17.8,5.46,1.0,full
+339,"Ladywell Road, Brockley",LEWISHAM,4.26,446542.0,474613.0,6.3,-11.2,-9.2,3,1,10000,12250,22.5,-6.1,23,1,Low,Mid,Q4_both_flat,5.3,-10.3,49.8,3.22,1.0,full
+340,"Lewisham Road + Lewisham High Street, Lewisham.",LEWISHAM,4.32,358318.0,376897.0,5.2,-12.3,-10.3,19,1,18500,23000,24.3,-4.3,325,1,High,Low,Q4_both_flat,-15.5,9.7,9.7,4.16,0.692,full
+341,"Dockhead / Mill Street / Wolseley Street, Bermondsey",SOUTHWARK,3.73,452519.0,428693.0,-5.3,-10.0,-20.8,5,1,5600,7300,30.4,1.8,9,0,,Mid,,-8.9,16.1,60.0,3.23,0.685,few retail units (<10)
+342,"Colney Hatch, Muswell Hill.",BARNET;HARINGEY,7.38,592807.0,674269.0,13.7,-3.0,-1.8,3,1,14000,14000,0.0,-28.6,32,1,Mid,High,Q4_both_flat,0.7,9.0,53.2,2.13,1.0,full
+343,"Kingsbury Road (Roe Green), Kinsbury.",BRENT,3.34,351650.0,411768.0,17.1,-3.3,1.6,2,0,11500,14500,26.1,-2.5,22,1,Mid,,,4.5,6.2,25.5,4.43,1.0,house price sparse (<3 priced LSOAs)
+344,"Ladbroke Grove, Kensal Green.",BRENT;KENSINGTON AND CHELSEA;WESTMINSTER,2.37,549210.0,503986.0,-8.2,-12.7,-23.7,5,1,14625,18250,24.8,-3.8,79,1,High,High,Q4_both_flat,0.7,7.6,1.6,4.81,1.0,full
+345,"Friern Barnet Road, Friern Barnet.",BARNET,5.17,555916.0,586385.0,5.5,-11.7,-10.0,4,1,11750,15250,29.8,1.2,62,1,Mid,High,Q3_retail_only,4.4,10.3,10.1,3.08,1.0,full
+346,"Church Road, Willesden",BRENT,1.02,370318.0,400256.0,8.1,-12.4,-7.4,4,1,9700,12250,26.3,-2.3,64,1,Low,Low,Q4_both_flat,13.3,20.8,52.9,7.41,1.0,full
+347,"Walworth Road / East Street, Walworth",SOUTHWARK,3.43,467670.0,483685.0,3.4,-1.3,-12.1,10,1,23750,24250,2.1,-26.5,288,1,High,Mid,Q4_both_flat,1.0,17.4,73.6,3.38,0.84,full
+348,"Mare Street, Hackney.",HACKNEY;TOWER HAMLETS,2.78,527394.0,599474.0,13.7,4.3,-1.8,29,1,14500,20750,43.1,14.5,531,1,High,High,Q1_both_up,4.8,16.2,24.1,4.67,0.938,full
+349,"High Road, Cowley Peachey",HILLINGDON,5.64,408050.0,506682.0,24.2,-0.8,8.7,2,0,9950,11875,19.3,-9.3,14,1,Low,,,10.9,28.4,27.3,3.65,1.0,house price sparse (<3 priced LSOAs)
+350,"High Street & Station Road, Cowley",HILLINGDON,4.0,332500.0,530000.0,59.4,34.4,43.9,1,0,,,,,0,0,,,,-5.4,1.8,11.6,,,house price sparse (<3 priced LSOAs); few retail units (<10)
+351,"Bowes Road (Ravenscraig Road, Arnos Road), Arnos Grove.",ENFIELD,5.85,649652.0,816051.0,25.6,2.2,10.1,4,1,9900,16000,61.6,33.0,28,1,Low,High,Q1_both_up,2.4,-4.1,119.4,4.2,1.0,full
+352,"Friern Barnet Road, New Southgate.",BARNET;ENFIELD,3.95,428040.0,448733.0,4.8,-14.7,-10.7,4,1,11250,12375,10.0,-18.6,26,1,Mid,Mid,Q4_both_flat,5.1,6.7,38.8,3.85,1.0,full
+353,"Blythe Road, West Kensington.",HAMMERSMITH AND FULHAM,6.12,895257.0,895078.0,-0.0,-2.0,-15.5,5,1,12500,16250,30.0,1.4,25,1,Mid,High,Q3_retail_only,-1.9,24.5,-11.1,1.41,1.0,full
+354,"Kenton Lane, Harrow.",HARROW,6.56,559028.0,610606.0,9.2,-12.5,-6.3,4,1,10750,13000,20.9,-7.7,25,1,Mid,High,Q4_both_flat,11.4,29.6,1.5,2.62,1.0,full
+355,"Mill Lane, West Hampstead.",CAMDEN,7.44,791070.0,815353.0,3.1,-2.3,-12.4,7,1,14000,14250,1.8,-26.8,48,1,Mid,High,Q4_both_flat,-10.6,-12.9,-12.3,1.95,1.0,full
+356,"Holland Park Avenue, Holland Park.",KENSINGTON AND CHELSEA,7.4,2105560.0,1992645.0,-5.4,-1.3,-20.9,5,1,44250,48125,8.8,-19.8,58,1,High,High,Q4_both_flat,0.2,-0.3,9.4,0.49,1.0,full
+357,"Ladbroke Grove, Ladbroke Grove",KENSINGTON AND CHELSEA,2.6,710185.0,916171.0,29.0,33.0,13.5,6,1,35375,33750,-4.6,-33.2,38,1,High,High,Q2_residential_only,-2.7,-9.1,9.9,2.25,1.0,full
+358,"Streatfield Road, Queensbury.",HARROW,3.34,343650.0,363275.0,5.7,-16.0,-9.8,5,1,17500,22500,28.6,0.0,63,1,High,Low,Q4_both_flat,4.6,21.8,-9.0,4.4,1.0,full
+359,"Portobello Market (Portobello Road, Golborne Road), Ladbroke Grove",KENSINGTON AND CHELSEA,2.35,620160.0,672425.0,8.4,12.5,-7.1,7,1,22500,27000,20.0,-8.6,113,1,High,High,Q2_residential_only,-0.7,0.7,-6.6,2.41,1.0,full
+360,"Kenton Road (Woodcock Park), Kenton",BRENT;HARROW,5.95,451330.0,525455.0,16.4,-4.7,0.9,3,1,14000,18000,28.6,0.0,62,1,Mid,Mid,Q4_both_flat,10.5,24.8,16.0,3.42,1.0,full
+361,"Cockfosters Road, Cockfosters.",ENFIELD,5.0,485810.0,459669.0,-5.4,-28.8,-20.9,2,0,22750,28750,26.4,-2.2,57,1,High,,,8.8,-5.1,9.1,2.94,1.0,house price sparse (<3 priced LSOAs)
+362,"Bexley Road, Avery Hill.",GREENWICH,8.36,556878.0,674304.0,21.1,8.9,5.6,2,0,8700,10750,23.6,-5.0,21,1,Low,,,17.1,-3.7,14.1,1.91,1.0,house price sparse (<3 priced LSOAs)
+363,"Plumstead High Street (Station / Lakedale Road), Plumstead.",GREENWICH,2.21,273736.0,357855.0,30.7,18.5,15.2,6,1,8850,11750,32.8,4.2,146,1,Low,Low,Q1_both_up,12.3,32.8,38.3,4.81,1.0,full
+364,"Footscray Road, New Eltham.",GREENWICH,6.93,357872.0,447105.0,24.9,12.7,9.4,4,1,6950,8900,28.1,-0.5,36,1,Low,Low,Q2_residential_only,13.4,-3.6,14.5,1.94,1.0,full
+365,"Bounces Road, Edmonton.",ENFIELD,1.63,317024.0,389429.0,22.8,-0.5,7.3,5,1,7300,13750,88.4,59.8,37,1,Low,Low,Q3_retail_only,34.6,10.6,46.5,8.14,1.0,full
+366,"Upper Clapton Road, Clapton.",HACKNEY,1.75,459022.0,541785.0,18.0,8.4,2.5,6,1,12250,18500,51.0,22.4,66,1,Mid,Mid,Q1_both_up,16.9,15.9,-1.7,5.65,1.0,full
+367,"Oldhill Street, Clapton.",HACKNEY,1.12,510328.0,560706.0,9.9,0.2,-5.6,5,1,13500,29000,114.8,86.2,34,1,Mid,Mid,Q1_both_up,49.4,54.2,-49.5,4.38,1.0,full
+368,"Fore Street, Silver Street.",ENFIELD,1.1,288138.0,365168.0,26.7,3.4,11.2,5,1,14250,18500,29.8,1.2,155,1,Mid,Low,Q1_both_up,9.9,5.9,30.8,7.56,1.0,full
+369,"Church Lane, Kinsbury.",BRENT,4.33,458912.0,490177.0,6.8,-13.6,-8.7,4,1,12000,15625,30.2,1.6,34,1,Mid,Mid,Q3_retail_only,18.8,31.0,75.0,4.17,1.0,full
+370,"High Street, Southgate.",BARNET;ENFIELD,4.48,401856.0,443641.0,10.4,-12.5,-5.1,5,1,22000,25000,13.6,-15.0,144,1,High,Mid,Q4_both_flat,55.8,54.5,45.0,1.96,0.12,full
+371,"Bromley Road, Enfield.",ENFIELD,5.08,436594.0,587770.0,34.6,11.2,19.1,3,1,13625,17000,24.8,-3.8,44,1,Mid,Mid,Q2_residential_only,47.1,43.6,38.5,2.73,1.0,full
+372,"Fortune Green Road, Fortune Green.",CAMDEN,6.57,889209.0,1007247.0,13.3,7.9,-2.2,5,1,15750,18375,16.7,-11.9,30,1,High,High,Q2_residential_only,-8.5,-3.8,-29.5,2.63,1.0,full
+373,"Willesden Lane, Brondesbury.",CAMDEN,2.76,557159.0,625409.0,12.2,6.9,-3.2,5,1,8300,9200,10.8,-17.8,13,1,Low,High,Q2_residential_only,-17.0,8.4,23.8,3.68,1.0,full
+374,"Finchley Road, Childs Hill",BARNET;CAMDEN,5.79,613275.0,565027.0,-7.9,-24.6,-23.4,4,1,11125,14750,32.6,4.0,60,1,Mid,High,Q3_retail_only,22.3,-13.0,44.4,2.99,1.0,full
+375,"Shirland Road, Maida Vale.",BRENT;WESTMINSTER,2.87,556900.0,594869.0,6.8,-13.6,-8.7,5,1,14750,18250,23.7,-4.9,46,1,High,High,Q4_both_flat,-8.2,-2.4,18.6,3.33,1.0,full
+376,"Bowes Road (North Circular Road), Arnos Grove.",ENFIELD,5.4,557404.0,673695.0,20.9,-2.5,5.4,5,1,8400,11000,31.0,2.4,31,1,Low,High,Q3_retail_only,-0.8,3.1,22.3,3.48,1.0,full
+377,"The Broadway, Mill Hill.",BARNET,5.14,572383.0,906727.0,58.4,41.2,42.9,3,1,21000,26750,27.4,-1.2,114,1,High,High,Q2_residential_only,1.6,6.7,12.0,3.33,1.0,full
+378,"Bastable Avenue, Creekmouth",BARKING AND DAGENHAM,2.0,243333.0,368472.0,51.4,23.2,35.9,2,0,5600,8200,46.4,17.8,15,1,Low,,,7.7,21.2,33.3,5.67,1.0,house price sparse (<3 priced LSOAs)
+379,"Northway Circus, Barnet.",BARNET,4.19,454746.0,761484.0,67.5,50.3,52.0,3,1,15500,19750,27.4,-1.2,27,1,High,Mid,Q2_residential_only,5.6,7.9,23.6,3.71,1.0,full
+380,"Potter’s Road, Barnet.",BARNET,4.11,377266.0,403647.0,7.0,-10.2,-8.5,2,0,5700,8100,42.1,13.5,5,0,,,,-4.1,-11.1,0.0,3.16,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+381,"Stanmore Hill, Stanmore.",HARROW,5.0,442500.0,433750.0,-2.0,-23.7,-17.5,1,0,12125,14500,19.6,-9.0,12,1,Mid,,,7.4,-17.4,0.0,3.79,1.0,house price sparse (<3 priced LSOAs)
+382,"Barnet Hill, High Barnet.",BARNET,4.07,403007.0,453503.0,12.5,-4.6,-3.0,5,1,11750,20750,76.6,48.0,29,1,Mid,Mid,Q3_retail_only,0.9,-5.3,9.8,5.35,1.0,full
+383,"Barking Road, Wall End",NEWHAM,2.07,315383.0,410095.0,30.0,9.5,14.5,4,1,9000,14625,62.5,33.9,34,1,Low,Low,Q1_both_up,5.2,9.6,23.0,6.96,1.0,full
+384,"Ripple Road, Barking.",BARKING AND DAGENHAM,2.24,287544.0,384164.0,33.6,5.4,18.1,3,1,,,,,0,0,,Low,,17.1,17.7,10.8,4.36,1.0,few retail units (<10)
+385,"Katherine Road, East Ham.",NEWHAM,2.0,307614.0,439655.0,42.9,22.4,27.4,5,1,7900,11250,42.4,13.8,47,1,Low,Low,Q1_both_up,52.6,74.3,63.5,6.15,1.0,full
+386,"Katherine Road, Woodgrange Park.",NEWHAM,2.91,381103.0,494582.0,29.8,9.3,14.3,9,1,8800,12500,42.0,13.4,112,1,Low,Low,Q1_both_up,27.3,31.6,101.6,4.9,1.0,full
+387,"Broad Street, Dagenham.",BARKING AND DAGENHAM,2.6,279869.0,370462.0,32.4,4.2,16.9,4,1,7400,11500,55.4,26.8,41,1,Low,Low,Q1_both_up,15.5,11.9,14.0,4.96,1.0,full
+388,"Romford Road, Woodgrange Park.",NEWHAM,1.54,287352.0,345382.0,20.2,-0.3,4.7,9,1,12750,14500,13.7,-14.9,212,1,Mid,Low,Q4_both_flat,14.6,8.2,98.8,7.16,1.0,full
+389,"Green Lane, Ilford.",REDBRIDGE,3.58,360904.0,481147.0,33.3,8.3,17.8,5,1,11750,15500,31.9,3.3,55,1,Mid,Low,Q1_both_up,14.1,27.7,98.9,7.03,1.0,full
+390,"Hatch Lane, Chingford.",REDBRIDGE;WALTHAM FOREST,4.76,403262.0,520606.0,29.1,4.4,13.6,6,1,8800,18500,110.2,81.6,27,1,Low,Mid,Q1_both_up,16.0,9.3,133.5,3.36,1.0,full
+391,"Victoria Park Road, Hackney.",HACKNEY;TOWER HAMLETS,3.45,575492.0,704789.0,22.5,13.4,7.0,4,1,16000,22000,37.5,8.9,39,1,High,High,Q1_both_up,-8.5,30.9,14.3,3.25,1.0,full
+392,"Hertford Road (Elizabeth Ride), Edmonton",ENFIELD,1.05,327108.0,418133.0,27.8,4.5,12.3,5,1,10500,13250,26.2,-2.4,40,1,Mid,Low,Q2_residential_only,43.8,12.1,53.6,8.77,1.0,full
+393,"Hertford Road, Southbury",ENFIELD,2.0,305099.0,366520.0,20.1,-3.2,4.6,7,1,12625,16250,28.7,0.1,106,1,Mid,Low,Q3_retail_only,13.3,28.2,12.1,5.17,1.0,full
+394,"Well Street, Hackney.",HACKNEY,2.7,495132.0,524474.0,5.9,-3.7,-9.6,5,1,12500,16375,31.0,2.4,80,1,Mid,Mid,Q3_retail_only,-1.0,26.8,17.7,4.15,1.0,full
+395,"Park Lane, White Hart Lane.",HARINGEY,1.0,299472.0,410094.0,36.9,20.8,21.4,4,1,5750,8650,50.4,21.8,22,1,Low,Low,Q1_both_up,17.3,8.2,30.4,8.47,1.0,full
+396,"Hertford Road, Enfield Highway",ENFIELD,1.32,312436.0,356833.0,14.2,-9.2,-1.3,2,0,15875,19250,21.3,-7.3,83,1,High,,,19.8,33.4,26.3,7.62,1.0,house price sparse (<3 priced LSOAs)
+397,"The Avenue, Highams Park.",WALTHAM FOREST,6.82,458793.0,588923.0,28.4,3.7,12.9,4,1,9700,12750,31.4,2.8,85,1,Low,Mid,Q1_both_up,16.3,23.8,33.3,2.29,1.0,full
+398,"Ilford Lane, Ilford.",BARKING AND DAGENHAM;REDBRIDGE,2.0,257657.0,343820.0,33.4,5.9,17.9,5,1,4950,9850,99.0,70.4,12,1,Low,Low,Q1_both_up,7.4,26.8,11.4,7.12,1.0,full
+399,"Gale Street, Becontree.",BARKING AND DAGENHAM,3.5,301771.0,383074.0,26.9,-1.3,11.4,3,1,8300,12000,44.6,16.0,39,1,Low,Low,Q3_retail_only,24.8,47.4,-10.8,4.62,1.0,full
+400,"Rush Green Road, Rush Green.",BARKING AND DAGENHAM;HAVERING,4.58,341582.0,418902.0,22.6,-7.6,7.1,3,1,9300,15625,68.0,39.4,40,1,Low,Low,Q3_retail_only,7.2,24.5,-0.1,4.85,0.834,full
+401,"Cranbrook Road, Gants Hill.",REDBRIDGE,5.43,408620.0,491105.0,20.2,-4.8,4.7,4,1,10875,15750,44.8,16.2,39,1,Mid,Mid,Q3_retail_only,5.0,17.1,5.3,3.9,1.0,full
+402,"Heathway, Dagenham Heathway.",BARKING AND DAGENHAM,2.5,278731.0,360983.0,29.5,1.3,14.0,5,1,15750,20625,31.0,2.4,110,1,High,Low,Q1_both_up,10.8,14.2,15.2,4.79,1.0,full
+403,"High Road, Woodford Green",REDBRIDGE,10.0,565344.0,577714.0,2.2,-22.8,-13.3,2,0,,,,,0,0,,,,-1.0,-13.3,21.7,1.75,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+404,"Chatsworth Road, Homerton.",HACKNEY,3.95,669142.0,792405.0,18.4,8.8,2.9,6,1,9800,13250,35.2,6.6,91,1,Low,High,Q1_both_up,0.3,29.9,12.3,4.95,1.0,full
+405,"Whalebone Lane + Wood Lane, Wood Lane.",BARKING AND DAGENHAM,2.86,306498.0,400757.0,30.8,2.5,15.3,4,1,10000,12750,27.5,-1.1,59,1,Low,Low,Q2_residential_only,11.3,49.0,15.1,5.14,1.0,full
+406,"Sutton’s Lane, Hornchurch.",HAVERING,8.01,338974.0,456770.0,34.8,3.9,19.3,3,1,8600,15125,75.9,47.3,44,1,Low,Low,Q1_both_up,21.1,13.2,15.2,1.38,1.0,full
+407,"Upminster Road, Upminster.",HAVERING,8.54,414951.0,419161.0,1.0,-29.9,-14.5,4,1,9050,12000,32.6,4.0,24,1,Low,Mid,Q3_retail_only,-3.4,-5.9,-4.3,1.3,1.0,full
+408,"Hornchurch Road, Hornchurch.",HAVERING,4.24,323651.0,446663.0,38.0,7.1,22.5,3,1,7000,8500,21.4,-7.2,24,1,Low,Low,Q2_residential_only,-7.3,-17.1,0.8,4.61,0.988,full
+409,"Main Road, Romford.",HAVERING,7.91,576919.0,666552.0,15.5,-15.3,0.0,3,1,13750,20250,47.3,18.7,31,1,Mid,High,Q3_retail_only,-6.9,8.1,20.0,2.98,1.0,full
+410,"Oxlow Lane, Dagenham.",BARKING AND DAGENHAM,3.5,297609.0,381423.0,28.2,-0.0,12.7,4,1,9900,14500,46.5,17.9,40,1,Low,Low,Q3_retail_only,3.4,56.0,22.2,4.61,1.0,full
+411,"Becontree Avenue, Becontree.",BARKING AND DAGENHAM,2.2,297347.0,395482.0,33.0,4.8,17.5,3,1,7000,11250,60.7,32.1,16,1,Low,Low,Q1_both_up,17.9,39.5,17.7,6.11,1.0,full
+412,"Hertford Road, Enfield Wash",ENFIELD,1.57,297880.0,387931.0,30.2,6.9,14.7,8,1,12500,15250,22.0,-6.6,115,1,Mid,Low,Q2_residential_only,27.3,37.9,64.6,5.45,1.0,full
+413,"Hertford Road, Freezy Water",ENFIELD,2.69,344903.0,441175.0,27.9,4.5,12.4,4,1,10875,15000,37.9,9.3,12,1,Mid,Low,Q1_both_up,23.9,39.1,14.3,4.34,1.0,full
+414,"North Street, Romford.",HAVERING,7.09,349158.0,462500.0,32.5,1.6,17.0,5,1,7800,10250,31.4,2.8,15,1,Low,Low,Q1_both_up,6.5,-5.3,9.8,2.74,1.0,full
+415,"High Street, Hornchurch.",HAVERING,9.0,404272.0,523416.0,29.5,-1.4,14.0,2,0,9500,13250,39.5,10.9,43,1,Low,,,-16.3,-15.8,50.0,2.0,1.0,house price sparse (<3 priced LSOAs)
+416,"The Broadway, Elm Park",HAVERING,7.06,347845.0,438206.0,26.0,-4.9,10.5,4,1,9900,14500,46.5,17.9,118,1,Low,Low,Q3_retail_only,23.5,17.3,18.5,2.41,1.0,full
+417,"Fencepiece Road, Fairlop.",REDBRIDGE,4.36,395741.0,461830.0,16.7,-8.3,1.2,2,0,9650,18000,86.5,57.9,20,1,Low,,,15.1,20.9,12.0,3.38,1.0,house price sparse (<3 priced LSOAs)
+418,"Station Road & East Barnet Road, New Barnet.",BARNET,3.04,358002.0,445407.0,24.4,7.2,8.9,6,1,10500,13250,26.2,-2.4,97,1,Mid,Low,Q2_residential_only,5.8,17.5,18.2,4.39,1.0,full
+419,"Chigwell Road, Chigwell.",REDBRIDGE,5.23,386277.0,483433.0,25.2,0.2,9.7,3,1,10625,20500,92.9,64.3,45,1,Mid,Low,Q1_both_up,-3.4,33.3,-14.3,2.97,1.0,full
+420,"Gloucester Road, Gloucester Road.",KENSINGTON AND CHELSEA,6.82,1507409.0,1375706.0,-8.7,-4.7,-24.2,3,1,70500,78500,11.3,-17.3,35,1,High,High,Q4_both_flat,-9.4,-8.3,-10.0,1.67,1.0,full
+421,"Collier Row Road, Collier Road.",HAVERING,5.26,321689.0,424240.0,31.9,1.0,16.4,3,1,7250,14875,105.2,76.6,20,1,Low,Low,Q1_both_up,9.5,-6.3,32.3,3.1,1.0,full
+422,"Plaistow Road, Plaistow",NEWHAM,2.52,358723.0,457278.0,27.5,7.0,12.0,7,1,12000,14500,20.8,-7.8,51,1,Mid,Low,Q2_residential_only,4.3,5.8,23.2,6.03,1.0,full
+423,"Haydons Road, Wimbledon",MERTON,8.56,553269.0,613302.0,10.9,-10.0,-4.6,6,1,7450,13250,77.9,49.3,31,1,Low,High,Q3_retail_only,-13.4,-8.2,21.1,2.21,0.907,full
+424,"Station Road, Harold Wood.",HAVERING,7.53,387392.0,419682.0,8.3,-22.5,-7.2,4,1,8700,16500,89.7,61.1,25,1,Low,Low,Q3_retail_only,10.1,-2.2,11.1,2.64,0.541,full
+425,"Harrow Road, Tokyngton",BRENT,2.76,364287.0,464489.0,27.5,7.1,12.0,4,1,12000,18000,50.0,21.4,33,1,Mid,Low,Q1_both_up,-1.7,8.6,-2.5,3.81,0.987,full
+426,"High Road, Willesden & Dudden Hill Lane.",BRENT,2.32,463370.0,469165.0,1.3,-19.2,-14.2,17,1,14250,17750,24.6,-4.0,343,1,Mid,Mid,Q4_both_flat,10.4,9.7,3.0,6.26,1.0,full
+427,"Old Brompton Road, South Kensington.",KENSINGTON AND CHELSEA,7.02,1862079.0,1698750.0,-8.8,-4.7,-24.3,5,1,55000,60750,10.5,-18.1,164,1,High,High,Q4_both_flat,-6.4,-7.3,-10.9,1.3,0.481,full
+428,"Victoria Road, South Ruislip + Long Drive.",HILLINGDON,5.23,405075.0,413013.0,2.0,-23.0,-13.5,5,1,10250,14250,39.0,10.4,41,1,Mid,Mid,Q3_retail_only,18.8,19.2,43.0,3.64,1.0,full
+429,"Mandeville Road, Northolt.",EALING,3.0,371843.0,371426.0,-0.1,-15.2,-15.6,3,1,9950,13875,39.4,10.8,34,1,Low,Low,Q3_retail_only,8.6,39.2,-6.1,4.43,1.0,full
+430,"Northolt Road, South Harrow.",HARROW,3.77,348107.0,362499.0,4.1,-17.5,-11.4,9,1,13500,17000,25.9,-2.7,125,1,Mid,Low,Q4_both_flat,-4.2,15.3,-4.9,3.87,0.756,full
+431,"Crescent Road, Alexandra Palace.",HARINGEY,5.01,545413.0,671742.0,23.2,7.1,7.7,2,0,10250,12000,17.1,-11.5,29,1,Mid,,,-14.2,-4.6,-4.9,3.58,1.0,house price sparse (<3 priced LSOAs)
+432,"Harrow Road, Kensal Green.",BRENT;HAMMERSMITH AND FULHAM;KENSINGTON AND CHELSEA,3.24,635345.0,679161.0,6.9,-6.0,-8.6,6,1,13500,14500,7.4,-21.2,23,1,Mid,High,Q4_both_flat,8.4,9.8,12.5,4.32,1.0,full
+433,"Kilburn Lane, Queens Park.",BRENT;WESTMINSTER,3.97,750491.0,947356.0,26.2,5.8,10.7,13,1,22000,27875,26.7,-1.9,88,1,High,High,Q2_residential_only,-0.1,6.9,21.1,3.07,1.0,full
+434,"Harrow Road, Maida Hill",KENSINGTON AND CHELSEA;WESTMINSTER,2.31,534239.0,587385.0,9.9,14.0,-5.5,12,1,17500,20750,18.6,-10.0,164,1,High,High,Q2_residential_only,-4.2,1.2,15.0,3.71,1.0,full
+435,"Westway, East Acton.",EALING;HAMMERSMITH AND FULHAM,3.05,546700.0,562494.0,2.9,-7.4,-12.6,6,1,9750,14000,43.6,15.0,70,1,Low,High,Q3_retail_only,11.8,10.0,35.7,4.78,1.0,full
+436,"St John’s Wood Terrace, St John’s Wood.",WESTMINSTER,7.15,1109047.0,1770172.0,59.6,,44.1,5,0,81000,79250,-2.2,-30.8,92,1,High,,,-5.2,-2.6,35.0,1.34,1.0,no house-price
+437,"High Street + Station Lane, Hornchurch. Butts Green Road + North Street, Emerson Park.",HAVERING,6.57,314792.0,377167.0,19.8,-11.1,4.3,8,1,18500,23000,24.3,-4.3,218,1,High,Low,Q4_both_flat,11.0,-13.7,27.2,2.44,1.0,full
+438,"St Mary’s Lane + Corbets Tay Road, Upminster.",HAVERING,7.58,409059.0,420907.0,2.9,-28.0,-12.6,6,1,13750,20500,49.1,20.5,172,1,Mid,Mid,Q3_retail_only,-4.2,-6.5,-3.5,2.55,1.0,full
+439,"Balgores Lane, Station Road, Gidea Park",HAVERING,6.62,395856.0,511562.0,29.2,-1.7,13.7,2,0,11875,18250,53.7,25.1,30,1,Mid,,,-6.9,8.1,20.0,2.91,1.0,house price sparse (<3 priced LSOAs)
+440,"Lewisham Way, Lewisham",LEWISHAM,3.79,460726.0,546273.0,18.6,1.1,3.1,8,1,10000,12250,22.5,-6.1,49,1,Low,Mid,Q2_residential_only,-9.7,-0.3,1.8,2.69,1.0,full
+441,"Kidbrooke Park Road, Kidbrooke",GREENWICH,7.0,520647.0,775539.0,49.0,36.8,33.5,2,0,,,,,0,0,,,,2.2,17.6,42.9,,,house price sparse (<3 priced LSOAs); few retail units (<10)
+442,"Staplehurst Road, Hither Green",LEWISHAM,4.55,489755.0,589005.0,20.3,2.8,4.8,2,0,8300,10250,23.5,-5.1,22,1,Low,,,-17.7,-8.0,-10.4,3.27,1.0,house price sparse (<3 priced LSOAs)
+443,"Hither Green Lane, Hither Green",LEWISHAM,4.38,416645.0,469093.0,12.6,-4.9,-2.9,5,1,7300,8350,14.4,-14.2,48,1,Low,Mid,Q4_both_flat,-10.7,-22.6,50.0,3.89,1.0,full
+444,"Victoria Road, Ruislip Manor.",HILLINGDON,6.51,517081.0,523825.0,1.3,-23.7,-14.2,5,1,13000,19500,50.0,21.4,115,1,Mid,High,Q3_retail_only,45.9,25.1,33.6,2.85,1.0,full
+445,Orpington Station,BROMLEY,8.87,467777.0,573740.0,22.7,0.0,7.2,5,1,,,,,0,0,,Mid,,-8.9,-1.2,33.6,1.47,1.0,few retail units (<10)
+446,"High Road, Ickenham.",HILLINGDON,9.1,503777.0,533800.0,6.0,-19.0,-9.5,5,1,15750,15875,0.8,-27.8,46,1,High,Mid,Q4_both_flat,-2.4,13.2,16.4,1.6,1.0,full
+447,"Duck’s Hill Road, Ruislip.",HILLINGDON,6.02,356579.0,497448.0,39.5,14.5,24.0,2,0,,,,,0,0,,,,-4.0,-22.4,0.9,2.45,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+448,"Uxbridge Road, Hayes",HILLINGDON,3.28,336759.0,391385.0,16.2,-8.8,0.7,8,1,11000,15000,36.4,7.8,174,1,Mid,Low,Q3_retail_only,23.6,25.5,23.2,4.02,0.967,full
+449,"Uxbridge Road, Hayes End",HILLINGDON,3.72,368235.0,494785.0,34.4,9.4,18.9,6,1,11250,15000,33.3,4.7,43,1,Mid,Low,Q1_both_up,21.3,45.6,33.3,4.08,1.0,full
+450,"Uxbridge Road, Hillingdon Heath",HILLINGDON,4.02,374168.0,445764.0,19.1,-5.9,3.6,7,1,11000,15125,37.5,8.9,94,1,Mid,Low,Q3_retail_only,2.4,6.2,54.3,3.63,1.0,full
+451,"Northfield Avenue, Northfields.",EALING,6.99,714373.0,807684.0,13.1,-2.0,-2.4,9,1,12375,15250,23.2,-5.4,156,1,Mid,High,Q4_both_flat,-1.3,9.0,12.4,1.86,1.0,full
+452,"St Mary’s Road, South Ealing.",EALING,5.53,664926.0,825454.0,24.1,9.1,8.6,6,1,12750,15750,23.5,-5.1,133,1,Mid,High,Q2_residential_only,-13.8,-6.5,-13.3,3.63,1.0,full
+453,"Horn Lane, Acton.",EALING,3.1,465951.0,523504.0,12.4,-2.7,-3.1,6,1,10500,15125,44.0,15.4,44,1,Mid,Mid,Q3_retail_only,7.8,12.4,31.3,3.82,0.972,full
+454,"Bath Road, Cranford.",HILLINGDON;HOUNSLOW,3.0,352287.0,459111.0,30.3,5.8,14.8,5,1,8200,11250,37.2,8.6,39,1,Low,Low,Q1_both_up,15.6,97.5,29.0,3.83,1.0,full
+455,"Dandycombe Road, Station Parade, Kew Gardens.",RICHMOND UPON THAMES,8.52,740819.0,804093.0,8.5,-7.7,-7.0,4,1,12125,16750,38.1,9.5,71,1,Mid,High,Q3_retail_only,-7.8,-17.8,15.0,1.29,1.0,full
+456,"Kew Bridge, Hounslow",HOUNSLOW,3.91,597627.0,657041.0,9.9,-14.4,-5.6,4,1,9400,14500,54.3,25.7,15,1,Low,High,Q3_retail_only,-12.3,10.3,-5.9,2.79,0.446,full
+457,"Twickenham Road, Isleworth",HOUNSLOW,4.67,412880.0,431998.0,4.6,-19.7,-10.9,4,1,12500,15500,24.0,-4.6,13,1,Mid,Mid,Q4_both_flat,-2.5,15.3,-7.6,2.45,0.707,full
+458,"Long Lane, Hillingdon.",HILLINGDON,7.0,517410.0,645514.0,24.8,-0.2,9.3,3,1,12750,17250,35.3,6.7,40,1,Mid,High,Q3_retail_only,8.1,43.2,21.4,2.81,1.0,full
+459,"High Street, Harefield, Uxbridge",HILLINGDON,4.85,383012.0,396532.0,3.5,-21.5,-12.0,2,0,5300,10750,102.8,74.2,36,1,Low,,,0.3,-13.0,-20.0,3.48,1.0,house price sparse (<3 priced LSOAs)
+460,"High Street, Northwood.",HILLINGDON,6.72,501304.0,610550.0,21.8,-3.2,6.3,3,1,10125,10750,6.2,-22.4,49,1,Low,Mid,Q4_both_flat,2.7,16.9,15.6,2.45,1.0,full
+461,"Joel Street, Northwood Hills.",HILLINGDON,5.05,325765.0,521532.0,60.1,35.1,44.6,2,0,14750,17750,20.3,-8.3,84,1,High,,,2.7,16.9,15.6,3.45,1.0,house price sparse (<3 priced LSOAs)
+462,"Lower Richmond Road, North Sheen.",RICHMOND UPON THAMES,6.78,564304.0,560926.0,-0.6,-16.8,-16.1,5,1,14375,17000,18.3,-10.3,7,0,,High,,-6.7,10.4,-6.6,1.71,1.0,few retail units (<10)
+463,"Barnes High Street, Barnes.",RICHMOND UPON THAMES,7.1,1272623.0,1553410.0,22.1,5.9,6.6,4,1,24250,27500,13.4,-15.2,97,1,High,High,Q2_residential_only,-3.1,20.8,-1.4,1.5,1.0,full
+464,"Sheen Lane, Mortlake.",RICHMOND UPON THAMES,8.65,983244.0,1146435.0,16.6,0.4,1.1,3,1,11625,14625,25.8,-2.8,40,1,Mid,High,Q2_residential_only,-6.3,7.5,-7.7,1.17,1.0,full
+465,"Eastern Avenue, Redbridge Lane East, Redbridge",REDBRIDGE,6.0,467425.0,689755.0,47.6,22.6,32.1,2,0,10625,16375,54.1,25.5,20,1,Mid,,,3.6,15.0,31.4,3.06,1.0,house price sparse (<3 priced LSOAs)
+466,"Francis Road, Leyton",WALTHAM FOREST,5.02,430267.0,517227.0,20.2,-4.5,4.7,5,1,7900,14250,80.4,51.8,38,1,Low,Mid,Q3_retail_only,13.4,20.7,44.3,3.8,1.0,full
+467,"Park Avenue Road, Northumberland Park",HARINGEY,1.51,330371.0,351999.0,6.5,-9.5,-8.9,2,0,8700,13000,49.4,20.8,7,0,,,,31.0,21.6,74.7,5.55,1.0,house price sparse (<3 priced LSOAs); few retail units (<10)
+468,"Mansfield Road, Gospel Oak",CAMDEN,5.74,761752.0,1029204.0,35.1,29.8,19.6,4,1,9100,11750,29.1,0.5,13,1,Low,High,Q1_both_up,-13.9,-11.9,8.5,2.35,1.0,full
+469,"Rainham Road South, Church Elm Street, Dagenham.",BARKING AND DAGENHAM,2.48,262117.0,335975.0,28.2,-0.0,12.7,7,1,8800,11500,30.7,2.1,67,1,Low,Low,Q3_retail_only,7.2,12.4,17.7,5.29,1.0,full
+470,"High Street, Barnet.",BARNET,6.52,421157.0,525929.0,24.9,7.7,9.4,7,1,20375,25625,25.8,-2.8,202,1,High,Mid,Q2_residential_only,-1.0,-15.0,15.3,2.15,1.0,full
+471,"High Road, Totteridge and Whetstone.",BARNET,6.75,561627.0,704914.0,25.5,8.3,10.0,7,1,21000,23250,10.7,-17.9,110,1,High,High,Q2_residential_only,1.0,-13.2,38.1,2.53,1.0,full
+472,"Archway Road, Highgate.",HARINGEY,7.04,765235.0,729966.0,-4.6,-20.7,-20.1,6,1,10000,13750,37.5,8.9,105,1,Low,High,Q3_retail_only,-7.7,-11.7,5.9,1.84,1.0,full
+473,"Broadway, Rainham.",HAVERING,3.24,239970.0,286262.0,19.3,-11.6,3.8,4,1,7700,13125,70.5,41.9,62,1,Low,Low,Q3_retail_only,15.2,27.2,-0.6,2.79,1.0,full
+474,"Crown Lane, Norwood",CROYDON;LAMBETH,2.45,360990.0,456519.0,26.5,15.3,11.0,3,1,8700,12000,37.9,9.3,27,1,Low,Low,Q1_both_up,-10.1,4.9,-2.0,5.43,1.0,full
+475,"Arthur Road, Wimbledon",MERTON,7.95,807932.0,926939.0,14.7,-6.1,-0.8,2,0,15750,21500,36.5,7.9,29,1,High,,,-4.9,-2.3,14.3,1.13,0.736,house price sparse (<3 priced LSOAs)
+476,"Streatham High Road, Streatham.",LAMBETH,4.16,481463.0,549720.0,14.2,5.7,-1.3,5,1,9450,11250,19.0,-9.6,53,1,Low,Mid,Q2_residential_only,5.1,11.6,14.3,3.82,1.0,full
+477,"Station Road, New Malden",MERTON,9.73,526765.0,638951.0,21.3,0.4,5.8,2,0,9500,11625,22.4,-6.2,24,1,Low,,,-11.1,-8.8,33.3,1.33,1.0,house price sparse (<3 priced LSOAs)
+478,"London Road & Clarkes Avenue, North Cheam",MERTON;SUTTON,8.6,367350.0,519537.0,41.4,13.7,25.9,7,1,7900,15500,96.2,67.6,30,1,Low,Low,Q1_both_up,13.0,32.9,49.9,1.23,1.0,full
+479,"Waverley Way, Carshalton",SUTTON,9.15,550377.0,717987.0,30.5,2.7,15.0,5,1,8000,13875,73.4,44.8,40,1,Low,High,Q1_both_up,-5.6,-11.8,-3.2,0.7,1.0,full
+480,"Brighton Road, Purley",CROYDON,5.91,367091.0,399196.0,8.7,-12.0,-6.7,4,1,9850,11750,19.3,-9.3,28,1,Low,Low,Q4_both_flat,-0.9,-3.2,36.8,3.31,1.0,full
+481,"Godstone Road & Little Roke Road, Kenley",CROYDON,7.22,359831.0,430776.0,19.7,-1.0,4.2,2,0,8950,11125,24.3,-4.3,12,1,Low,,,-13.7,-15.8,9.1,2.95,1.0,house price sparse (<3 priced LSOAs)
+482,"Sanderstead Road, South Croydon",CROYDON,6.54,333557.0,336574.0,0.9,-19.8,-14.6,3,1,9000,12500,38.9,10.3,15,1,Low,Low,Q3_retail_only,-15.7,-8.2,-15.7,2.88,1.0,full
+483,"Station Road, Belmont",REIGATE AND BANSTEAD;SUTTON,8.95,323823.0,411388.0,27.0,-0.7,11.5,3,1,5600,11250,100.9,72.3,29,1,Low,Low,Q3_retail_only,-11.4,-0.1,-27.1,1.7,0.982,full
+484,"Main Road, Biggin Hill",BROMLEY,6.36,317974.0,405922.0,27.7,5.0,12.2,3,1,12000,13000,8.3,-20.3,56,1,Mid,Low,Q2_residential_only,-3.4,-6.8,20.5,2.22,1.0,full
+485,"Windsor Drive & Station Approach, Orpington",BROMLEY,9.13,569972.0,694622.0,21.9,-0.7,6.4,3,1,11500,11500,0.0,-28.6,23,1,Mid,High,Q4_both_flat,-32.5,-77.9,-5.9,0.61,1.0,full
+486,"North Street + Mill Lane, Carshalton.",SUTTON,5.38,334791.0,399914.0,19.5,-8.3,4.0,4,1,4725,7850,66.1,37.5,6,0,,Low,,-3.7,0.2,-4.0,1.39,1.0,few retail units (<10)
+487,"Gloucester Road, Selhurst Road, Selhurst.",CROYDON,2.79,292343.0,334755.0,14.5,-6.2,-1.0,6,1,6100,8400,37.7,9.1,27,1,Low,Low,Q3_retail_only,6.0,3.6,26.2,5.18,1.0,full
+488,"Forest Hill Road, Forest Hill",SOUTHWARK,7.33,574353.0,633138.0,10.2,5.5,-5.3,3,1,9100,14000,53.8,25.2,30,1,Low,High,Q1_both_up,-6.9,18.5,-3.0,1.5,1.0,full
+489,"High Street, West Wickham.",BROMLEY;CROYDON,9.16,531475.0,654827.0,23.2,0.8,7.7,7,1,16750,19250,14.9,-13.7,181,1,High,High,Q2_residential_only,-3.5,8.6,2.8,1.35,1.0,full
+490,"Station Road North, Sidcup.",BEXLEY,7.77,314372.0,386992.0,23.1,-5.7,7.6,4,1,9200,12000,30.4,1.8,72,1,Low,Low,Q3_retail_only,-9.8,1.8,12.6,1.18,1.0,full
+491,"Croydon Road, Elmers End.",BROMLEY,5.67,422737.0,529010.0,25.1,2.5,9.6,5,1,12500,13000,4.0,-24.6,56,1,Mid,Mid,Q2_residential_only,-2.4,-5.0,-12.3,2.61,1.0,full
+492,"Commericial Road, Shadwell",TOWER HAMLETS,1.72,406059.0,501844.0,23.6,16.5,8.1,17,1,18000,18000,0.0,-28.6,317,1,High,Mid,Q2_residential_only,3.6,3.4,39.1,4.94,0.943,full
+493,"Trafalgar Road + Woolwich Road, East Greenwich.",GREENWICH,5.04,516476.0,677521.0,31.2,19.0,15.7,10,1,10750,14000,30.2,1.6,168,1,Mid,High,Q1_both_up,0.3,34.6,16.7,2.72,0.642,full
+494,"Broadway, Bexleyheath.",BEXLEY,5.72,332278.0,389760.0,17.3,-11.5,1.8,9,1,28750,25875,-10.0,-38.6,238,1,High,Low,Q4_both_flat,7.2,6.9,19.2,4.1,1.0,full
+495,"Welling High Street + Upper Wickham Lane, Welling.",BEXLEY,5.83,320147.0,434899.0,35.8,7.1,20.4,11,1,9900,12000,21.2,-7.4,312,1,Low,Low,Q2_residential_only,-0.2,-1.6,19.8,2.33,1.0,full
+496,"Erith High Street, Erith.",BEXLEY,2.0,182396.0,270988.0,48.6,19.8,33.1,3,1,13875,9850,-29.0,-57.6,64,1,Mid,Low,Q2_residential_only,-1.5,4.5,26.6,3.56,1.0,full
+497,"Farnham Road, Harold Hill.",HAVERING,1.62,260991.0,350787.0,34.4,3.5,18.9,3,1,15000,16250,8.3,-20.3,65,1,High,Low,Q2_residential_only,4.5,0.0,33.3,4.36,1.0,full
+498,"Barkingside High Street, Barkingside",REDBRIDGE,5.62,435487.0,490194.0,12.6,-12.4,-2.9,6,1,22625,31000,37.0,8.4,149,1,High,Mid,Q3_retail_only,7.6,12.8,16.1,3.61,1.0,full
+499,"High Road, Cranbrook Road + Ilford Lane, Ilford.",REDBRIDGE,2.32,278262.0,343043.0,23.3,-1.7,7.8,23,1,16250,23750,46.2,17.6,757,1,High,Low,Q3_retail_only,22.9,31.1,63.1,7.96,0.843,full
+500,"Ealing Road, Wembley.",BRENT,3.07,339499.0,528004.0,55.5,35.1,40.0,4,1,37750,48500,28.5,-0.1,78,1,High,Low,Q2_residential_only,2.7,5.6,37.3,3.93,1.0,full
+501,"Eastern Avenue, Gants Hill.",REDBRIDGE,5.58,358460.0,385363.0,7.5,-17.5,-8.0,6,1,14250,18500,29.8,1.2,148,1,Mid,Low,Q3_retail_only,6.5,20.2,30.0,4.03,1.0,full
+502,"Stratford Broadway, Stratford High Street, Leytonstone Road, Stratford",NEWHAM;WALTHAM FOREST,3.1,392463.0,444792.0,13.3,-7.8,-2.2,20,1,11750,15250,29.8,1.2,478,1,Mid,Low,Q3_retail_only,-35.2,-4.5,22.7,5.5,0.7,full
+503,"Leytonstone High Road, Leytonstone.",WALTHAM FOREST,4.07,427382.0,533406.0,24.8,0.1,9.3,10,1,13875,17875,28.8,0.2,246,1,Mid,Mid,Q1_both_up,23.5,21.7,63.8,3.71,1.0,full
+504,"High Road, Leyton.",NEWHAM;WALTHAM FOREST,3.62,432633.0,490053.0,13.3,-11.2,-2.2,11,1,13000,16250,25.0,-3.6,205,1,Mid,Mid,Q4_both_flat,-11.7,-4.1,36.1,4.99,0.955,full
+505,"High Street, Wanstead.",REDBRIDGE,7.85,442025.0,538732.0,21.9,-3.1,6.4,5,1,18500,24000,29.7,1.1,120,1,High,Mid,Q3_retail_only,4.9,18.0,46.1,2.14,1.0,full
+506,"High Road, Woodford",REDBRIDGE,6.89,427388.0,485256.0,13.5,-11.5,-2.0,9,1,13500,19250,42.6,14.0,229,1,Mid,Mid,Q3_retail_only,-13.9,-5.5,10.9,2.64,1.0,full
+507,"Wood Street, Wood Street.",WALTHAM FOREST,3.56,421212.0,478387.0,13.6,-11.1,-1.9,9,1,7800,10000,28.2,-0.4,167,1,Low,Mid,Q4_both_flat,2.2,2.8,31.2,4.7,1.0,full
+508,"High Street/Hoe Street, Walthamstow",WALTHAM FOREST,3.74,450809.0,522929.0,16.0,-8.7,0.5,24,1,13750,20375,48.2,19.6,750,1,Mid,Mid,Q3_retail_only,8.7,5.9,36.3,4.95,1.0,full
+509,"Church Street & Southbury Road, Enfield.",ENFIELD,5.02,414243.0,515091.0,24.3,1.0,8.9,7,1,35625,34250,-3.9,-32.5,212,1,High,Mid,Q2_residential_only,-0.3,0.8,17.1,3.52,1.0,full
+510,Edmonton Green HS,ENFIELD,1.1,241796.0,298601.0,23.5,0.1,8.0,7,1,22750,30000,31.9,3.3,165,1,High,Low,Q1_both_up,9.1,6.4,22.9,5.39,1.0,full
+511,"High Road, Wood Green.",ENFIELD;HARINGEY,3.19,455475.0,492672.0,8.2,-8.5,-7.3,22,1,20875,25750,23.4,-5.2,564,1,High,Mid,Q4_both_flat,6.8,15.4,19.7,4.01,1.0,full
+512,"High Street, Harlesden.",BRENT,1.04,420220.0,460849.0,9.7,-10.8,-5.8,7,1,15500,17500,12.9,-15.7,300,1,High,Mid,Q4_both_flat,6.1,17.0,17.0,8.69,1.0,full
+513,"Fulham Road / Brompton Road, Walton Street, Brompton Cross",KENSINGTON AND CHELSEA,6.84,2217338.0,1993783.0,-10.1,-6.0,-25.6,9,1,81000,76000,-6.2,-34.8,150,1,High,High,Q4_both_flat,-3.1,-0.8,15.7,1.13,0.993,full
+514,"Coldharbour Lane, Hayes + Harlington.",HILLINGDON,2.95,315606.0,487797.0,54.6,29.6,39.1,7,1,12000,17000,41.7,13.1,240,1,Mid,Low,Q1_both_up,19.4,27.1,32.8,5.97,0.58,full
+515,"King’s Road, Chelsea.",KENSINGTON AND CHELSEA;WESTMINSTER,7.21,1813862.0,1891563.0,4.3,8.3,-11.2,15,1,94000,99500,5.9,-22.7,406,1,High,High,Q2_residential_only,-3.6,-2.6,12.1,0.9,1.0,full
+516,"Fulham Road, West Brompton",KENSINGTON AND CHELSEA,6.47,1128772.0,1001736.0,-11.3,-7.2,-26.7,6,1,46750,52500,12.3,-16.3,118,1,High,High,Q4_both_flat,-11.4,3.7,-16.7,1.0,0.84,full
+517,"Sydenham Road (Queensthorpe Road), Sydenham",LEWISHAM,4.08,417212.0,506420.0,21.4,3.9,5.9,6,1,11625,15250,31.2,2.6,155,1,Mid,Mid,Q1_both_up,10.7,4.7,30.3,3.01,1.0,full
+518,"Ruislip Road, Greenford.",EALING,3.11,353255.0,452009.0,28.0,12.9,12.5,4,1,20250,23750,17.3,-11.3,135,1,High,Low,Q2_residential_only,16.9,17.7,23.0,4.83,1.0,full
+519,"High Street, West Drayton.",HILLINGDON,3.4,323678.0,335049.0,3.5,-21.5,-12.0,7,1,10875,14750,35.6,7.0,156,1,Mid,Low,Q3_retail_only,7.8,19.8,26.4,3.97,0.351,full
+520,"High Street and Oxford Road, Uxbridge",BUCKINGHAMSHIRE;HILLINGDON,4.73,397364.0,386069.0,-2.8,-27.3,-18.3,9,1,39875,33500,-16.0,-44.6,254,1,High,Mid,Q4_both_flat,10.1,7.7,29.4,5.14,0.533,full
+521,"High Street, Ruislip.",HILLINGDON,8.3,479688.0,502112.0,4.7,-20.3,-10.8,6,1,24250,28750,18.6,-10.0,127,1,High,Mid,Q4_both_flat,48.3,26.1,32.6,1.94,1.0,full
+522,"Bridge Street, Pinner.",HARROW,8.19,596450.0,767922.0,28.7,7.1,13.3,6,1,18750,23250,24.0,-4.6,131,1,High,High,Q2_residential_only,-11.1,8.4,10.3,1.92,1.0,full
+523,"Burnt Oak Broadway & Watling Avenue, Burnt Oak",BARNET;BRENT;HARROW,3.71,377364.0,388597.0,3.0,-16.4,-12.5,11,1,16250,20500,26.2,-2.4,219,1,High,Low,Q4_both_flat,11.0,17.2,61.1,5.51,0.631,full
+524,"Station Road + College Road, Harrow",HARROW,4.93,385824.0,411570.0,6.7,-15.0,-8.8,12,1,32000,32750,2.3,-26.3,306,1,High,Low,Q4_both_flat,27.4,18.3,22.9,4.77,0.736,full
+525,"High Street, Wealdstone.",HARROW,3.1,326223.0,333693.0,2.3,-19.4,-13.2,7,1,12750,15750,23.5,-5.1,135,1,Mid,Low,Q4_both_flat,4.7,21.5,9.8,6.0,0.9,full
+526,"Pinner Road, North Harrow.",HARROW,6.56,498933.0,582762.0,16.8,-4.9,1.3,4,1,12250,17750,44.9,16.3,86,1,Mid,Mid,Q3_retail_only,-0.8,10.6,115.9,2.03,1.0,full
+527,"Alexandra Avenue, Rayners Lane.",HARROW,5.97,346138.0,666636.0,92.6,70.9,77.1,6,1,12750,17375,36.3,7.7,174,1,Mid,Low,Q1_both_up,-16.9,9.0,20.6,2.98,1.0,full
+528,"Field End Road, Eastcote.",HILLINGDON,8.56,467944.0,632191.0,35.1,10.1,19.6,4,1,16125,18500,14.7,-13.9,118,1,High,Mid,Q2_residential_only,-18.0,8.7,-3.5,1.49,1.0,full
+529,Notting Hill Gate HS,KENSINGTON AND CHELSEA,6.12,1479250.0,1164787.0,-21.3,-17.2,-36.8,6,1,49125,49250,0.3,-28.3,187,1,High,High,Q4_both_flat,1.9,-3.2,23.0,1.41,1.0,full
+530,"High Street, Feltham.",HOUNSLOW,3.31,301834.0,405425.0,34.3,10.0,18.8,9,1,14250,19500,36.8,8.2,120,1,Mid,Low,Q1_both_up,-1.2,5.0,12.4,3.11,1.0,full
+531,"High Street & Staines Road, Hounslow Central.",HOUNSLOW,3.08,294664.0,341153.0,15.8,-8.6,0.3,19,1,15875,20500,29.1,0.5,486,1,High,Low,Q3_retail_only,-8.8,4.6,35.2,4.58,0.642,full
+532,"Richmond Road, York Street, King Street, Heath Road + The Green, Twickenham",RICHMOND UPON THAMES,8.55,525556.0,652657.0,24.2,8.0,8.7,12,1,16250,17000,4.6,-24.0,293,1,High,High,Q2_residential_only,-7.5,11.9,10.0,1.41,1.0,full
+533,"High Street, Eden Street + Wood Street, Kingston. Kingston Hill, Norbiton.",KINGSTON UPON THAMES;RICHMOND UPON THAMES,7.0,475114.0,557559.0,17.4,-0.9,1.9,15,1,44000,34750,-21.0,-49.6,542,1,High,Mid,Q4_both_flat,-9.8,-7.2,2.3,2.71,0.914,full
+534,"High Street, Teddington.",RICHMOND UPON THAMES,9.03,649033.0,767528.0,18.3,2.1,2.8,9,1,20500,21500,4.9,-23.7,164,1,High,High,Q2_residential_only,-8.1,4.9,-6.4,1.19,1.0,full
+535,"George Street & The Quadrant, Richmond.",RICHMOND UPON THAMES,8.1,738292.0,744460.0,0.8,-15.4,-14.7,5,1,33250,33000,-0.8,-29.4,353,1,High,High,Q4_both_flat,0.5,-12.2,11.0,1.33,1.0,full
+536,"Upper Richmond Road, North Sheen.",RICHMOND UPON THAMES,8.23,773616.0,940627.0,21.6,5.4,6.1,7,1,17000,19625,15.4,-13.2,254,1,High,High,Q2_residential_only,-8.0,3.4,10.2,1.27,1.0,full
+537,"St John's Hill / St John's Road / Northcote Road, Clapham Junction",WANDSWORTH,6.92,699989.0,728277.0,4.0,-0.8,-11.5,16,1,27250,33625,23.4,-5.2,458,1,High,High,Q4_both_flat,-18.6,-16.0,11.0,1.43,1.0,full
+538,"London Road (Western Road), Mitcham",MERTON,3.03,316911.0,385703.0,21.7,0.8,6.2,7,1,9850,12750,29.4,0.8,151,1,Low,Low,Q1_both_up,18.2,25.2,23.1,5.21,1.0,full
+539,"High Street, Bromley",BROMLEY,5.94,349718.0,398614.0,14.0,-8.6,-1.5,11,1,44000,34500,-21.6,-50.2,431,1,High,Low,Q4_both_flat,3.8,1.3,-3.9,3.4,0.554,full
+540,"High Street & Portland Road, Norwood.",CROYDON,2.86,283032.0,354970.0,25.4,4.7,9.9,9,1,7400,11750,58.8,30.2,219,1,Low,Low,Q1_both_up,1.1,3.6,24.7,3.58,1.0,full
+541,"White Horse Road + Windmill Road, Lower Addiscombe Road, North End, Croydon.",CROYDON,2.6,291027.0,312099.0,7.2,-13.5,-8.3,41,1,16375,17000,3.8,-24.8,1115,1,High,Low,Q4_both_flat,1.2,-4.2,41.3,4.9,0.535,full
+542,"High Street, Orpington.",BROMLEY,6.66,365480.0,435414.0,19.1,-3.5,3.6,4,1,20000,19000,-5.0,-33.6,259,1,High,Low,Q4_both_flat,-4.7,-0.3,38.8,2.51,1.0,full
+543,"High Street, Purley.",CROYDON,4.01,292589.0,296560.0,1.4,-19.4,-14.1,5,1,15875,16000,0.8,-27.8,137,1,High,Low,Q4_both_flat,-15.3,-16.8,8.2,5.12,1.0,full
+544,"Addington Road, Selsdon.",CROYDON,7.0,455000.0,515000.0,13.2,-7.6,-2.3,1,0,13750,18250,32.7,4.1,53,1,Mid,,,-5.8,-8.6,6.7,2.7,1.0,house price sparse (<3 priced LSOAs)
+545,"London Road, Morden.",MERTON,5.62,419357.0,453014.0,8.0,-12.9,-7.5,4,1,10750,14250,32.6,4.0,148,1,Mid,Mid,Q3_retail_only,33.8,35.5,26.7,3.63,1.0,full
+546,"Tooting High Street, Upper Tooting Road, Tooting",MERTON;WANDSWORTH,4.7,479684.0,524853.0,9.4,2.4,-6.1,21,1,18875,22500,19.2,-9.4,412,1,High,Mid,Q2_residential_only,-5.4,6.7,30.0,3.23,1.0,full
+547,"Clapham High Street & Old Town, Clapham Common.",LAMBETH,4.91,582150.0,579338.0,-0.5,-9.0,-16.0,16,1,24500,33875,38.3,9.7,256,1,High,High,Q3_retail_only,-14.3,-6.2,2.9,2.16,1.0,full
+548,"Brixton Road (Brixton station), Brixton Hill (St. Matthew's) and Acre Lane, Brixton",LAMBETH,3.74,525789.0,526577.0,0.1,-8.4,-15.3,14,1,13000,16500,26.9,-1.7,594,1,Mid,High,Q4_both_flat,-4.6,8.7,21.4,2.77,1.0,full
+549,"Peckham High Street & Rye Lane, Queens Road, Peckham.",SOUTHWARK,3.12,449547.0,528587.0,17.6,12.8,2.1,23,1,12125,15750,29.9,1.3,596,1,Mid,Mid,Q1_both_up,6.8,-0.2,34.2,3.78,0.928,full
+550,"Rushey Green & Catford Road, Catford.",LEWISHAM,2.21,332365.0,380568.0,14.5,-3.0,-1.0,14,1,13125,14250,8.6,-20.0,223,1,Mid,Low,Q4_both_flat,2.6,10.0,35.0,7.51,0.903,full
+551,"High Street, Sidcup.",BEXLEY,6.2,289064.0,332239.0,14.9,-13.9,-0.6,4,1,10750,13375,24.4,-4.2,138,1,Mid,Low,Q4_both_flat,-9.1,3.6,12.3,2.47,1.0,full
+552,"Crayford High Street, Crayford.",BEXLEY,3.85,239346.0,298230.0,24.6,-4.2,9.1,6,1,7800,10750,37.8,9.2,107,1,Low,Low,Q3_retail_only,1.6,4.7,2.9,2.05,0.184,full
+553,"Barking Road (Silvertown Way), Canning Town.",NEWHAM,3.16,355047.0,433099.0,22.0,1.5,6.5,5,1,12250,17000,38.8,10.2,84,1,Mid,Low,Q1_both_up,4.7,4.4,30.1,5.59,0.739,full
+554,"Hampstead High Street, Hampstead.",CAMDEN,7.76,1361202.0,1299803.0,-4.5,-9.8,-20.0,6,1,46125,47500,3.0,-25.6,180,1,High,High,Q4_both_flat,-3.8,9.4,12.6,1.57,1.0,full
+555,"West End Lane, West Hampstead.",CAMDEN,5.39,763761.0,852025.0,11.6,6.2,-3.9,12,1,29500,30125,2.1,-26.5,184,1,High,High,Q2_residential_only,-5.3,-22.0,12.6,2.18,1.0,full
+556,"New Cross Road (New Cross Gate, New Cross stations), New Cross",LEWISHAM,3.4,381011.0,457474.0,20.1,2.6,4.6,5,1,11375,12000,5.5,-23.1,94,1,Mid,Low,Q2_residential_only,5.8,3.8,35.5,4.7,1.0,full
+557,"Lower Road, Canada Water. Brunel Road, Bermondsey.",SOUTHWARK,4.78,473633.0,460671.0,-2.7,-7.5,-18.2,7,1,22000,23750,8.0,-20.6,134,1,High,Mid,Q4_both_flat,28.7,198.0,23.7,1.78,1.0,full
+558,"North Street, Barking.",BARKING AND DAGENHAM,1.99,228439.0,293616.0,28.5,0.3,13.0,11,1,17250,20000,15.9,-12.7,308,1,High,Low,Q2_residential_only,6.0,26.9,17.0,6.3,0.474,full
+559,"Green Street and Plashet Road, Upton Park",NEWHAM,2.69,336133.0,429330.0,27.7,7.2,12.2,16,1,18375,25500,38.8,10.2,560,1,High,Low,Q1_both_up,22.4,26.9,85.1,5.81,1.0,full
+560,"Station road, Chingford.",WALTHAM FOREST,6.87,478947.0,605708.0,26.5,1.8,11.0,4,1,17125,21750,27.0,-1.6,135,1,High,Mid,Q2_residential_only,1.2,3.0,41.9,2.41,1.0,full
+561,"High Road, Woodside Park.",BARNET,4.73,427980.0,438754.0,2.5,-14.7,-13.0,9,1,23500,23625,0.5,-28.1,244,1,High,Mid,Q4_both_flat,-16.8,-10.7,5.8,3.38,1.0,full
+562,"Ballards Lane, Finchley.",BARNET,5.21,558521.0,566826.0,1.5,-15.7,-14.0,6,1,22000,25250,14.8,-13.8,219,1,High,High,Q4_both_flat,40.2,99.7,18.7,3.74,1.0,full
+563,"The Broadway, Stanmore.",HARROW,4.92,439143.0,432618.0,-1.5,-23.2,-17.0,3,1,26875,28750,7.0,-21.6,73,1,High,Mid,Q4_both_flat,7.2,-16.0,0.0,3.54,1.0,full
+564,"Tower Bridge Road, Bermondsey",SOUTHWARK,3.62,568439.0,538042.0,-5.3,-10.1,-20.8,3,1,13125,19250,46.7,18.1,31,1,Mid,High,Q3_retail_only,12.9,28.8,25.5,1.83,1.0,full
+565,"Lee High Road, Burnt Ash Road + Lee Road, Lee.",GREENWICH;LEWISHAM,5.05,482532.0,597028.0,23.7,7.3,8.2,4,1,11375,10000,-12.1,-40.7,53,1,Mid,Mid,Q2_residential_only,-13.3,2.8,-6.4,3.09,1.0,full
+566,"Blackheath Village. Montpelier Row & Royal Parade, Blackheath.",GREENWICH;LEWISHAM,7.35,677791.0,744887.0,9.9,-6.0,-5.6,5,1,27500,31875,15.9,-12.7,112,1,High,High,Q4_both_flat,-14.2,1.9,9.1,1.63,1.0,full
+567,"Central Parade, New Addington.",CROYDON,1.77,300766.0,380226.0,26.4,5.7,10.9,3,1,19000,23750,25.0,-3.6,51,1,High,Low,Q2_residential_only,13.0,17.2,87.3,4.28,1.0,full
+568,"Brighton Road, Smitham.",CROYDON,5.02,501848.0,363390.0,-27.6,-48.3,-43.1,3,1,11375,14875,30.8,2.2,120,1,Mid,Mid,Q3_retail_only,4.3,-2.3,37.9,4.09,1.0,full
+569,"Carshalton Road, High Street, Sutton.",SUTTON,5.69,308906.0,336816.0,9.0,-18.7,-6.5,13,1,22250,24250,9.0,-19.6,357,1,High,Low,Q4_both_flat,-4.4,-8.8,2.8,1.7,0.618,full
+570,"Stafford Road, Wallington.",SUTTON,5.15,301465.0,333586.0,10.7,-17.1,-4.8,8,1,9700,14000,44.3,15.7,215,1,Low,Low,Q3_retail_only,1.0,6.1,23.5,1.96,1.0,full
+571,"Wrythe Lane, St Hellier.",SUTTON,3.03,285573.0,414648.0,45.2,17.4,29.7,4,1,11625,15500,33.3,4.7,72,1,Mid,Low,Q1_both_up,15.7,21.3,43.5,2.46,1.0,full
+572,"High Street, Cheam.",SUTTON,7.73,472233.0,535586.0,13.4,-14.4,-2.1,3,1,12500,16000,28.0,-0.6,111,1,Mid,Mid,Q4_both_flat,-12.3,-20.0,7.7,1.46,1.0,full
+573,"Tolworth Broadway + Ewell Road, Tolworth.",KINGSTON UPON THAMES,6.24,404290.0,467987.0,15.8,-2.5,0.3,6,1,13875,18250,31.5,2.9,124,1,Mid,Mid,Q3_retail_only,5.1,8.7,31.5,2.64,1.0,full
+574,"Brighton Road + Victoria Road, Surbiton.",KINGSTON UPON THAMES,6.64,440442.0,448015.0,1.7,-16.6,-13.8,5,1,18750,22750,21.3,-7.3,145,1,High,Mid,Q4_both_flat,-9.8,6.3,1.0,2.2,1.0,full
+575,"Putney High Street, Richmond Road + Putney Bridge Road, Putney",WANDSWORTH,8.13,678342.0,702690.0,3.6,-1.2,-11.9,12,1,25375,29500,16.3,-12.3,339,1,High,High,Q4_both_flat,-10.8,-3.9,4.7,1.48,0.911,full
+576,"Fulham Broadway, North End Road and Dawes Road, Fulham",HAMMERSMITH AND FULHAM,4.6,700880.0,740011.0,5.6,3.6,-9.9,30,1,18250,22750,24.7,-3.9,598,1,High,High,Q2_residential_only,-9.4,-7.7,0.7,2.05,1.0,full
+577,"Kensington High Street, Kensington Church Street, Kensington",KENSINGTON AND CHELSEA,8.27,1882135.0,2018788.0,7.3,11.3,-8.2,10,1,50000,51500,3.0,-25.6,323,1,High,High,Q2_residential_only,0.7,-0.8,6.7,1.1,1.0,full
+578,"Portobello Market, Portobello Road (Westbourne Grove, Elgin Crescent, Westway)",KENSINGTON AND CHELSEA,3.83,1000464.0,1201240.0,20.1,24.1,4.6,7,1,20750,27875,34.3,5.7,456,1,High,High,Q1_both_up,-2.7,-8.5,14.7,1.92,1.0,full
+579,"Uxbridge Road, Hanwell.",EALING,4.53,558981.0,593737.0,6.2,-8.9,-9.3,6,1,10750,14000,30.2,1.6,136,1,Mid,High,Q3_retail_only,-3.9,-7.4,-0.3,3.02,1.0,full
+580,"High Road, Wembley.",BRENT,3.43,365522.0,462827.0,26.6,6.2,11.1,10,1,17000,21750,27.9,-0.7,317,1,High,Low,Q2_residential_only,-2.0,15.1,2.0,4.62,0.662,full
+581,"Dartmouth Road, Forest Hill.",LEWISHAM,3.53,364288.0,422673.0,16.0,-1.5,0.5,5,1,9200,11250,22.3,-6.3,133,1,Low,Low,Q4_both_flat,-5.5,1.3,26.1,5.12,1.0,full
+582,"Westow Hill & Church Road, Crystal Palace.",BROMLEY;CROYDON;LAMBETH;SOUTHWARK,4.4,377006.0,434811.0,15.3,-2.6,-0.2,7,1,15250,18250,19.7,-8.9,181,1,High,Low,Q4_both_flat,-4.6,17.7,-2.5,3.58,0.962,full
+583,"Norwood Road & Norwood High Street, Norwood.",LAMBETH,3.47,441483.0,479754.0,8.7,0.2,-6.8,12,1,9850,13250,34.5,5.9,249,1,Low,Mid,Q1_both_up,-7.4,0.3,-8.5,4.1,1.0,full
+584,"High Street, Thornton Heath. White Horse Road, Selhurst.",CROYDON,2.09,291687.0,381035.0,30.6,9.9,15.1,12,1,10750,12750,18.6,-10.0,199,1,Mid,Low,Q2_residential_only,4.9,6.2,15.8,4.72,1.0,full
+585,"Ealing Road, High Street, Brentford.",HOUNSLOW,4.18,442844.0,509698.0,15.1,-9.3,-0.4,6,1,11250,16000,42.2,13.6,57,1,Mid,Mid,Q3_retail_only,3.9,-6.7,33.3,2.47,0.62,full
+586,"Thamesmere Drive, Thamesmead",GREENWICH,3.97,278830.0,386287.0,38.5,26.3,23.0,3,1,14500,15500,6.9,-21.7,23,1,High,Low,Q2_residential_only,-5.8,3.2,50.0,4.73,1.0,full
+587,"Duncan Street, Islington Green, Essex Road",ISLINGTON,3.66,725388.0,786018.0,8.4,-2.5,-7.1,9,1,20000,24250,21.2,-7.4,183,1,High,High,Q4_both_flat,-4.8,11.7,19.7,2.98,0.901,full
+588,"Connaught Street, Westminster",WESTMINSTER,5.66,1103129.0,769026.0,-30.3,,-45.8,2,0,26625,34000,27.7,-0.9,61,1,High,,,15.3,12.8,-4.8,1.96,1.0,house price sparse (<3 priced LSOAs)
+589,"Craven Road, Spring Street, London Street, Westminster",WESTMINSTER,4.13,904861.0,876758.0,-3.1,,-18.6,9,0,25375,29250,15.3,-13.3,169,1,High,,,-1.1,5.0,-2.7,3.91,1.0,no house-price
+590,"Brick Lane / Commercial Street, Spitalfields",TOWER HAMLETS,3.9,612792.0,555334.0,-9.4,-16.5,-24.9,5,1,32875,44375,35.0,6.4,146,1,High,High,Q3_retail_only,-8.2,-0.8,13.6,3.79,1.0,full
+591,"Edgware Road / Church Street, Westminster HS",WESTMINSTER,4.4,845047.0,733222.0,-13.2,,-28.7,16,0,21750,26875,23.6,-5.0,242,1,High,,,-1.7,3.3,10.4,3.08,1.0,no house-price
+592,"Old Street, Shoreditch",HACKNEY,3.58,714057.0,678604.0,-5.0,-14.6,-20.5,4,1,22250,29750,33.7,5.1,43,1,High,High,Q3_retail_only,,,,3.35,1.0,full
+593,"Bethnal Green Road / Cheshire Street, Bethnal Green",HACKNEY;TOWER HAMLETS,3.55,705556.0,631670.0,-10.5,-19.3,-26.0,16,1,22750,29500,29.7,1.1,423,1,High,High,Q3_retail_only,-6.0,9.8,10.1,4.1,0.893,full
+594,"Eversholt Street, Somers Town",CAMDEN,2.0,603500.0,583259.0,-3.4,-8.7,-18.8,2,0,11625,14750,26.9,-1.7,45,1,Mid,,,18.8,25.0,23.5,4.44,1.0,house price sparse (<3 priced LSOAs)
+595,"Upper Street, Islington",ISLINGTON,4.03,793766.0,870834.0,9.7,-1.1,-5.8,8,1,47500,53500,12.6,-16.0,219,1,High,High,Q4_both_flat,-10.4,5.7,17.9,2.81,1.0,full
+596,"Holloway Road, Lower Holloway/Highbury & Islington",ISLINGTON,4.23,689712.0,838046.0,21.5,10.7,6.0,11,1,15750,18000,14.3,-14.3,168,1,High,High,Q2_residential_only,-13.2,13.4,5.4,2.48,1.0,full
+597,"Green Lanes & Newington Green Road, Newington Green",HACKNEY;ISLINGTON,3.82,564519.0,631040.0,11.8,1.3,-3.7,11,1,13500,17875,32.4,3.8,126,1,Mid,High,Q1_both_up,9.3,54.6,32.7,3.37,1.0,full
+598,"Stoke Newington High Street / Stoke Newington Church Street, Stoke Newington",HACKNEY,3.86,567918.0,645154.0,13.6,3.9,-1.9,20,1,18000,25000,38.9,10.3,463,1,High,High,Q1_both_up,4.8,14.3,4.7,3.94,1.0,full
+599,"Chiswick High Road, Chiswick",EALING;HOUNSLOW,6.42,701769.0,757804.0,8.0,-15.7,-7.5,13,1,35500,37250,4.9,-23.7,371,1,High,High,Q4_both_flat,-6.8,-0.3,-1.6,2.28,1.0,full
+600,"Maple Road, Green Lane & High Street, Parish Lane, Penge",BROMLEY,3.78,399029.0,515175.0,29.1,6.5,13.6,11,1,9900,14000,41.4,12.8,203,1,Low,Mid,Q1_both_up,-5.3,1.7,7.6,3.9,1.0,full
+601,"Bow Road, Mile End",TOWER HAMLETS,2.63,428776.0,434826.0,1.4,-5.7,-14.1,13,1,14000,19875,42.0,13.4,48,1,Mid,Mid,Q3_retail_only,-10.0,10.0,31.8,4.47,0.815,full
+602,"Mile End Road, Stepney",TOWER HAMLETS,3.12,440832.0,464682.0,5.4,-1.7,-10.1,11,1,15000,21000,40.0,11.4,115,1,High,Mid,Q3_retail_only,14.5,19.4,33.8,3.88,0.688,full
+603,"Mile End Road, Whitechapel",TOWER HAMLETS,1.87,448069.0,472152.0,5.4,-1.8,-10.1,8,1,23250,28750,23.7,-4.9,168,1,High,Mid,Q4_both_flat,-2.2,3.0,21.3,4.65,0.912,full
+604,"Brompton Road / Sloane Street / Kinnerton Street, Knightsbridge",KENSINGTON AND CHELSEA;WESTMINSTER,7.4,2356374.0,1955134.0,-17.0,-13.0,-32.5,3,1,73250,74250,1.4,-27.2,64,1,High,High,Q4_both_flat,-5.0,-0.2,15.3,1.33,1.0,full
+605,"The Broadway, Wimbledon",MERTON,8.64,682555.0,705799.0,3.4,-17.5,-12.1,13,1,46750,55000,17.6,-11.0,196,1,High,High,Q4_both_flat,-5.9,-4.8,2.6,1.97,1.0,full
+606,"High Street, Colliers Wood",MERTON,7.75,429924.0,468571.0,9.0,-11.9,-6.5,8,1,10125,13750,35.8,7.2,81,1,Low,Mid,Q3_retail_only,-12.7,19.9,57.8,2.37,0.365,full
+607,"Balham High Road & Balham Hill, Balham",WANDSWORTH,7.54,540842.0,585101.0,8.2,3.3,-7.3,11,1,20750,26750,28.9,0.3,217,1,High,High,Q1_both_up,-19.2,-12.6,10.1,1.44,1.0,full
+608,"Balham Hill, Clapham South",LAMBETH;WANDSWORTH,6.51,567633.0,695356.0,22.5,16.6,7.0,3,1,24875,30625,23.1,-5.5,40,1,High,High,Q2_residential_only,-21.6,-1.7,10.5,1.61,1.0,full
+609,"Lea Bridge Road/High Road, Leyton",WALTHAM FOREST,3.03,408690.0,521389.0,27.6,2.9,12.1,20,1,12000,15250,27.1,-1.5,401,1,Mid,Mid,Q2_residential_only,13.6,5.1,36.9,6.04,0.959,full
+610,"Garratt Lane, Earlsfield",WANDSWORTH,6.77,560573.0,620906.0,10.8,5.9,-4.7,12,1,11500,15000,30.4,1.8,194,1,Mid,High,Q1_both_up,-12.8,-10.6,10.4,1.88,1.0,full
+611,"Wandsworth High Street, East Hill, Garratt Lane, Wandsworth",WANDSWORTH,6.81,605755.0,632777.0,4.5,-0.4,-11.0,19,1,20750,25250,21.7,-6.9,231,1,High,High,Q4_both_flat,-10.8,-5.9,3.4,1.57,0.703,full
+612,"Lavender Hill / Queenstown Road, Lavender Hill / Clapham",LAMBETH;WANDSWORTH,5.34,655833.0,671712.0,2.4,-3.2,-13.1,14,1,16000,20750,29.7,1.1,198,1,High,High,Q3_retail_only,-18.4,-9.4,5.8,2.13,1.0,full
+613,"Seven Sisters Road & Blackstock Road, Finsbury Park & Stroud Green Road, Stroud Green",HACKNEY;HARINGEY;ISLINGTON,2.95,494579.0,576826.0,16.6,4.7,1.1,14,1,16750,21500,28.4,-0.2,413,1,High,Mid,Q2_residential_only,-2.8,-0.3,11.0,3.88,1.0,full
+614,"Upper Tooting Road, Balham High Road, Tooting Bec",WANDSWORTH,6.21,599614.0,623585.0,4.0,-0.8,-11.5,11,1,14750,16750,13.6,-15.0,231,1,High,High,Q4_both_flat,-13.4,2.9,-5.2,2.05,1.0,full
+615,"Kingston Road, South Wimbledon",MERTON,8.05,563228.0,677987.0,20.4,-0.5,4.9,8,1,7900,11750,48.7,20.1,133,1,Low,High,Q3_retail_only,-4.6,10.2,14.4,1.88,1.0,full
+616,"High Street, New Malden",KINGSTON UPON THAMES,7.52,550076.0,659422.0,19.9,1.6,4.4,7,1,24625,26875,9.1,-19.5,112,1,High,High,Q2_residential_only,34.8,121.3,63.1,2.38,1.0,full
+618,"Finchley Road, West Hampstead.",CAMDEN,6.09,732139.0,676339.0,-7.6,-13.0,-23.1,7,1,33750,41750,23.7,-4.9,135,1,High,High,Q4_both_flat,-13.4,-30.5,16.5,2.2,1.0,full
+619,"Chapel Market, Islington",ISLINGTON,4.01,706801.0,721152.0,2.0,-8.8,-13.5,3,1,20750,24750,19.3,-9.3,111,1,High,High,Q4_both_flat,-3.7,3.3,12.4,4.85,1.0,full

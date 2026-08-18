@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_014",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\OLD_014.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:11:01",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnexAoYctHUP5sUhK1LJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "ErQJCokBCBAYAipAVJ7wi1ITgvrs83o1hP5+BpW4Bxk7TCTyLWMgeqf9USG/FZdZI1JMz9jY95OXs0YevYSLw8DcUaIgWJsa5MI4ZDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDFm5JPfXA+fAJjGyGxoMOssxIh+MDjJwOn1xIjA/WHsLv03VTj8u7XH+UqqpoA3WfauEO6jarinQwmFE2p1xCgH99bRuk5Q6cm5JiKQq1wfMTtJUlp4ec9lnezy/1LFChf+cFd8Gl7UaKoBNv9fS7NqHnV0EwNz+E8m/51aKJOVBkVDl5B0h+IuEjrjMteYs0QY8FibhPP2FrJjLrpSnIbu0WMaZvCJEgQhndbP4LekM4ivfMMhjy/BbE7IOabbUhfvtDytm4V/2Wyffx5CtIhbKi/9B0VJlVl4iJz6W0v0FGgtrVkfgw7IR3H3NAj+aN+InsChJNCJT/N4opBQB/bsdlyTVbBcTGcrrbbcyLDAQl3Q3NvVKl545DvwUsLWWm0ek6QoOyktBAHbcR8IMD+PF1YbyjRP46pUpl+J/sxbQpSycUNIWYFkGWpiburpUK0jvNqcN85mk6WxR5jNiMc+DmdBA6ejoe44kTpj8Eo/f5cUXAhwy1b4eLpGQH7BhjYX4SfyVEQk7CbUldULpyIfUHdJZiRaFT/AYhZxb58+JSuWCSHPo+kxxWu0SoI2frAn6reur0S06rmkt7n8IhUPFN61TXqV7DIwHrbZUUg1Mz/HMQnecOflqHvNxWl/lDhazPk+wJB/YPocjJJA11wXbsnKX3M90qGmkTE2BRrIXl1kXIvDeq9RxzsMq8TAKe1WyfiUakdDUEQHPqL0njRLPyUJwZSBVTpjnvK1gXm++Q8U4pOA4fgVVjzCE7cTXIgTfdjVHz3AD5/wNV2cQOVdbWc1YoS7hMqmMu8hT20lya62kOvFYRjNiBGTcV8tJ6qylGM4tT0CPCohNpRufbFxMTksmWT+j7QLzd1y6dYY59yIei5OirbY1/51dgycZXIuIW9efZ/hLNpPtkc5sN3SEAusdPunk5Amm7SO6XO/n0ctxhuXdFY7yIZPkL5Sk69ZK0SlHS7UX9tK9E+lBb8gnlPYsK6rMe5T1+e20PsArN3hkcxNN2DdWbjW/Y2h5C0NJONeibmFwFdGn5c9wAoX7T/xxzGFusme6c1H40Qq7R+KDp/4NH58f6nETVP0QZN1vUZtUJznV2TYg20FxJABYDjG4dNgAHcc3xeYVKNEe1ogOvwCpcyVXN8ucPV+qZCUmWydMaX2nW7tpBuwqE3SS6sTHeJOjLRtzWnzj5a29WQ52TVRIEm6lcVk4XZFctiC0ixVHkXuvh0gPRa9vPtd2FOAEPPB2v0dK8kT4zqlh5Q5BDj4F8pF70AKpZsZQpsRjrBdoOxsAFJTNJcUi1wyTNMoroWg5Z5DNjJhsFUUVbOgLgHbGM80zdyqC+aLXT4S6ki/dIxPHIvYdgM+hmQxE+UeI9M9VYIUzjGXFjMLHAmVJfSDqyZ14eR19YTYPWhiP/Mb0fRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"4\", \"C2\": \"15\", \"C3\": \"1\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"Shutter is down but the 'L&G DISPOSABLES' fascia signage remains intact with no to-let board, and the white fascia wall shows visible cracking and water staining above the sign.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2990,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 443,
+      "output_tokens_details": {
+        "thinking_tokens": 334
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

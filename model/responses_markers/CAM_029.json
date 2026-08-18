@@ -1,0 +1,47 @@
+{
+  "unit_id": "CAM_029",
+  "street": "07_camberwell_road",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\CAM_029.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:36:07",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdodmptbR5YnWBK5cQ5Gm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EoADCokBCBAYAipAnplY2SchTAjg0Ey6HsHDqEpzcJFY1i7+dtoP5xPmh+RGG6u6zS6AL62yc6X0MF4C8Dm7Kl0gHZTo5LkwaGCKzTIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDAWJdPKHQystGNnKzxoMnbnA1SjcpPqztct6IjDnrGjpOPiZDSRx0KIi11LnVbQv9t0P75ZQfBWTjHK6Pklb101wfDex+XP9+IGzGfoqowHNSTrQDo9eCgfWM5NLlfz4Kxt8L1Gj04IRZNJwfRO3dGD8vRL+6Cg6/QhH18G/H9S4YDlwBkcGnI06BnTooD8VGHswf3DVLy8CB0DHz6APMVo6u1wD8x1cQaW20wmf6lGPQkYmvcW0iu4QvhdCq1SFEpQBb3KRt5MJVntNuhgQR2TXvzCWQLBEl4VEVpGU+ax5yKp9ahI0qwhvwhjr1Kp6Qim5GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": 1, \"C7\": 2, \"C8\": 0, \"G1\": 0, \"G2\": 0, \"G3\": 0, \"G4\": 0, \"G5\": 0, \"D1\": 0, \"D2\": 0, \"D3\": 1, \"confidence\": \"high\", \"reasoning\": \"This is a Drug and Alcohol Service (community support), English-only signage, solid roller shutters with graffiti indicating some dereliction, so C5=1 and all G markers are 0 per Rule B.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2297,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 217,
+      "output_tokens_details": {
+        "thinking_tokens": 48
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

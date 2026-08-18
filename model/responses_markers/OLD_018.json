@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_018",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "43a oldhill St.",
+  "crop_path": "crops\\OLD_018.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:48:34",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoeiqVaq8NThag3AKYjx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EvAFCokBCBAYAipA1vUHAH0sGXA99vHxAz+g7M/kfieaK0ZkDOLRUwjXSXX0J91BXIrQwPj9OjzK9F+apeniMy1CEiXcV9txHLVllDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDG9vlv0i5KC9N6bN+hoM5MNqRMB2N6OII5MxIjClrwXuBzr2qFI+rjo0ZunO2yXL4E0Fkg239vm57YhSN5BF5DF+qrHluI4Fp+S1ysUqkwTPTVK+qcbaS8P5vS8k6j9wO23TiIrgQWY5bty9BjRPS7nHTAinUaJqvmHXrHiH6Um8KEVM/MOnVt/ddspfhFWK57tiZC1cgSu/RW3xxAvs4nozafQ0Nefi9SMsFTNX04X+eDfVZ47jqIqW+tzYTTAB4+9EFg51XoxV2bDtomw0qEyUScCzDBn1+rZDFwV9rld8+MK9wilJwxxxyhbhWBo5L+mQ/tJtEgxZT+/PWfBnnTAD8N6cbs56e7MolKDHExPiOaZGi6TawxECi0/lTsE1HrSm/5wtztjZj2vvn1E8HaYOMAsgiQt2xieMj5bjDlZ+VkDc74hnnySzovSvRbHSvZTn8yf+NCLDDoy9sBfyJ1UYMWOsZ4HAtvX5XanFNutUUv4ut7t1EiJUJ/YlG2wFF1lVwekoSsxWHqJYo/r+fXEXf9vSIqN6fUUrujRf8F9Q/4jZKrmTMkBFpuYijzwpFz6wvnKr2ti9Pjuus46uLfA/YXMFFazS/2HzM+AGtLXxatEfzC0FuuP8gQot1rGaA56xH1koyYfxscoHiCeFMRZQrSYV/D9s3rgm0CXxzuYIcDKyCcRhN1F9T/u75u/8PRJ3vGjwrN62GzEenStRHjvXX36pV66QfLCPwb0o/bM9k50JpCwCLAAw63FGyzq3OQ2gIJFGfYq8PZgbF4H86AebltC/b5aQst+y5kS9WO41EN8YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"1\", \"C7\": \"1\", \"C8\": \"0\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The name 'Mechitza Hire' identifies a Jewish community religious-goods rental business with worn, peeling fascia and rusted door indicating sustained dereliction, plus wire-mesh grilles over the windows.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2257,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 371,
+      "output_tokens_details": {
+        "thinking_tokens": 195
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

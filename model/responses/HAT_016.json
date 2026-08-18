@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_016",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\HAT_016.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:06:39",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnedD3Czm4U3aaT5GWis",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"08\", \"C3\": \"3\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia displays 'Well Pharmacy' branding with NHS services signage, an open interior with visible shelving and staff, and no visible defects on the shopfront.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1838,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

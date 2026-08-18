@@ -1,0 +1,47 @@
+{
+  "unit_id": "BEU_028",
+  "street": "08_beulah_road_thornton_heath",
+  "address_visible": "60A beulah Rd",
+  "crop_path": "crops\\BEU_028.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:31:26",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdodQtPMPWZytx9XGpUov",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EvIFCokBCBAYAipAvOdKTpraAkCtzYnlCLchUcrb+s5KC9fJwTZmP4WGB2cOkRMDl9lNWlAiM6hiVwpXKoTMOLjr0pLh5P4piTryQDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDGtfTjLrECl2C8GcnBoMYCCybjzp464xiZc7IjAYTgVORVTlTuJwUfrlty0TPTzYah1ZXDoSDK/HT0+6XFx1Ik+1IhjQi+4TycYDuqoqlQTQkuXahRf7NxuJ394v1Hd/yA2k4u9HK7AqhYLVWnWeP3xw0DGwoy6ydLYErGKaw7ueSobDOOWpsBLvc1ah/hrIFo96woC/J1oDfG7If1RsxYNiq4zZqK6Y2ocPiH3ugbYgrubZhx7Fa7q2UE5xBGg8GeHGeiZRZh83NchTPDDNt/sKwEzTQ62fF4S9MUGsjdOh473P5toiEwttA636XsuoXttSjZocBholmi590hLNRX3csGOWTKjdoD70NqSXn6aZe1tIvEVUKF6eH45/SqFuc4gau/C8aHQQicHDDuA9aZO3Qr2yD7JXvQAsgrjzWIRYOO3iMwrFdyuPFjPlgwPRJJ+KhlMHC4VO6/yvP4ILCjgfWp9FmAT1JX96yMX1/m4v6qI/P22soHmM2I+klRtJs+FwOgQ9GoCLKaOcsldVb/8X+dbofY4RCLesDENJS7ABrWM7X1aWOBSIdHErFnIiYIlay0+fAqmJsOzGGqEHa1kwb+JwPcLz8XomlUZDcbpcuoH1fxEdVu2fZJqUj63htgwXFw/ertLIA72w0wqjxrAWQsEq9Rk9vxzodmtxakuIXG+Lj1GeDjrPnS7/2WDfWHn3oJBRyfwo72VM8HvDbjO9GOUQVQ0KVZ7ZarE8k9EnkfqPYjYhJ9XHQn2y+rzoJCox0IsatDuAdruu0YFBKz2nnoRR/BLuDatpYDgpD5K1/pN3ahgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"2\", \"C5\": \"1\", \"C7\": \"0\", \"C8\": \"1\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"high\", \"reasoning\": \"Portuguese-named cafe with national flags and cuisine text triggers C5=1, overriding all gentrification markers per Rule B, with a fresh colourful fascia (C8=1) and no shutter visible.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2145,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 377,
+      "output_tokens_details": {
+        "thinking_tokens": 205
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

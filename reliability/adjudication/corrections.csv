@@ -1,0 +1,5 @@
+unit_id,variable,column,original,corrected,model,rule,timestamp
+Bou_024,C2,C2_category,10,03,03,blind re-code independently matched the model,2026-08-07T02:14:51
+CAM_025,C1,C1_occupancy,9,1,1,blind re-code independently matched the model,2026-08-07T02:14:51
+CAM_025,C3,C3_ownership,9,1,1,blind re-code independently matched the model,2026-08-07T02:14:51
+OLD_021,C2,C2_category,11,01,01,blind re-code independently matched the model,2026-08-07T02:14:51

@@ -1,0 +1,42 @@
+{
+  "unit_id": "BEU_004",
+  "street": "08_beulah_road_thornton_heath",
+  "address_visible": "105A Parchmore Rd",
+  "crop_path": "crops\\BEU_004.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:59:36",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdok98UYh24hnic4sb85U",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"9\", \"confidence\": \"low\", \"reasoning\": \"Generic 'Pharmacy' fascia with a green cross logo gives no clear indication of independent versus chain status.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 653,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 64,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

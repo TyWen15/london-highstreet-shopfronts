@@ -1,0 +1,42 @@
+{
+  "unit_id": "LAD_016",
+  "street": "05_ladbroke_grove",
+  "address_visible": "150 ladbroke Rd",
+  "crop_path": "crops\\LAD_016.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:14:04",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdomF5Haz6RHBTHfAx2SP",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The shop has a custom, non-standardized fascia design with hand-selected fonts and colors, typical of an independent 'Tech Repairs & Ladbroke Vapes' business rather than a recognized chain livery.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 934,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

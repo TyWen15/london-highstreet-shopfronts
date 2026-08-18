@@ -1,0 +1,47 @@
+{
+  "unit_id": "LAD_007",
+  "street": "05_ladbroke_grove",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\LAD_007.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:07:54",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdneiFpnK2w7mXRgwoD6P",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "ErkLCokBCBAYAipAsmATK4e3w9ftpPaVgWBGY8UBH2QeAksGuwZ2hfZM3zvvUlOB7vjCyhUkHbfGRxS9TOWutyi21jUXFvoo3oZPizIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDD+bJD+EoFgF8lKCcBoMLGk0skVIsEyBV10CIjCWfPFhTeB0wSLMyQjEoegUl41v0DpSh5SsUz+lEscly1bL9rIaqTsLWbeEkof7FcAq3An++7Ql7SXLAb0IvZBoWVNJZuSMQWBWL7Jz60WjLNwMV1WFth0BOPlp+qFCbLuhgguSM2BiRGoFjanVJ12VzCwO5sVlLR1Kxy2Bno2S5Xh9jGTwUWQXsXgK1pN4Jk6dc2sNXvHd7Wk0VjESNeLRfmSFBjVlKHyhZZXoU/8ddqcK3YrXTFq8APLrTLW0xdH9gy+TrKi6w/5u+Jl4tEmLIaws1YAZnEYYxu7Sa+b/3N0iPpmahinr+Let7AsSOLYtQlqzTfwF1ruXYfQdxWaM1Akf+r7dwwp7Tc5SmEQpPq5GGpn62uC0iyxCj9tcZv8WvOCnJVQBGcnfDZDX6STEV3t1691tfv98NeWQuEkLegLZjdug3GiJwHoBpkSJBIXN/OMUiog63Y60lbpV9kj3py+i7Nh7UAvzpBcUguH31JZv7tTiyN7tDiLPiS4uTupu8OEAfskvcIRKhsqLlnzIHM6vmfUGM6Qweut1mcPFhs+fRkc5QfsHvUvn5HnyPn3VP8RqrC2KxduvNNbSulaa6+HNfaOWYpgC8nQbI1DdXkNCVxSVPOh7DOSYWrV3hbHzSgKrVSLcCSeB/0YUQclRF/bthtotG8HQDhKKJjraTGNihIwc4o20GnVpu9mWt5/iAZjYe+gYub268DO6LADqKY9AXHd83D5SchzN7zcDolBqXuodSARvj76gDrLW4rxNSOy0rt7mSQYRebrpFbwBjyXPNM6R0EEPrTAjsccg1ax6E/xikh3IsOWDlHxaNf0deB1xUuXDrtr6d1maMKwMnGIrEcv+FxyI7EBA9u3/m3F+gVEvPtE30SCCxcoWBT1eD7zutAshpFn9jCIVoRue5Uie9rKSaYzIZQgG4VxYqyDdUTvSH+Hj0oXu9MyFG9Rv91y0tp39S+u0hUUJ8oeKn9Of9Sb9MRnwRNCOkq+9uKDexNrPf8rWJUkz6Ssz6Xue8WF3yNZNdztsFfBfq3yWtf1Q46zk/35gWMEfiAZismqhoMJZeJMKNIgJkubJsewN1xzG8YWJ4C/nVZlZEKKHkdDzgomsp2ZajuEMagan7zgkdc0t273imBGS7w43DUuKEs6lMhoOmZaUdD8+s9rxB2KRotabpQ5icmPVENqqJp97XqVdRZWoc8ADkcMUeQPOl6dh24eL+3As6TRDR4bXbH7XbkhRicQASiXr9ZETCPi1ETlS0nxCV38VgphYxxUVJtOc9e3sXqKZcah234RSdxro/RoFl7KG2Wh9fUutpjnClDslsAm3LPT5snbVej9sb/Qe6Z54a6adRcaisKNh9XW0/hBjhu2EgVJctzD3blqe72acYB77qTYGJNlqvuFJeimi5HvstuL6gSbIFjf6TdQLPOqKfoNbGUVwwpZAwHLySVnJH/NEratF55YGD6J0KxqkdZoI1uxrcFZkCLarJy2Ic3HLMmFNYSkDkvSb638UnwBukdPmOI/egG7bOCZZjzBpIXSqp/iuJ+eFbnHmEHJeY1nU93dCsgAkBoffrgcei2cMNX6G5Cuu3aXZF8G3D6kzhI0JwD+OqtsKo7mMJ3TB3by5fHP18ctjVHefc2bqLiWo8qA3bNEyS5yERfURgem5NEYNmBD8pn44qNIWimREPeoG4PhJl6OpzFU2mkPRID4WIznlOE3Iek1GchgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"01\", \"C3\": \"3\", \"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The shopfront shows an open door, illuminated OPEN sign, and shelves stocked with newspapers and snacks, with a red oval Post Office franchise logo indicating a symbol-group style branch operating alongside grocery/off-licence signage, and no visible defects to the fascia, glazing or awning.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2092,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 578,
+      "output_tokens_details": {
+        "thinking_tokens": 431
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

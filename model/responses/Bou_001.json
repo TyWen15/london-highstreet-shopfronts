@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_001",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\Bou_001.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:23:04",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnfsCUEhtjVCYo3KtF2a",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"2\", \"C2\": \"01\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"Two 'TO LET' boards are displayed in the windows confirming vacancy, while the fascia still reads 'FOOD & DRINK' indicating the prior grocery/convenience use, and the frontage shows peeling paint, cracked tiling, and staining consistent with poor condition.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1954,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 790,
+      "output_tokens_details": {
+        "thinking_tokens": 649
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

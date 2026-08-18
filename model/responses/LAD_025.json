@@ -1,0 +1,42 @@
+{
+  "unit_id": "LAD_025",
+  "street": "05_ladbroke_grove",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\LAD_025.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:09:35",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnerAWmj2njYYCEuCu27",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"05\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia reads 'MOMO'S - JAPANESE & KOREAN STREET FOOD' with an open, lit interior showing customers and food displays, indicating an independently branded takeaway/fast food unit in good structural condition.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2254,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 124,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

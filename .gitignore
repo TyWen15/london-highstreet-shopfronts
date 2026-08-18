@@ -1,0 +1,31 @@
+# ── secrets ────────────────────────────────────────────────────────────────
+# API keys are read from the ANTHROPIC_API_KEY environment variable only.
+.env
+.env.*
+*.key
+*secret*
+
+# ── photographs (not redistributed — see README, "What is not here") ───────
+crops/
+fieldwork_photos/
+photos/
+*.jpg
+*.jpeg
+*.JPG
+*.HEIC
+
+# ── python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ── qgis / gdal scratch ────────────────────────────────────────────────────
+*.gpkg-shm
+*.gpkg-wal
+
+# ── os / office ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+~$*

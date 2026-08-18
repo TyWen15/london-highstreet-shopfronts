@@ -1,0 +1,42 @@
+{
+  "unit_id": "OLD_019",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "43b oldhill St.",
+  "crop_path": "crops\\OLD_019.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:40:47",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdooHFkfpMgVwXXy4x7eU",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Tudor Green Flowers & Gifts is a locally named florist not recognisable as any national or regional chain, indicating an independent single-site business.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1170,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 73,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

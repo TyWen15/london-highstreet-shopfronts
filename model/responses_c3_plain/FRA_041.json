@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_041",
+  "street": "04_francis_road_leyton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\FRA_041.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:11:17",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdom2tHTsFuynyWqKjrhA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"9\", \"reasoning\": \"The fascia shows 'ESTATES EAST' with a simple logo, but there's no clear indication of standardized corporate livery across multiple sites versus a single independent office, making ownership form unclear from the image alone.\", \"confidence\": \"low\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1054,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

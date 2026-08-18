@@ -1,0 +1,42 @@
+{
+  "unit_id": "Bou_039",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "40 bounces Rd",
+  "crop_path": "crops\\Bou_039.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:57:57",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdndxaGpCTzwa9Sj5UaZH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"3\", \"C2\": \"99\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"high\", \"reasoning\": \"The shopfront shows exposed structural framing, missing glazing panels, boarding, and furniture/fixtures piled outside indicating active refurbishment or strip-out works despite the intact 'Second Chance' fascia sign.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2021,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

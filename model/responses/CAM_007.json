@@ -1,0 +1,47 @@
+{
+  "unit_id": "CAM_007",
+  "street": "07_camberwell_road",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\CAM_007.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:58:37",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdne1NrobSkn6vxefHReA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "Eu0HCokBCBAYAipAGFJnGdEPhWctZfPZM2FnZQoXPlL8G2ez+feXBgiWW0sRECmbPiEMrgmWWpxWPETYoDIp8MIo8e4i9O66fx0a3jIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDFMps76wROEvd0pOZBoMc9yXcAn+eRb2PmmSIjD0V89PMnujpFx9i3WqVOCz/JOegAgcI8pY0mNIeuREuZWdRQr/z5kJ9rXtg7nbLYoqkAaUZBDujUHdSvc0px5rUEu24khedUA0DtFfWgx/Jo6uEMN7NrRqllCog5qMTzA0owBJoGuF1CLfkpssa/0YFFC4pHTynLifZZ90838FfZT7WOcGw3/qiUgFGDqr5vdJeO1BaGBcGCWkBsbG6TxqUVaHgmIvxBwXJ+bFW0/yZE2acC+exONam/UBneVASA1PgJ4yoxsa7C7W3BV84U6lQx/sOeogpDwlcfzN4iEAKPfduw6CQ4XE8jr9XBhTyp4eevhsqbAtb42eqH9qk5TlNCSzLPXpZOPSvM1eUTVwUE2gC2YumUWvC1sBosFRct2JPbg1s8w+A1RwME5hTXNf7ZnUAKC4yaUQDWXJkQpT8iAlX+qtAotq41fZ12qQ9f87ZwwPnocgZvfr5Mkye/V7lM19fc0CBVM8gbd7cgrGheWNO2E8kSR3/UteWPx0bF35Lrxq9nb6IFA5wtxUuACgNeBT8D4CLEuMrvBcdqSqL8b5mljQtJvj9tO+XOou1xU/1dtXzB5swCCEY3R9ckEw7xIINKuqSXihdzA4FvWQFAZkG0j8bVE1yIYGHXDuCdB885b7oNZMYqn2R+iWGYln+JCiIaI9rGPQP/qkv8IVBtOlWMu6w8mmrqGoxU5oCsna//9BYwkuf/UTQuvO1AqAfX19KWWL5kstlx3kNZp+qp4v19ByfvzVni/iUU1mDfbFlPTY5rwdwhUGZUbJ/37qX70kxFbiui3bZ7CRyhY8K8ytmNjBWJMEHaeVQX1YN7VFRjZOSL2Bt+xc3ny43oQ5/VhZqv2t7jeQnpIJi14WGy3WYkQsJ91KECwiG8lgFsRSTdDEdNOs+osfRpdYhVAwqbtl6jVnN+y8sUVeq0ATYWpzjZ8/boS4VBoU1apMD8xXUkKiWrG9fMS9IDP3raXzEHWlz0M9WY15pAQncX6h4vI6YMmUjCY2OSMSVY3Wcy5bEzsUjcIwfAmtQp5YXr5ncztFBe+VJGlKY2mWIRGG9rbh36vijXidSd/XitmeMA9lAmmCH6QP/8RQNILnhRONfBouGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"11\", \"C3\": \"9\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"A poster for 'Christ Apostolic Church' with active service times indicates current occupancy and religious/community use, while extensive peeling paint and staining on the teal shopfront zone indicate poor physical condition.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2038,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 381,
+      "output_tokens_details": {
+        "thinking_tokens": 264
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

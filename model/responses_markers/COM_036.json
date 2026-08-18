@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_036",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "538 commercial Rd",
+  "crop_path": "crops\\COM_036.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:39:07",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdoe17GwNVcBGChP7hFR8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C4\": \"2\", \"C5\": \"1\", \"C7\": \"2\", \"C8\": \"0\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Signage shows Chinese characters plus English naming Peking/Cantonese cuisine (C5=1), shutters are solid roller type and closed with a damaged doorway suggesting disuse (D3=1).\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1877,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 172,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

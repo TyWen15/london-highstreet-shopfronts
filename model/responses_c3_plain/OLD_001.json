@@ -1,0 +1,42 @@
+{
+  "unit_id": "OLD_001",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\OLD_001.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:15:23",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdomLuNhdN83yt5sgpjN1",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia shows a uniquely named shop 'Jinal Newsagent' with generic service logos (Oyster, PayPoint, Lottery) rather than a standardized chain or franchise livery, indicating an independent business.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1297,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

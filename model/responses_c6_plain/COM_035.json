@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_035",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "536 commercial Rd",
+  "crop_path": "crops\\COM_035.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "36e81dfd9be3f89715d9e2e17607b10ec65959ae33383bd526c0f62a2b136536",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:17:13",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoguiAr1NmanC59jM85x",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"2\", \"confidence\": \"medium\", \"reasoning\": \"Some visible paint discoloration/staining on the white stallriser and wall surface near the base, but fascia and glazing otherwise intact.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 713,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 71,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "unit_id": "Bou_015",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "55 bounces Rd",
+  "crop_path": "crops\\Bou_015.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:02:10",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdokLVXPDFXBfdcPp5uSn",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The fascia design and signage appear custom rather than standardized corporate branding, suggesting an independent pharmacy (though NHS Services signage is a generic service marker, not a chain indicator).\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 746,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 89,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

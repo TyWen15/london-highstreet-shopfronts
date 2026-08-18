@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_024",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "81 bounces Rd",
+  "crop_path": "crops\\Bou_024.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T01:35:48",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdnT7UsMAZgFqdKo9mBqH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EuEKCokBCBAYAipAb7eom+W3tg5rcgLGmfaT4bpbo3g9EhfW2v9Mkqst89Szsryfr6aVDvJg5FodkPGcObP3E/6BBvjADY49ZIg7MDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDHu74XMRq0ysjwZ/uhoMbqxjpvtiP9yNELEOIjAkRI0mqwWwYwIt+6C8qbdPE8Paz+HtkdGc2PD7stMT4gfkTxRA5lZojDeYUtZFWIYqhAm1PvOhOuTRTBXAR/NMmiPyqRt2hfxZodQiT/CmMX2WsIzbTGqMQ3XiwxHljhmPdGYshFZV+Pl9Z5ZrrbRDUG8s+mHqziA+kvonJEW5/NYGTKLPxEQFAt09+rRpsZlKeNcIGBlZ4x6dSqwkXNxse7ZfYfDV7GceC/ErhOqA5mIGeGqR1oEAR+mFThQ2wWpYH9a0fzvrH+W+0qB8SNGVEPTtdsvpq8QD7ArB+vdadxujQjDGnWYMJHAgQh8G3Hs6vRxW2Z9woIftbozm1jA8NdNKY9gHIA2TUx5yC0AQ2nnh8lRXhe6vDl9HzGlu2xVxkaStrlXwWOpJWQYwIKeMCDL6VaaC32RZkSYmO8Zqp/m4/y+4i5fO0ex6t9fv+P5mpKlZQ47YOPSKGSB2Af9J4X7JoEmqzmbzwgzCfeVGzxXsjKsXWjXNv5iG5E/7Nal0J5yiF5yjsoDBST1aATS6IYGBU+70+VS5CtLjRQ8QoFHAUpqDwoaQqbHoMDC3KhVOgQl4ssxo5pu+ffpa2zpM1XxADhZRBXDDgywK+yI1C46N9S1IqFatqPcyKNAiH23TJoiNJEC86Q1bWuLbRCHAmIrD2TmCjSVjqOHU73vzqsAl8/XlJn4KcxnzwwlHhtybbzc9JkMF10LB7dw/4mBkmRGx0j7r1kiBA39DSbu7tfrdLTy+Fx2ACLb6U0Wb4JK0UoRuWysKOO6Huq3RsuzmAMxqXYTP7Tfs544+DgfAPfYrKzV1CuXTNRpGFLT0B5r++Te/WUBChTd2Wu4p72CiKrTlhU04xn9h4f7IejBM4aMDP2syEZHkxbDx2bTrTchHvovvI7oAK9OK+fb3PnQqdxtCNwubswWMZ2bIJOZPig1dDzODeGS3Nqh+yyWELEPXyp0aC3cFnMyLo833X7+EQvVCB0cZyj1ZqAfw8Jn+NOmxe+wMGBHGUlWBTu7Kx37THW4QWRcwsoJsmM0jcEpvL9NWJ+XnScuhQCPb1gYMtxnZ9KABOefnaR62Yu78a0PAjkXvfEmwqWXOjrdED6J1aw90e0rBuVXXRcOfPvie8lAo9z4KRMQcJ2tgGGIttRXoYU8fmcHt759JKO+lec1ptiyldVPPJH/ZafCdkLPXPWjgj6TXx9ftt88FewfzHVpXhPmkxVjT8+cII3ElFGQXRPeGNKeJkFcekp/ps4WRhBbhRWb5NAYN3mkMbHhqOuaZpwjgpzDGnL478ipqzKILi57j4l8Gc2lBsm5RVR6xBZEbERUzjsgfL09b/Ml/Nwx/yndyQR6Ocz0Zu8BVSI8PvFarWn/ybygHX1urYFblf8dBYB3zh1cLyQX2BNqxizkF6T65F3NdTY318jAF7X03JSFxeNbGC8/w1itQV9G9dEkAtAovTM/YXJIf7ck0aIPzygmGIfretO5JOKu3nTHAIRjkAS5qsXxHbSXlIK/p5+5i2q6Yzr5M5BrM3VRW/qlaydg/iXWM/g9XcgEWYreVzqSaB/Jn6N/HsvUEijFidsgXKNrpSHL583ZvC79k4ox9NEfTgsXaGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"03\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The fascia displays lit lettering reading \\\"CAFE\\\" and \\\"Restaurant\\\"/\\\"VALENTIN CAFE\\\" with interior lighting visible, indicating an operating independent café with intact glazing and signage and no visible shopfront defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2260,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 583,
+      "output_tokens_details": {
+        "thinking_tokens": 450
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

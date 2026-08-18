@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_015",
+  "street": "04_francis_road_leyton",
+  "address_visible": "202 francis Rd",
+  "crop_path": "crops\\FRA_015.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:34:14",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdonnLKCgSiv9TYgnfvPu",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Oaks Lettings appears to be an independent, single-site local estate/letting agency in Leyton (E10) with no recognisable national or regional chain branding.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1600,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 78,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

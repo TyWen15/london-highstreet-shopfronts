@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_040",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\COM_040.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:08:25",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdokpAXf4V4KrRQPSoNuL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"2\", \"confidence\": \"high\", \"reasoning\": \"The standardized red Ladbrokes corporate fascia and brand livery indicate a national/international betting shop chain.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 766,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 63,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

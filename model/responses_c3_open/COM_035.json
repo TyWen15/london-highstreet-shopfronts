@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_035",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "536 commercial Rd",
+  "crop_path": "crops\\COM_035.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "f0e0f3835f9f34020cc34dcd52042d948c53860caf81fb49f1841ea8f209858c",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:32:21",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdone1mWrZoCo4VqHf3We",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"'Popular Pizza' is a small, single-site independent takeaway with a local .co.uk domain, not a recognised national or regional chain.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 711,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 72,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

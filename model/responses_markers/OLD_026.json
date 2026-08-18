@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_026",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "59 oldhill St.",
+  "crop_path": "crops\\OLD_026.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:49:13",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoemVqjGifaAF85eZrye",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EtEGCokBCBAYAipAVnBgXf7C5dDKznOS359PEpnlib3i7Xd+JADjqQrbTXjZI4ocNSL+1W7NQV6a0HQwk4hdSVGoYDUHmg1X/gXuATIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDDgSAwpmVw3+2ckayxoMBGRtKE/Onac7z1smIjCWeG0iVcfdCg1xwN+g7505skS5ZQY9FTkdArjC1RDt7leKtdJh2qSjyMAsPjZ0jU4q9ARgm6Fr2o9pwMxa2CPKvyiUp9uTUxRk0IZDqZRlzXDntHKGyDT6CS+APInD6AdBtXG6wC4uFsSGRdqmFNUQ/Trv8L3yuE7AsQpQSKCoKa+KeNmisHOxeBWHIMkzULHexEsf0C9Tdi9ygP1LhgiZ0HIrn4VHl49wRgKa7E2SXQB+88A2GtSPS8OAvGSR51cNxg00dyjJYIdSYRqoNVo77853keYc17PA3tUFG64gGN1UbMdcTrpGVxJeVwu4ziO+6pE7kw9S/YhFmOosFgQyZzAk9T3fGWOXT6NVGyU5r77d+18AlZrv4XIyuIBO4U+0+tvQDRqRsg1ag69KPibN2osXPzwZ+TG2UidS4b0ECgfiG9LtDTLWyutaHKebibqrDkmA04HqqQhd2J1TPKsZI7U/LyJixWkAo5lTczCDs6yfHCN2KEU/lnIImiKH8BMrAeaHjb2OKPFZpJP+/svq5Zdem9y6tObmo84bK6Ns9tDE24NQW3AZQsW0UftXgrOJToqv6IkRKoHxvc/utlPtd+sJ5ahGw42HSUajpA7OvsLLH9djIEiDeolzQPyjbad8rYQpSvjXC4elS+2v/FWz4//ABSN/F1B3nRnJWXtzSfcMgeXq3dUzhDaWqlyYiFyFhZcCwYhKF0kPJiMJsb0hf9NSW6Unh44wrRjVzVawbbEXCjYg3ajFaMnnY02va96XOptSa1QZhKqSSbRa3Myn/guWBX7duqLVXVACOjBXfne0UAJ3c8KyLp5E04EwTS72P6ddL2L3/7SmStZiaFIt4882hSJaNtYXQTEwxkkyev8gTvtajCkt0m9Ki680DTAkFN/GAS4RGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"0\", \"C7\": \"0\", \"C8\": \"1\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"1\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"high\", \"reasoning\": \"Fresh English-only signage with new fascia and filament-bulb interior lighting, no shutters, no cultural or discount/derelict markers evident.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2514,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 406,
+      "output_tokens_details": {
+        "thinking_tokens": 256
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

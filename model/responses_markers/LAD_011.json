@@ -1,0 +1,47 @@
+{
+  "unit_id": "LAD_011",
+  "street": "05_ladbroke_grove",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\LAD_011.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:45:38",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoeVhM5yYtT7TTkYFwMm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EssFCokBCBAYAipAwn37qGHfLXW1rwYN+IAQ/nzEAanfNpgxOIzZZGZko7IMAH11TBKr1TbEEEdwCmTmMU/sTuCjJiKRdpsM3cvmpDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDEac+lJzQ+/4bWs23hoMwjeja6BqoxFE86LmIjA4QwfJxg3Gc01kcE4MG5fiGEVXpb93DyEYPJeMqKX89ofXi4N506pjZr3hLhFxyI0q7gMqHgPtbZCO/Uv56zPDGpr4NF5WTPJf0HWMD6EDUBM6yvzohw8ni1mHT9e5z2MdrnyvUecXOwdBQElgnY2ZkzbTVKqOKWJ13A/oSW2ILxlTvJCiK2yzpLVV5vLZ2X7+hABT8RA0Cke1h+uH//yWMR+w8OXgpWHIuMR+x5UErvnVpQB6Xc+fTnwxEi+fWZDGum3llvHpY+xjux0pfJ4d7C7G0kFxvPencqsmztvLNkdqLg2fw5l88GTYzzLDUhbPPflmAJ7C2+3BtYX+uFxiFdwiORPRual+1owMfQaw6p9p85j59P/+2HPy+yhBqHMhLKyqEeHFJ0hXPkVzWPS4OeJNuSgZqQ0QakowirCzaU/v7xbGVLwniuCuopJCgoPoJh7q3PLitEM0+VSeSo3HKwkrRU3KCrDdHa7DNK3chmCNh90TSR5bIIiUsx0ERWeSSHkFOq6JiTtc7wEnGX+nWoa/07iUe2mfjENqKe2o7Ivrp0wrkjz373rxZKGgoOpTBcxK2tgvlBAkJYy3nVderzuLKXIfmR8ch/iWi7OYXQBGJ8zxEZ0Ot9dBxvmaLMbh5Boq755t6i8q/gk/piBCr/G1OobfwUyFSuZXpShuSf0ZiLaNrKAGcdt84CLycyRqwvzhEGkzyYDtcTsw/uicwRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"0\", \"C7\": \"0\", \"C8\": \"1\", \"G1\": \"1\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"medium\", \"reasoning\": \"Clean, monochrome dark fascia with sans-serif star branding and crisp paintwork suggests recent investment and a curated aesthetic, with no other signals present.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2207,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 340,
+      "output_tokens_details": {
+        "thinking_tokens": 183
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

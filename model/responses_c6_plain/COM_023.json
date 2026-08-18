@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_023",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "502 commercial Rd",
+  "crop_path": "crops\\COM_023.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "36e81dfd9be3f89715d9e2e17607b10ec65959ae33383bd526c0f62a2b136536",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:16:40",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdogsGi6uUg2eBMkKCaZ9",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Shopfront zone (fascia, stallriser, glazing, door) shows no peeling paint, cracked glazing, rust, or structural defects, aside from graffiti which is excluded from scoring.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 685,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

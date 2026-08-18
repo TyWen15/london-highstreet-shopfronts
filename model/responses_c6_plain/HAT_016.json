@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_016",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\HAT_016.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "36e81dfd9be3f89715d9e2e17607b10ec65959ae33383bd526c0f62a2b136536",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:21:22",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdohE6YFV8YdW9PPQHaNn",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Shopfront fascia, glazing, and stallriser appear intact and well-maintained with no visible defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 655,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 61,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

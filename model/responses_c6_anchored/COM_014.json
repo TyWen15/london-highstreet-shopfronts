@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_014",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\COM_014.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "cd4bbf234cd9d8bd6061e43d21e9e49866c89a7e729e0994a6fac37e0a3af474",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:33:38",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoiAGNbjSiH2zmQ8EoGs",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"Clean fascia, intact glazing and signage, no visible defects on the shopfront zone.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3878,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 56,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

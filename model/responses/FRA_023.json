@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_023",
+  "street": "04_francis_road_leyton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\FRA_023.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:04:32",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdneTh9sC2Er4aiKrGpsa",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"06\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia reads 'NORTHCOTE ARMS' with pub-style lighting, stained glass windows, outdoor seating, and an intact well-maintained blue-painted frontage indicating an independent trading pub.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2980,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 119,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

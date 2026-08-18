@@ -1,0 +1,15 @@
+{
+  "note": "reconstructed from the archived per-unit response files; the original run_log.json was overwritten by the final 2-unit resume batch",
+  "reconstructed": "2026-08-14",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "distinct_prompt_hashes": [
+    "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32"
+  ],
+  "temperature_sent": false,
+  "max_image_px": 1400,
+  "units_with_archived_response": 308,
+  "first_call": "2026-08-07T01:33:07",
+  "last_call": "2026-08-07T04:23:04"
+}

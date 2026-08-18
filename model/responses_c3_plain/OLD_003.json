@@ -1,0 +1,42 @@
+{
+  "unit_id": "OLD_003",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "92 oldhill St.",
+  "crop_path": "crops\\OLD_003.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:15:28",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdomMQkY7pa6Mmk7nhJcw",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Signage shows 'Hoffman's Fish & Delicatessen' with a custom, non-standardised fascia typical of an independent shop rather than a recognised chain livery.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1302,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

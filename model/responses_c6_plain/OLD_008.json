@@ -1,0 +1,42 @@
+{
+  "unit_id": "OLD_008",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "70A oldhill St.",
+  "crop_path": "crops\\OLD_008.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "36e81dfd9be3f89715d9e2e17607b10ec65959ae33383bd526c0f62a2b136536",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:24:38",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdohUXmwGRLDHnuVhXKxj",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"No visible defects; the shutter is closed but intact, and the fascia/signage appear in good condition.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1587,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 58,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

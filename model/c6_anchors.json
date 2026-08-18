@@ -1,0 +1,37 @@
+{
+  "seed": 20260807,
+  "per_level": 2,
+  "rule": "cropped, coder confidence M1=1, not flagged wrong-crop; two per C6 grade, random under the fixed seed",
+  "anchors": [
+    {
+      "unit_id": "BEU_022",
+      "crop_path": "crops\\BEU_022.jpg",
+      "C6": "1"
+    },
+    {
+      "unit_id": "COM_033",
+      "crop_path": "crops\\COM_033.jpg",
+      "C6": "1"
+    },
+    {
+      "unit_id": "COM_009",
+      "crop_path": "crops\\COM_009.jpg",
+      "C6": "2"
+    },
+    {
+      "unit_id": "FRA_013",
+      "crop_path": "crops\\FRA_013.jpg",
+      "C6": "2"
+    },
+    {
+      "unit_id": "BEU_019",
+      "crop_path": "crops\\BEU_019.jpg",
+      "C6": "3"
+    },
+    {
+      "unit_id": "CAM_027",
+      "crop_path": "crops\\CAM_027.jpg",
+      "C6": "3"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "unit_id": "HAT_019",
+  "street": "02_hatch_lane_chingford",
+  "address_visible": "26 hatch lane",
+  "crop_path": "crops\\HAT_019.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "36e81dfd9be3f89715d9e2e17607b10ec65959ae33383bd526c0f62a2b136536",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:21:29",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdohEak9J97spXfjG2oBR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"Shutter shows significant rust/discoloration and staining across multiple panels, indicating two or more defects.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 603,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 61,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

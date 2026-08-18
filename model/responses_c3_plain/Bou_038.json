@@ -1,0 +1,42 @@
+{
+  "unit_id": "Bou_038",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "52 bounces Rd",
+  "crop_path": "crops\\Bou_038.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:03:33",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdokSdznT5mKbVAgXtwgc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"Signage design and branding (\\\"Bruce Bookmakers\\\", Est. 1964) does not match any standardised national bookmaker chain livery, suggesting an independent bookmaker shop.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 805,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 89,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

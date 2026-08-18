@@ -1,0 +1,47 @@
+{
+  "unit_id": "OLD_025",
+  "street": "03_oldhill_street_clapton",
+  "address_visible": "57 oldhill St.",
+  "crop_path": "crops\\OLD_025.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:49:05",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdoem6srqdE3T3wec6xjQ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "ErYDCokBCBAYAipA0uL9pAi9JnCHkrO5RWUlfs5A0eTeUdQhhl1KZsT9SGtFETkkLyYYcLmL/beqBJso3O3pixYSadazXt5mHPJA4zIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDAKTn1iET/E2uVkc9RoMpgR/22rpyYBE24rjIjCRzOdl0jsUcNAIIe2I1WksrQLKz7IXtlQwMI3uu3kIE5EZHkw9xrlE9QS+veg3Nw8q2QEtjI3RfNUqoba1vi9R5vAI77YRXiNu1WoaBuDlprUbDmGl4RGE+pBVlAKMfS1B12dEQFPCUv7j0lX1Rol3sQBA/W5I5M7p42gAp2+p+eO0DseFsRpXFXHITQzD/D4wt+DezoWHJDILYSXfYM/fFszB2XSqLC9NU9yiXedbx2ObR18fZ5hdDX/1dgMEhK+nxVj7nYJVNHkS6miYEuwyFmwSdfuMkFezutKj5ZVwpj2NnK/QlKDVbQZ7kF/pGqpbW/Z+ERQ5YmzzdLIhFZPMSFaqfSKMIWQ/sMllGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C4\": \"2\", \"C5\": \"1\", \"C7\": \"2\", \"C8\": \"0\", \"G1\": \"0\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"high\", \"reasoning\": \"Printing shop fascia is English-only but window vinyl displays Hebrew/Yiddish script alongside English, indicating a community-oriented printer with a solid roller shutter and no gentrification or disinvestment cues.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2475,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 250,
+      "output_tokens_details": {
+        "thinking_tokens": 76
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

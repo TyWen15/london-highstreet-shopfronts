@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_024",
+  "street": "04_francis_road_leyton",
+  "address_visible": "71 francis Rd",
+  "crop_path": "crops\\FRA_024.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "a6ffc7c8a228e16d8552c3557a4fd32948dfbcb3983c60fa4b450fed259c138e",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T18:10:22",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdokxkx5NjvY8gECUZHJr",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C3\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The signage is a bespoke, hand-painted-style sign for a single Sikh temple (Gurdwara) with a specific local address, showing no standardized corporate branding indicative of a chain.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1462,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

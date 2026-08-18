@@ -1,0 +1,42 @@
+{
+  "unit_id": "Bou_003",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "31 bounces Rd",
+  "crop_path": "crops\\Bou_003.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:32:00",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdodTfCRyyXe3BMH8SbzU",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"0\", \"C7\": \"2\", \"C8\": \"1\", \"G1\": \"1\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"1\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"high\", \"reasoning\": \"This is a clean, modern estate agent (Sales-Lettings-Management) with a fresh minimalist green/white fascia and logo, but shutters are down so no window display is visible to confirm design-led curation.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2166,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 170,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

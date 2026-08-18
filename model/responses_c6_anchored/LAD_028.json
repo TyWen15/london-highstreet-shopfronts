@@ -1,0 +1,42 @@
+{
+  "unit_id": "LAD_028",
+  "street": "05_ladbroke_grove",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\LAD_028.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "cd4bbf234cd9d8bd6061e43d21e9e49866c89a7e729e0994a6fac37e0a3af474",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T17:42:04",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoiobbmpwK3ksAtoFrZ6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"No defects visible beyond graffiti on the shutter, which is excluded from scoring.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3668,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 55,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

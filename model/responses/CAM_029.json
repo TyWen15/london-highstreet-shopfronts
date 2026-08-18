@@ -1,0 +1,47 @@
+{
+  "unit_id": "CAM_029",
+  "street": "07_camberwell_road",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\CAM_029.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:59:44",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdne6BbXuRbxwCsyyW67x",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EpALCokBCBAYAipA5MjpPVB6va+MCVXYR7DzoDfTF1nkkJcBhdjHdfOEazok2YTEEpMfMVOA18MgCumhXFE+Yj+RRccGohKioPvvbTIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDMl+A2WC8/3hqGc5SBoMOEYOb+tQXSEVEkH0IjAWmxIg1K3UpKO22C++gZEwLQE5uTwAtYEu8WCYnwmnTtBeu2C4ajnl+c6qBN9CzPUqswkqH6fCPjj628ywuw1GfYQXL1WRRMEfIRQnC2UTTT7T2OJNx1Rgsn+YGCw9WkjVbK7hVeSQVA55EIn7N16Ecg0Nrx1mbgNxc7OBZBjcZR9+XktJ6hHf29LToSLckHvxo2q1J1jdNS8vRUhNDn9jbtwqdj+LyqnGz/KmHQ4Y8UoSiRebokWryjwPsQsvWu9TxcrrFTbzuGi8SZGoNerCDROoPHCNLPpln9JL266x3a32FbHYCJIS9AfFU8hlmq9bdGxH1uGbHpNqj9rhF0rqduGIFVznk7zwLHSxc9/b++wTTf/nKZvMUD/q5pp4BmGky62tshsFGDtuzQ7SGwM4XBJNokKIVFAlLG0xp3DGNR2jLSVMUBM+Xg3bC46hdxfbk0X+jed0AzCrUgC1AMJiPqIUfeS8rd1Kiuzs1N2+KdRXb/G37yHtleVTIC9hTqv9UyyMp42AzAT23aG11Qavy0Yqc0attPil+HtVq0uz83HKVxmM2eFMbwKUqlmet879V2iXejYLx+MeOnTU0NpzXc30WIbC4Cg21JPRh1j0ds/h+4hQLv/qT/B26Y1AH6aKy1dr1AG3mRM1VYRlgQTzytFzmnQR31QxALrY6ny4tG5RAFljZy668PeYt7bU+MT/Oj4zhhWMyMJuk9e7GdcRmdn5IbbodMYdtMxJn6GuIguqMCK2Ci0g+PWdknhk/Rj7SXyk7jZkcv1XPEhi28Bi/OmSxH+ZqnTc1DxGCC6qnLtPw531xjB3dkegCBAGVH4KMv1RPllcsGRt5jf860i+AXjMnrh5MlY1mKijUNy51hqBhwomBOFeIXDKke6TOeFQ6X4JBzIzwGDmgY5yZPVaMGSfM8YuFaiMTO1Mv4Zh7THRG4bV3rThSGXRCnGr45fxZ6zw5eCtosxu4TlYkvw2Wp8btoa5mlM3JeKa5J7sI4NrbNystJpgkChTQxKf91q4iqoCTQiikwRwtn6iVHuwTmTxttikko/WThxNyYNfD17wm85ZNfZa836FIbS46fhhzWTI1AWhMjf5bwu0ctJyXGzTfkUq5VFH5/HPSU4S7aqqz9jVwa3f1EH1/h9fkd72aaq/Eu0TRfK+X/Q/YJFgVgR3e/Gajv/BsBweiR6HOUjLOT9S2RTPEH4+CfIsvuBKXeKXSo+fvva7iufMMxSLtE1Er4OLg073oIWDYCl95ze47Bnort06CmtsagWRc3oAys9bjAyWhgKbWZ9nfckC3qvYCFtP/R2jo1uZNc1aIApvde/4yjXn9cdqZq0KFvsI5A8JdBq9iUZJv7GRZ1EI7vI7X7tiq8RnL9vGI2EinAaUdgoBNrTFUbIkYZNG7aBDTy1Y+ZcDgjIYtWzqkrgUASPijweDuaRbKLS3Zmb7YNDs3fHVTbeHAyyxmg6CpPYmj5GkITquK8mXTKXydv7VNbhRmT87QLH8mQUSAp83CYw8K3KBwaSSffLkCpA4s77jB25+ugssbXqneitt5+/As+WTLeL02AndAKqlP2KKCRz8WaDsBsn/UFd2OSTnR292TK/nJ/UE571srGPP6qZU+OWKMlw+FYPEAoasZhHLaviotrMYQ0uQf2xu931P8EPq/uot6VYYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"11\", \"C3\": \"2\", \"C6\": \"1\", \"confidence\": \"medium\", \"reasoning\": \"The fascia clearly reads 'Drug and Alcohol Service' with the 'Change Grow Live' branding visible, indicating an occupied, trading community/institutional service unit with a clean, intact shopfront.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2370,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 504,
+      "output_tokens_details": {
+        "thinking_tokens": 387
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

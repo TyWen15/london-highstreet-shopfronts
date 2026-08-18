@@ -1,0 +1,42 @@
+{
+  "unit_id": "FRA_038",
+  "street": "04_francis_road_leyton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\FRA_038.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "dff264ae1667a94786cac71fd8b12d19dd8590e269c2e591eb3efb45edbeba15",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T16:42:28",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdoeFwUW6KKb1tLqTthsM",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C4\": \"1\", \"C5\": \"0\", \"C7\": \"0\", \"C8\": \"1\", \"G1\": \"1\", \"G2\": \"0\", \"G3\": \"0\", \"G4\": \"0\", \"G5\": \"0\", \"D1\": \"0\", \"D2\": \"0\", \"D3\": \"0\", \"confidence\": \"medium\", \"reasoning\": \"Dark minimalist fascia with crisp new signage and English-only text, but no cultural, artisan, or disinvestment cues visible.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2547,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

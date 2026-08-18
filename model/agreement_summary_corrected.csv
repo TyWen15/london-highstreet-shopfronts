@@ -1,0 +1,6 @@
+variable,n,measurement_level,agreement,model_kappa,model_kappa_unweighted,coder_test_retest,pabak,macro_f1
+C1 occupancy,308,nominal,0.9351,0.7933,0.7933,0.81,0.8701,0.4732
+C2 category,308,nominal,0.7922,0.7722,0.7722,0.691,0.5844,0.7347
+C3 ownership,308,nominal,0.8312,0.4934,0.4934,0.672,0.6623,0.5553
+C6 condition,308,ordinal,0.5909,0.3779,0.2747,0.823,0.1818,0.5066
+C2 collapsed (6 groups),303,nominal,0.8515,0.8181,,,0.703,0.7105

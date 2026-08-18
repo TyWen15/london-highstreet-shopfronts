@@ -1,0 +1,42 @@
+{
+  "unit_id": "COM_027",
+  "street": "06_commercial_road_limehouse",
+  "address_visible": "510 commercial Rd",
+  "crop_path": "crops\\COM_027.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T04:01:40",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011CdneF6NkgUMFHfv47b8Qx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"C1\": \"1\", \"C2\": \"05\", \"C3\": \"1\", \"C6\": \"1\", \"confidence\": \"high\", \"reasoning\": \"The fascia clearly reads 'PFC EAST PERFECT FRIED CHICKEN' with an open door and interior visible, indicating a trading independent fast-food takeaway with an intact, well-maintained shopfront.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1798,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}

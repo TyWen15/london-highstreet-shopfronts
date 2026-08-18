@@ -1,0 +1,47 @@
+{
+  "unit_id": "Bou_009",
+  "street": "01_bounces_road_edmonton",
+  "address_visible": "(no visible address)",
+  "crop_path": "crops\\Bou_009.jpg",
+  "backend": "anthropic",
+  "model": "claude-sonnet-5",
+  "prompt_sha256": "5b930f6b19e504f60f85b7ea13ad0300ad5205ddb82591fe77f0de154f210b32",
+  "temperature": null,
+  "temperature_sent": false,
+  "timestamp": "2026-08-07T03:56:18",
+  "raw": {
+    "model": "claude-sonnet-5",
+    "id": "msg_011Cdndq66UFzUG5DvoVL4sD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "EqEJCokBCBAYAipA13Qw6pqIPxbdU7hGSOUi8gNqQQa59CMcJTuzNCTMjVSIZCD/kFHNnou8ed2mZAzhj0TRnq643iRmEKKePr70yDIPY2xhdWRlLXNvbm5ldC01OABCCHRoaW5raW5nWiRmYmYxZjZiYS1iMGE3LTQzM2ItYTA5OS01ZTY3ZDczOWJlODISDM3Qtj67CtKWTzZNuhoMK04O5M84Bwk8MxJ6IjD9/LgWwBNsjtEoTY3jAEJxbq7yDsg272kakn513njntB28vvmsjHGE73nReUr4xlEqxAfGzApGzytJ0+MFq1Il/JlfHvm0MKN+3fXwYLYzU0YsC4Vt+YQ9whlZKudTyXElhiyQ+Vj+GUgnH8cN5avDhcRxWipUJNVuDSQr6zKD1TAqrE5Y/hNjohv+f1gXTgYzbMeI3kYY46+RXinva6zG+1e6W5gsFI30Em54wTF/v9CDXgkyEGWq9PlqF3ItM/UjdnoKAuWLpLhBdGK7MAKbfOYhfQ7qfTq/ZaxKv+H+deeorTzVeQEUj8Bm/6pYz/lkmcDRv/i7flCpZ2W14p6fnF/OUfQr7nCBjbyscX3sc7gerC8QaYQjNDQ1T6+634rMsVadgAKQfHsqvxe2LR8uGVNzIpwkgePoRhr/yjTbSUeSRJB55KEPfOsthXtl4pEnyfpagBshywxJcyLUgFFT2CeWeU5Li9cTypuBH/o8yZs8IQKWfVfCQt8Sx0kTh11BVFzpUB0FhtjGfXbqC9Y3IPDE6M9faL9MqAinHUkvXt8m6cd3zGYcHqJcDTtRoAO3p9FC/sYzYEKAiHFJkfN0bWWMbS3c3LkfO8UAMz8Gw6fVzGD/Q5zsIqhhOzsrf1a3ehXLhr0KgRoIFtUlCKGE1SJhUzHM+oxsYjxtIj5ypazZ9qfnzfPsr3Qz5Cd220O9UjQEo4bv4tAbX5zw7KMrZBVjJ11KR7WQCefOiHrzEsgS8exe6eFyYjlNoZvq5aEq4gMspn9CF3jAMNjvTV0WcNfIStCy5YkdcWvYajW39pa82mgnlYpnLMursbaJ7F9J6ut+XT0BPZc9HNHvuJcDYmGMYIAs/FFxKxxg6FnX4ZqlnZLfpYmIjNTa8DqAvDdOAHJImZXDYbv4NgVAUaS/4lQVKcN52kyfEIK8U6lKV7PIQ4DXunbfZe11CyL/bzZ1RbCeVm5038HDJuw+OyrDYVTTcIbfL8apn/s3RRDRWwt6CnWTjmaL8u67H6KMA6rv3F9buI1mFTOjGfIUT0OLLaKSgrdK5KK8ycZuVRK6NgaX0OVHi+NLDsTbuoFy0+OXxh8H0zTPVC8aUMx6Lv63XWqVeojfb5zofJ9au9f71ACc9wOx8dmQn0Qz+ah/+vONU8NVWiwP8Y76xdnzP2mr+OLVp+QgnrAwVjo8kTFgLgqbO8PbhVFgzNGW9RCtF8EaQfXrQhJuAcgTlfA2WOBkzJcFaOerM5b/yYuu65Ss1lAQdCHovv8YKHI8Ee43FkrvqIwOFCeRY4EVFVLE43CcT0n82B2Suta3U3szYo21lu5/mKU+ipdTEnoQdjPFukAagGdJnc4WGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"C1\": \"4\", \"C2\": \"15\", \"C3\": \"1\", \"C6\": \"3\", \"confidence\": \"medium\", \"reasoning\": \"Shutter is down but the fascia still shows intact 'YAVRUVATAN SPOR FC' branding with no to-let board, indicating a closed but occupied social/sports club unit with independent single-site signage, cardboard boarding over the door and staining on the shutter.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2158,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 464,
+      "output_tokens_details": {
+        "thinking_tokens": 329
+      },
+      "service_tier": "standard",
+      "inference_geo": "global"
+    }
+  }
+}
