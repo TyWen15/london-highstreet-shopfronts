@@ -22,8 +22,10 @@ reliability/     blind re-test workbooks, reliability results, C6 v1.0 → v1.1 
                  QA fixlist, and the adjudication log
 model/           model predictions, run logs, agreement reports, and 1,836 archived raw responses
                  across six runs (core, markers, and four prompt experiments)
-figures/         all figures in the dissertation, PNG and PDF at 300 dpi
-scripts/         everything that produced the above
+figures/         all ten dissertation figures, PNG and PDF at 300 dpi
+scripts/         Stage 2 coding, model comparison, reliability analysis and figures
+                 (Stage 1 is released as its derived dataset, data/highstreet_MASTER_618.csv,
+                  rather than as a raw-to-result pipeline)
 crop_manifest.csv   one row per unit: source photograph, crop box, dimensions, SHA-256
 ```
 
@@ -44,7 +46,7 @@ crop_manifest.csv   one row per unit: source photograph, crop box, dimensions, S
 
 ```bash
 python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install pandas numpy matplotlib openpyxl geopandas requests
+pip install -r requirements.txt
 
 export ANTHROPIC_API_KEY="..."                    # never hard-coded; read from the environment only
 python scripts/hvci_agreement.py

@@ -48,11 +48,12 @@ except ImportError:
     sys.exit("Missing dependency: openpyxl.  Run:  pip install openpyxl")
 
 HERE = Path(__file__).resolve().parent
-WORKBOOK = HERE / "HVCI_shopfront_coding_sheet_v4_EN.xlsx"
+ROOT = HERE.parent          # repository root
+WORKBOOK = ROOT / "coding" / "HVCI_shopfront_coding_sheet_v4_EN.xlsx"
 SHEET = "coding"
-PRED_CSV = HERE / "zeroshot" / "predictions.csv"
-CORRECTIONS = HERE / "adjudication" / "corrections.csv"
-OUT_DIR = HERE / "zeroshot"
+PRED_CSV = ROOT / "model" / "predictions.csv"
+CORRECTIONS = ROOT / "reliability" / "adjudication" / "corrections.csv"
+OUT_DIR = ROOT / "model"
 REPORT = OUT_DIR / "agreement_report.md"
 SUMMARY_CSV = OUT_DIR / "agreement_summary.csv"
 

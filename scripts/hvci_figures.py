@@ -49,12 +49,13 @@ except ImportError:
     sys.exit("Missing dependency: openpyxl.  Run:  pip install openpyxl")
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "figures_out"
-MASTER = HERE / "highstreet_MASTER_618.csv"
-WORKBOOK = HERE / "HVCI_shopfront_coding_sheet_v4_EN.xlsx"
-INDICATORS = HERE / "HVCI_street_indicators.xlsx"
-PRED_CORE = HERE / "zeroshot" / "predictions.csv"
-PRED_MARK = HERE / "zeroshot" / "predictions_markers.csv"
+ROOT = HERE.parent          # repository root
+OUT = ROOT / "figures"
+MASTER = ROOT / "data" / "highstreet_MASTER_618.csv"
+WORKBOOK = ROOT / "coding" / "HVCI_shopfront_coding_sheet_v4_EN.xlsx"
+INDICATORS = ROOT / "coding" / "HVCI_street_indicators.xlsx"
+PRED_CORE = ROOT / "model" / "predictions.csv"
+PRED_MARK = ROOT / "model" / "predictions_markers.csv"
 
 # Okabe-Ito: distinguishable in colour and when printed greyscale
 QCOL = {"Q1": "#0072B2", "Q2": "#D55E00", "Q3": "#009E73", "Q4": "#CC79A7"}
